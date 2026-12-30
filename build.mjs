@@ -3,6 +3,11 @@ import path from "node:path";
 import Parser from "rss-parser";
 
 const OUT_DIR = "docs";
+const GEMINI_KEY = process.env.GEMINI_API_KEY || "";
+const GEMINI_BASE = (process.env.GEMINI_BASE_URL || "https://gcli.ggchan.dev").replace(/\/+$/, "");
+const GEMINI_MODEL = process.env.GEMINI_MODEL || "pg-gemini-3.1-flash-lite";
+const TRANSLATIONS_FILE = "translations.json";
+const DIGEST_FILE = path.join(OUT_DIR, "digest.json");
 const parser = new Parser({
   timeout: 20000,
   headers: {
@@ -61,6 +66,128 @@ function isoDate(item) {
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
+async function gemini(prompt, temperature = 0.2) {
+  if (!GEMINI_KEY) return null;
+  const url = `${GEMINI_BASE}/v1beta/models/${GEMINI_MODEL}:generateContent`;
+  const body = {
+    contents: [{ role: "user", parts: [{ text: prompt }] }],
+    generationConfig: { responseMimeType: "application/json", temperature }
+  };
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      const res = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "x-goog-api-key": GEMINI_KEY },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(60000)
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const json = await res.json();
+      const text = (json.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("");
+      return text;
+    } catch (err) {
+      if (attempt === 3) {
+        console.log(`GEMINI FAIL ${err.message}`);
+        return null;
+      }
+      await sleep(1000 * attempt);
+    }
+  }
+  return null;
+}
+
+function parseJsonArray(text) {
+  if (!text) return null;
+  const cleaned = text.replace(/```json/gi, "").replace(/```/g, "").trim();
+  const start = cleaned.indexOf("[");
+  const end = cleaned.lastIndexOf("]");
+  if (start < 0 || end <= start) return null;
+  try {
+    const arr = JSON.parse(cleaned.slice(start, end + 1));
+    return Array.isArray(arr) ? arr : null;
+  } catch {
+    return null;
+  }
+}
+
+function parseJsonObject(text) {
+  if (!text) return null;
+  const cleaned = text.replace(/```json/gi, "").replace(/```/g, "").trim();
+  const start = cleaned.indexOf("{");
+  const end = cleaned.lastIndexOf("}");
+  if (start < 0 || end <= start) return null;
+  try {
+    const obj = JSON.parse(cleaned.slice(start, end + 1));
+    return obj && typeof obj === "object" ? obj : null;
+  } catch {
+    return null;
+  }
+}
+
+function isEnglishTitle(title) {
+  const cjk = (title.match(/[\u4e00-\u9fff]/g) || []).length;
+  return cjk === 0 && /[A-Za-z]/.test(title);
+}
+
+async function translateTitles(items, cache) {
+  if (!GEMINI_KEY) return cache;
+  const missing = [...new Set(items.map((i) => i.title).filter((t) => isEnglishTitle(t) && !cache[t]))];
+  console.log(`Translations: cached=${Object.keys(cache).length} missing=${missing.length}`);
+  const BATCH = 25;
+  for (let i = 0; i < missing.length; i += BATCH) {
+    const batch = missing.slice(i, i + BATCH);
+    const prompt = "Translate the following English AI news headlines into concise Simplified Chinese. Keep company names, product names, and technical terms recognizable. Return only a JSON array of strings in the same order, no markdown, no extra text.\n" + JSON.stringify(batch);
+    const text = await gemini(prompt);
+    const arr = parseJsonArray(text);
+    if (!arr || arr.length !== batch.length) {
+      console.log(`Translation batch failed at ${i} (got ${arr ? arr.length : 0}/${batch.length})`);
+      continue;
+    }
+    batch.forEach((title, idx) => { if (typeof arr[idx] === "string" && arr[idx].trim()) cache[title] = arr[idx].trim(); });
+    console.log(`Translated ${Math.min(i + BATCH, missing.length)}/${missing.length}`);
+    await sleep(300);
+  }
+  return cache;
+}
+
+function todayShanghai() {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Shanghai" }).format(new Date());
+}
+
+async function buildDigest(items, translations) {
+  const today = todayShanghai();
+  try {
+    const existing = JSON.parse(fs.readFileSync(DIGEST_FILE, "utf8"));
+    if (existing.date === today && existing.summary) {
+      console.log("Digest: using cached", today);
+      return existing;
+    }
+  } catch {}
+  if (!GEMINI_KEY) return null;
+  const candidates = items
+    .filter((i) => i.category !== "热榜" && i.category !== "周报/研究")
+    .slice(0, 35)
+    .map((i) => `- [${i.source}] ${translations[i.title] || i.title}`);
+  const prompt = `你是 AI 新闻编辑。以下是最近抓取的 AI 新闻标题（含来源）。请只基于这些标题，用简体中文写一份简洁的今日摘要，不要编造标题中没有的细节。返回 JSON 对象：{"summary":"一句话总览","points":["5到8条要点，每条不超过60字"],"hot":["如有热榜话题，列2到3条；没有就空数组"]}。\n\n${candidates.join("\n")}`;
+  const text = await gemini(prompt, 0.3);
+  const obj = parseJsonObject(text);
+  if (!obj || !obj.summary) {
+    console.log("Digest: generation failed");
+    return null;
+  }
+  const digest = {
+    date: today,
+    generatedAt: new Date().toISOString(),
+    summary: String(obj.summary),
+    points: Array.isArray(obj.points) ? obj.points.map(String).slice(0, 8) : [],
+    hot: Array.isArray(obj.hot) ? obj.hot.map(String).slice(0, 3) : []
+  };
+  fs.mkdirSync(OUT_DIR, { recursive: true });
+  fs.writeFileSync(DIGEST_FILE, JSON.stringify(digest, null, 2));
+  console.log("Digest: generated", today);
+  return digest;
+}
+
 async function fetchFeed(feed) {
   const started = Date.now();
   let lastError;
@@ -115,7 +242,7 @@ function buildRss(items, title, description, siteUrl, selfFile) {
       <guid isPermaLink="true">${xmlEscape(item.link)}</guid>
       <pubDate>${date}</pubDate>
       <category>${xmlEscape(item.source)}</category>
-      <description>${xmlEscape(item.category + " · " + item.source)}</description>
+      <description>${xmlEscape(item.category + " · " + item.source + (item.original && item.original !== item.title ? " · 原文: " + item.original : ""))}</description>
     </item>`;
   }).join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -147,16 +274,25 @@ const items = allItems
   })
   .sort((a, b) => new Date(b.date) - new Date(a.date));
 
+let translations = {};
+try { translations = JSON.parse(fs.readFileSync(TRANSLATIONS_FILE, "utf8")); } catch {}
+translations = await translateTitles(items, translations);
+fs.writeFileSync(TRANSLATIONS_FILE, JSON.stringify(translations, null, 2));
+items.forEach((item) => { item.titleZh = translations[item.title] || ""; });
+
+const digest = await buildDigest(items, translations);
 const generatedAt = new Date().toISOString();
 fs.mkdirSync(OUT_DIR, { recursive: true });
-fs.writeFileSync(path.join(OUT_DIR, "data.json"), JSON.stringify({ generatedAt, statuses, items }, null, 2));
+fs.writeFileSync(path.join(OUT_DIR, "data.json"), JSON.stringify({ generatedAt, statuses, digest, items }, null, 2));
 
 const siteUrl = "https://XXXCelia.github.io/ai-hot-dashboard/";
 const aiItems = items.filter((item) => item.category !== "热榜");
 const hotItems = items.filter((item) => item.category === "热榜");
+const zhItems = items.map((item) => ({ ...item, original: item.title, title: item.titleZh || item.title }));
 fs.writeFileSync(path.join(OUT_DIR, "feed-all.xml"), buildRss(items, "AI + 热榜 聚合", "AI 新闻、周报与小红书/抖音热榜", siteUrl, "feed-all.xml"));
 fs.writeFileSync(path.join(OUT_DIR, "feed-ai.xml"), buildRss(aiItems, "AI 新闻与周报", "AI 官方、媒体、研究与中文资讯", siteUrl, "feed-ai.xml"));
 fs.writeFileSync(path.join(OUT_DIR, "feed-hot.xml"), buildRss(hotItems, "小红书 / 抖音热榜", "小红书、抖音及全平台热搜", siteUrl, "feed-hot.xml"));
+fs.writeFileSync(path.join(OUT_DIR, "feed-zh.xml"), buildRss(zhItems, "AI + 热榜 中文标题", "AI 新闻、周报与热榜的中文标题聚合", siteUrl, "feed-zh.xml"));
 
 fs.copyFileSync("src/index.html", path.join(OUT_DIR, "index.html"));
 console.log(`\nDONE items=${items.length} feeds=${feeds.length} ok=${statuses.filter(s => s.ok).length} failed=${statuses.filter(s => !s.ok).length}`);

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T04:04:25.911Z",
+  "generatedAt": "2026-12-30T04:39:34.775Z",
   "statuses": [
     {
       "id": "openai",
@@ -12,8 +12,9 @@
       "id": "deepmind",
       "name": "Google DeepMind",
       "category": "AI 官方",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     {
       "id": "googleai",
@@ -40,8 +41,9 @@
       "id": "hf",
       "name": "Hugging Face Blog",
       "category": "AI 官方",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     {
       "id": "verge",
@@ -91,7 +93,7 @@
       "category": "周报/研究",
       "ok": false,
       "count": 0,
-      "error": "HTTP 403"
+      "error": "fetch failed"
     },
     {
       "id": "lastweek",
@@ -111,8 +113,9 @@
       "id": "arxiv-ai",
       "name": "arXiv cs.AI",
       "category": "周报/研究",
-      "ok": true,
-      "count": 8
+      "ok": false,
+      "count": 0,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "id": "arxiv-cl",
@@ -125,8 +128,9 @@
       "id": "arxiv-lg",
       "name": "arXiv cs.LG",
       "category": "周报/研究",
-      "ok": true,
-      "count": 8
+      "ok": false,
+      "count": 0,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "id": "qbit",
@@ -157,6 +161,26 @@
       "count": 20
     }
   ],
+  "digest": {
+    "date": "2026-12-30",
+    "generatedAt": "2026-12-30T04:39:34.774Z",
+    "summary": "今日AI领域涵盖了芯片走私调查、代码安全漏洞、企业AI隐私争议及行业前沿技术进展等多个焦点事件。",
+    "points": [
+      "Google正与FBI调查Gemini核心代码被盗案，被视为顶级AI公司首起公开代码失窃事件。",
+      "走私者披露通过虚报火灾等手段向中国输送Nvidia芯片，涉及Alice Huang等相关报道。",
+      "Anthropic因默认保留API数据30天及Claude Desktop内置未披露追踪器引发企业与用户不满，随后移除相关功能。",
+      "Meta首席AI科学家预测AI时代人类将无需工作，但Meta内部对其AI愿景存在分歧。",
+      "摩尔线程发布S180 GPU主打本地AI，小鹏汽车称人形机器人利润率或将超过汽车业务。",
+      "研究人员披露存在26年的glibc漏洞，可导致Linux系统权限提升，引发安全担忧。",
+      "GitHub用户发布AI辅助的朗兰兹纲领证明，目前审计尚未发现错误。",
+      "PlayStation被曝利用用户个人数据训练AI，引发隐私合规讨论。"
+    ],
+    "hot": [
+      "Google Gemini代码被盗调查",
+      "Nvidia芯片走私链条曝光",
+      "Anthropic数据隐私与追踪器争议"
+    ]
+  },
   "items": [
     {
       "title": "用万能旅行拍照姿势美美出片",
@@ -164,7 +188,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "耗时三年拍下古诗词里的中国",
@@ -172,7 +197,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "我拍到了海鸥雨",
@@ -180,7 +206,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "超日常美食教程速来get",
@@ -188,7 +215,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "定格这一刻的日照金山",
@@ -196,7 +224,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "你可以永远相信赛里木湖的美景",
@@ -204,7 +233,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "拼豆上也可以作画了",
@@ -212,7 +242,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "我的家庭旅行更像是打副本",
@@ -220,7 +251,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "原来古诗词里的河南真的存在",
@@ -228,7 +260,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "蒸出了奶香爆米花馒头",
@@ -236,7 +269,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "这可能是江西最被低估的一座山",
@@ -244,7 +278,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "海边日落赴一场温柔约会",
@@ -252,7 +287,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "拼豆也能当火漆印章玩",
@@ -260,7 +296,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "我创造了新型遛狗法",
@@ -268,7 +305,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "用镜头捕捉四季如画",
@@ -276,7 +314,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "笔墨重现课本诗意",
@@ -284,7 +323,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "拍到了洱海的丁达尔效应",
@@ -292,7 +332,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "珠圆玉润妆完全是淡颜天菜",
@@ -300,7 +341,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "碎钻美甲指尖藏着细碎星光",
@@ -308,7 +350,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "我来当旅行中的颜色猎手",
@@ -316,7 +359,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "小红书热搜",
       "category": "热榜",
-      "feedId": "xhs-hot"
+      "feedId": "xhs-hot",
+      "titleZh": ""
     },
     {
       "title": "追梦结束14年勇士生涯",
@@ -324,7 +368,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "浓眉加盟勇士",
@@ -332,7 +377,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "明年哪些消费能享“国补”",
@@ -340,7 +386,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "古巴驻华大使感谢中方支持",
@@ -348,7 +395,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "小蛋糕才是糕手跨年硬通货",
@@ -356,7 +404,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "年末将至请健康请幸福请顺利",
@@ -364,7 +413,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "2026不扫兴2027更尽兴",
@@ -372,7 +422,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "AI诗人演唱会你听过吗",
@@ -380,7 +431,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "淡人专属的韩系松弛感穿搭",
@@ -388,7 +440,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "大使看中国山海共赴约",
@@ -396,7 +449,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "2027春晚分会场官宣",
@@ -404,7 +458,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "看美顺与长生流幸福的泪",
@@ -412,7 +467,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "2027年手机国补正式退出",
@@ -420,7 +476,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "愤怒的小鸟游戏上线",
@@ -428,7 +485,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "广西交规原来有这么多惩罚方式",
@@ -436,7 +494,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "做我的猫转场挑战",
@@ -444,7 +503,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "下周的事我们明年再聊",
@@ -452,7 +512,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "周杰伦新歌摇滚圣徒上线",
@@ -460,7 +521,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "展博 我也有勇气跳过很多东西了",
@@ -468,7 +530,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "总结一下我的年度旅游穿搭",
@@ -476,7 +539,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "抖音热搜",
       "category": "热榜",
-      "feedId": "douyin-hot"
+      "feedId": "douyin-hot",
+      "titleZh": ""
     },
     {
       "title": "中美日韩APP下载量排名变化",
@@ -484,7 +548,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "美顺与长生 恐怖片",
@@ -492,7 +557,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "惠民红利激活年末消费市场",
@@ -500,7 +566,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "张萌说感谢许飞那天没和自己计较",
@@ -508,7 +575,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "女子欠赌债找71岁智力残疾老人当老伴",
@@ -516,7 +584,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "NBA大夸杨瀚森篮下统治力",
@@ -524,7 +593,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "追梦结束14年勇士生涯",
@@ -532,7 +602,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "美图秀秀借35000还42000",
@@ -540,7 +611,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "后会友期回门宴开始录制",
@@ -548,7 +620,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "差点以为星光大赏闯进来了路人",
@@ -556,7 +629,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "演员袁某某被判赔补拍损失2489万",
@@ -564,7 +638,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "CBX将不再是EXO成员",
@@ -572,7 +647,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "黄金",
@@ -580,7 +656,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "曝孙怡说吴宜泽比董子健好看多了",
@@ -588,7 +665,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "四大癫公",
@@ -596,7 +674,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "吉利千里浩瀚城区NOA里程增长4倍",
@@ -604,7 +683,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "金晨路人缘",
@@ -612,7 +692,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "于正吐槽娱乐圈四大癫公",
@@ -620,7 +701,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "鸿茅药酒是药还是酒",
@@ -628,7 +710,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "黄多多黄少艾走机场像走秀",
@@ -636,7 +719,8 @@
       "date": "2026-12-30T03:44:40.000Z",
       "source": "全平台热搜",
       "category": "热榜",
-      "feedId": "all-hot"
+      "feedId": "all-hot",
+      "titleZh": ""
     },
     {
       "title": "A federal judge rules Trump Media's Truth API, which sells \"real-time\" access to Trump's Truth Social posts, likely violates the First and Fifth amendments (Todd Spangler/Variety)",
@@ -644,7 +728,8 @@
       "date": "2026-12-30T02:20:00.000Z",
       "source": "Techmeme",
       "category": "AI 媒体",
-      "feedId": "techmeme"
+      "feedId": "techmeme",
+      "titleZh": "联邦法官裁定Trump Media的Truth API可能违反美国宪法第一和第五修正案"
     },
     {
       "title": "How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography's credibility as a 200-year-old institution (Jason Farago/New York Times)",
@@ -652,7 +737,8 @@
       "date": "2026-12-30T01:10:01.000Z",
       "source": "Techmeme",
       "category": "AI 媒体",
-      "feedId": "techmeme"
+      "feedId": "techmeme",
+      "titleZh": "计算影像与AI扩散模型如何导致摄影作为200年机构的公信力崩塌"
     },
     {
       "title": "Smugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed (The Information)",
@@ -660,7 +746,8 @@
       "date": "2026-12-30T00:20:00.000Z",
       "source": "Techmeme",
       "category": "AI 媒体",
-      "feedId": "techmeme"
+      "feedId": "techmeme",
+      "titleZh": "走私者披露向中国输送Nvidia芯片的手段，包括通过虚报火灾销毁芯片"
     },
     {
       "title": "Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies (Laura Bratton/The Information)",
@@ -668,7 +755,8 @@
       "date": "2026-12-30T00:05:00.000Z",
       "source": "Techmeme",
       "category": "AI 媒体",
-      "feedId": "techmeme"
+      "feedId": "techmeme",
+      "titleZh": "Anthropic默认保留Opus 5.6 API数据30天引发企业不满"
     },
     {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -676,7 +764,8 @@
       "date": "2026-12-30T00:02:26.000Z",
       "source": "TechCrunch AI",
       "category": "AI 媒体",
-      "feedId": "techcrunch"
+      "feedId": "techcrunch",
+      "titleZh": "Meta公开宣扬AI愿景，但其首席AI官私下看法截然不同"
     },
     {
       "title": "An analysis of Claude Desktop's Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn't resemble spyware (Patrick Wardle/Objective-See's Blog)",
@@ -684,7 +773,8 @@
       "date": "2026-12-29T23:50:01.000Z",
       "source": "Techmeme",
       "category": "AI 媒体",
-      "feedId": "techmeme"
+      "feedId": "techmeme",
+      "titleZh": "Claude Desktop的Umber Finch测试分析：可收集37项设备信息，但不属于间谍软件"
     },
     {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -692,7 +782,8 @@
       "date": "2026-12-29T23:23:56.000Z",
       "source": "TechCrunch AI",
       "category": "AI 媒体",
-      "feedId": "techcrunch"
+      "feedId": "techcrunch",
+      "titleZh": "我们挖掘、追问并发布：2026年我们最喜爱的独家报道"
     },
     {
       "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
@@ -700,7 +791,8 @@
       "date": "2026-12-29T23:09:36.000Z",
       "source": "IEEE Spectrum AI",
       "category": "AI 媒体",
-      "feedId": "ieee"
+      "feedId": "ieee",
+      "titleZh": "AI加速晶圆厂调查，但根本原因仍需工程师判定"
     },
     {
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -708,7 +800,8 @@
       "date": "2026-12-29T22:44:41.000Z",
       "source": "The Verge AI",
       "category": "AI 媒体",
-      "feedId": "verge"
+      "feedId": "verge",
+      "titleZh": "Meta AI首席科学家称人类“愚蠢”，并预测AI时代人类将无需工作"
     },
     {
       "title": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)",
@@ -716,7 +809,8 @@
       "date": "2026-12-29T22:25:02.000Z",
       "source": "Techmeme",
       "category": "AI 媒体",
-      "feedId": "techmeme"
+      "feedId": "techmeme",
+      "titleZh": "Google正与FBI合作调查Gemini 4 Carbon和Hydrogen代码被盗案"
     },
     {
       "title": "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability (Jeffrey Kampman/Tom's Hardware)",
@@ -724,7 +818,8 @@
       "date": "2026-12-29T22:10:01.000Z",
       "source": "Techmeme",
       "category": "AI 媒体",
-      "feedId": "techmeme"
+      "feedId": "techmeme",
+      "titleZh": "摩尔线程发布S180 GPU，主打游戏与本地AI，配备96GB显存"
     },
     {
       "title": "A US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures (Douglas Gillison/Reuters)",
@@ -732,7 +827,8 @@
       "date": "2026-12-29T22:00:46.000Z",
       "source": "Techmeme",
       "category": "AI 媒体",
-      "feedId": "techmeme"
+      "feedId": "techmeme",
+      "titleZh": "美国法官阻止CFTC批准Kalshi等平台的单股永续合约"
     },
     {
       "title": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password (glib*hit)",
@@ -740,7 +836,8 @@
       "date": "2026-12-29T21:50:00.000Z",
       "source": "Techmeme",
       "category": "AI 媒体",
-      "feedId": "techmeme"
+      "feedId": "techmeme",
+      "titleZh": "研究人员披露存在26年的glibc漏洞，可导致Linux系统权限提升"
     },
     {
       "title": "At an event this summer, Alexandr Wang said AI will create \"incredible abundance\", build better businesses than humans, show \"capitalism is a false aim\", more (Cade Metz/New York Times)",
@@ -748,7 +845,8 @@
       "date": "2026-12-29T21:15:04.000Z",
       "source": "Techmeme",
       "category": "AI 媒体",
-      "feedId": "techmeme"
+      "feedId": "techmeme",
+      "titleZh": "Alexandr Wang：AI将创造巨大财富并超越人类商业模式"
     },
     {
       "title": "Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang (New York Times)",
@@ -756,7 +854,8 @@
       "date": "2026-12-29T20:50:00.000Z",
       "source": "Techmeme",
       "category": "AI 媒体",
-      "feedId": "techmeme"
+      "feedId": "techmeme",
+      "titleZh": "报道称Alice Huang利用Megaspeed向中国输送AI芯片，并获Jensen Huang支持"
     },
     {
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
@@ -764,7 +863,8 @@
       "date": "2026-12-29T20:15:00.000Z",
       "source": "TechCrunch AI",
       "category": "AI 媒体",
-      "feedId": "techcrunch"
+      "feedId": "techcrunch",
+      "titleZh": "小鹏汽车CEO称人形机器人利润率或将超过汽车业务"
     },
     {
       "title": "An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's \"grand unified theory\"; an ongoing audit has found no errors (Joseph Howlett/Scientific American)",
@@ -772,7 +872,8 @@
       "date": "2026-12-29T19:45:11.000Z",
       "source": "Techmeme",
       "category": "AI 媒体",
-      "feedId": "techmeme"
+      "feedId": "techmeme",
+      "titleZh": "GitHub用户发布AI辅助的朗兰兹纲领证明，审计尚未发现错误"
     },
     {
       "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
@@ -780,7 +881,8 @@
       "date": "2026-12-29T18:55:01.000Z",
       "source": "Techmeme",
       "category": "AI 媒体",
-      "feedId": "techmeme"
+      "feedId": "techmeme",
+      "titleZh": "专家称Google代码被盗是首起顶级AI公司公开代码失窃事件"
     },
     {
       "title": "Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon (Loren Grush/Bloomberg)",
@@ -788,7 +890,8 @@
       "date": "2026-12-29T17:45:00.000Z",
       "source": "Techmeme",
       "category": "AI 媒体",
-      "feedId": "techmeme"
+      "feedId": "techmeme",
+      "titleZh": "SpaceX申请FCC批准发射Lunarlink卫星星座，为月球任务提供通信服务"
     },
     {
       "title": "Claude Desktop's Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China (Axios)",
@@ -796,7 +899,8 @@
       "date": "2026-12-29T16:50:01.000Z",
       "source": "Techmeme",
       "category": "AI 媒体",
-      "feedId": "techmeme"
+      "feedId": "techmeme",
+      "titleZh": "Claude Desktop的Umber Finch是Anthropic继中国用户识别工具后移除的第二个未披露追踪器"
     },
     {
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -804,7 +908,8 @@
       "date": "2026-12-29T16:05:00.000Z",
       "source": "TechCrunch AI",
       "category": "AI 媒体",
-      "feedId": "techcrunch"
+      "feedId": "techcrunch",
+      "titleZh": "Nvidia自2023年以来的最大初创企业投资布局"
     },
     {
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
@@ -812,7 +917,8 @@
       "date": "2026-12-29T15:45:00.000Z",
       "source": "TechCrunch AI",
       "category": "AI 媒体",
-      "feedId": "techcrunch"
+      "feedId": "techcrunch",
+      "titleZh": "2027年AI使用成本将下降，但构建成本将上升"
     },
     {
       "title": "60 of our biggest announcements in 2026",
@@ -820,7 +926,8 @@
       "date": "2026-12-29T15:00:00.000Z",
       "source": "Google AI Blog",
       "category": "AI 官方",
-      "feedId": "googleai"
+      "feedId": "googleai",
+      "titleZh": "我们2026年的60项重大公告"
     },
     {
       "title": "The latest AI news we announced in December 2026",
@@ -828,7 +935,8 @@
       "date": "2026-12-29T15:00:00.000Z",
       "source": "Google AI Blog",
       "category": "AI 官方",
-      "feedId": "googleai"
+      "feedId": "googleai",
+      "titleZh": "我们2026年12月发布的最新AI新闻"
     },
     {
       "title": "The Top 5 AI Stories of 2026",
@@ -836,7 +944,8 @@
       "date": "2026-12-29T14:00:03.000Z",
       "source": "IEEE Spectrum AI",
       "category": "AI 媒体",
-      "feedId": "ieee"
+      "feedId": "ieee",
+      "titleZh": "2026年五大AI新闻事件"
     },
     {
       "title": "PlayStation has been training AI on your personal data for months",
@@ -844,7 +953,8 @@
       "date": "2026-12-29T13:57:14.000Z",
       "source": "The Verge AI",
       "category": "AI 媒体",
-      "feedId": "verge"
+      "feedId": "verge",
+      "titleZh": "PlayStation数月来一直在利用您的个人数据训练AI"
     },
     {
       "title": "Claude’s office suite is a logical step toward workplace slopification",
@@ -852,7 +962,8 @@
       "date": "2026-12-29T13:00:00.000Z",
       "source": "The Verge AI",
       "category": "AI 媒体",
-      "feedId": "verge"
+      "feedId": "verge",
+      "titleZh": "Claude办公套件是迈向职场“平庸化”的必然一步"
     },
     {
       "title": "A guide to Congress’ big plans for Big Tech",
@@ -860,7 +971,8 @@
       "date": "2026-12-29T13:00:00.000Z",
       "source": "The Verge AI",
       "category": "AI 媒体",
-      "feedId": "verge"
+      "feedId": "verge",
+      "titleZh": "国会针对大型科技公司的宏大计划指南"
     },
     {
       "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -868,7 +980,8 @@
       "date": "2026-12-29T11:11:29.000Z",
       "source": "The Verge AI",
       "category": "AI 媒体",
-      "feedId": "verge"
+      "feedId": "verge",
+      "titleZh": "Anthropic移除静默扫描设备的Claude功能"
     },
     {
       "title": "Get Ready for AI in Your Brain",
@@ -876,7 +989,8 @@
       "date": "2026-12-29T11:00:00.000Z",
       "source": "Wired AI",
       "category": "AI 媒体",
-      "feedId": "wired"
+      "feedId": "wired",
+      "titleZh": "准备迎接植入大脑的AI"
     },
     {
       "title": "The Worst Hacks of 2026",
@@ -884,7 +998,35 @@
       "date": "2026-12-29T10:00:00.000Z",
       "source": "Wired AI",
       "category": "AI 媒体",
-      "feedId": "wired"
+      "feedId": "wired",
+      "titleZh": "2026年最严重的黑客攻击"
+    },
+    {
+      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+      "link": "https://www.qbitai.com/2026/12/520070.html",
+      "date": "2026-12-29T09:43:52.000Z",
+      "source": "量子位",
+      "category": "中文",
+      "feedId": "qbit",
+      "titleZh": ""
+    },
+    {
+      "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+      "link": "https://www.qbitai.com/2026/12/520049.html",
+      "date": "2026-12-29T09:20:50.000Z",
+      "source": "量子位",
+      "category": "中文",
+      "feedId": "qbit",
+      "titleZh": ""
+    },
+    {
+      "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+      "link": "https://www.qbitai.com/2026/12/520043.html",
+      "date": "2026-12-29T07:58:20.000Z",
+      "source": "量子位",
+      "category": "中文",
+      "feedId": "qbit",
+      "titleZh": ""
     },
     {
       "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
@@ -892,7 +1034,8 @@
       "date": "2026-12-29T06:47:36.000Z",
       "source": "量子位",
       "category": "中文",
-      "feedId": "qbit"
+      "feedId": "qbit",
+      "titleZh": ""
     },
     {
       "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
@@ -900,71 +1043,8 @@
       "date": "2026-12-29T06:27:20.000Z",
       "source": "Latent Space AI News",
       "category": "周报/研究",
-      "feedId": "latent"
-    },
-    {
-      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
-      "link": "https://arxiv.org/abs/2612.41482",
-      "date": "2026-12-29T05:00:00.000Z",
-      "source": "arXiv cs.AI",
-      "category": "周报/研究",
-      "feedId": "arxiv-ai"
-    },
-    {
-      "title": "Penelope Chess: Two Paths to Victory",
-      "link": "https://arxiv.org/abs/2612.41516",
-      "date": "2026-12-29T05:00:00.000Z",
-      "source": "arXiv cs.AI",
-      "category": "周报/研究",
-      "feedId": "arxiv-ai"
-    },
-    {
-      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
-      "link": "https://arxiv.org/abs/2612.41536",
-      "date": "2026-12-29T05:00:00.000Z",
-      "source": "arXiv cs.AI",
-      "category": "周报/研究",
-      "feedId": "arxiv-ai"
-    },
-    {
-      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
-      "link": "https://arxiv.org/abs/2612.41541",
-      "date": "2026-12-29T05:00:00.000Z",
-      "source": "arXiv cs.AI",
-      "category": "周报/研究",
-      "feedId": "arxiv-ai"
-    },
-    {
-      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
-      "link": "https://arxiv.org/abs/2612.41563",
-      "date": "2026-12-29T05:00:00.000Z",
-      "source": "arXiv cs.AI",
-      "category": "周报/研究",
-      "feedId": "arxiv-ai"
-    },
-    {
-      "title": "A Tractable Circuit Zoo",
-      "link": "https://arxiv.org/abs/2612.41599",
-      "date": "2026-12-29T05:00:00.000Z",
-      "source": "arXiv cs.AI",
-      "category": "周报/研究",
-      "feedId": "arxiv-ai"
-    },
-    {
-      "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
-      "link": "https://arxiv.org/abs/2612.41603",
-      "date": "2026-12-29T05:00:00.000Z",
-      "source": "arXiv cs.AI",
-      "category": "周报/研究",
-      "feedId": "arxiv-ai"
-    },
-    {
-      "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
-      "link": "https://arxiv.org/abs/2612.41617",
-      "date": "2026-12-29T05:00:00.000Z",
-      "source": "arXiv cs.AI",
-      "category": "周报/研究",
-      "feedId": "arxiv-ai"
+      "feedId": "latent",
+      "titleZh": "[AI新闻] #DeClaude — 开发者对Anthropic的情绪降至冰点...同时$ANT市值突破2万亿美元"
     },
     {
       "title": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers",
@@ -972,7 +1052,8 @@
       "date": "2026-12-29T05:00:00.000Z",
       "source": "arXiv cs.CL",
       "category": "周报/研究",
-      "feedId": "arxiv-cl"
+      "feedId": "arxiv-cl",
+      "titleZh": "南亚和东南亚英语使用者在自动语音识别中的口音偏见"
     },
     {
       "title": "Compositional Gender Associations in Language Models",
@@ -980,7 +1061,8 @@
       "date": "2026-12-29T05:00:00.000Z",
       "source": "arXiv cs.CL",
       "category": "周报/研究",
-      "feedId": "arxiv-cl"
+      "feedId": "arxiv-cl",
+      "titleZh": "语言模型中的组合性别关联"
     },
     {
       "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
@@ -988,7 +1070,8 @@
       "date": "2026-12-29T05:00:00.000Z",
       "source": "arXiv cs.CL",
       "category": "周报/研究",
-      "feedId": "arxiv-cl"
+      "feedId": "arxiv-cl",
+      "titleZh": "AutoResearch-SQL：评估用于Text-to-SQL模型改进的LLM智能体"
     },
     {
       "title": "Learned Rhythmic Transport for Compact Persian Poetic Meter Recognition",
@@ -996,7 +1079,8 @@
       "date": "2026-12-29T05:00:00.000Z",
       "source": "arXiv cs.CL",
       "category": "周报/研究",
-      "feedId": "arxiv-cl"
+      "feedId": "arxiv-cl",
+      "titleZh": "用于紧凑波斯诗歌韵律识别的学习型节奏传输"
     },
     {
       "title": "TurkicLex: A Lexical Knowledge Graph for the Turkic Languages",
@@ -1004,7 +1088,8 @@
       "date": "2026-12-29T05:00:00.000Z",
       "source": "arXiv cs.CL",
       "category": "周报/研究",
-      "feedId": "arxiv-cl"
+      "feedId": "arxiv-cl",
+      "titleZh": "TurkicLex：突厥语系的词汇知识图谱"
     },
     {
       "title": "Predicting Annotators' Offensive Judgments Using Moral Profiles, Demographic, and In-Context Exemplars",
@@ -1012,7 +1097,8 @@
       "date": "2026-12-29T05:00:00.000Z",
       "source": "arXiv cs.CL",
       "category": "周报/研究",
-      "feedId": "arxiv-cl"
+      "feedId": "arxiv-cl",
+      "titleZh": "利用道德档案、人口统计学和上下文示例预测标注者的冒犯性判断"
     },
     {
       "title": "TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives",
@@ -1020,7 +1106,8 @@
       "date": "2026-12-29T05:00:00.000Z",
       "source": "arXiv cs.CL",
       "category": "周报/研究",
-      "feedId": "arxiv-cl"
+      "feedId": "arxiv-cl",
+      "titleZh": "TAMD：面向多目标的免训练Token级自适应最大-最小解码"
     },
     {
       "title": "When and Why Gating Helps Attention",
@@ -1028,71 +1115,8 @@
       "date": "2026-12-29T05:00:00.000Z",
       "source": "arXiv cs.CL",
       "category": "周报/研究",
-      "feedId": "arxiv-cl"
-    },
-    {
-      "title": "Training Deep Networks as Teams of Reinforcement Learning Agents",
-      "link": "https://arxiv.org/abs/2612.41475",
-      "date": "2026-12-29T05:00:00.000Z",
-      "source": "arXiv cs.LG",
-      "category": "周报/研究",
-      "feedId": "arxiv-lg"
-    },
-    {
-      "title": "JETO: Joint Estimation of Treatment Assignment and Outcomes for Heterogeneous Treatment Effect Analysis",
-      "link": "https://arxiv.org/abs/2612.41513",
-      "date": "2026-12-29T05:00:00.000Z",
-      "source": "arXiv cs.LG",
-      "category": "周报/研究",
-      "feedId": "arxiv-lg"
-    },
-    {
-      "title": "GSAC: Guided Soft Actor Critic using Heterogeneous Demonstrations",
-      "link": "https://arxiv.org/abs/2612.41519",
-      "date": "2026-12-29T05:00:00.000Z",
-      "source": "arXiv cs.LG",
-      "category": "周报/研究",
-      "feedId": "arxiv-lg"
-    },
-    {
-      "title": "Back to State: Explicit Physical State World Models for Continuous Control",
-      "link": "https://arxiv.org/abs/2612.41525",
-      "date": "2026-12-29T05:00:00.000Z",
-      "source": "arXiv cs.LG",
-      "category": "周报/研究",
-      "feedId": "arxiv-lg"
-    },
-    {
-      "title": "What Does Straight-Through SGD Converge To? Rounded Activations and Quantized Weights",
-      "link": "https://arxiv.org/abs/2612.41547",
-      "date": "2026-12-29T05:00:00.000Z",
-      "source": "arXiv cs.LG",
-      "category": "周报/研究",
-      "feedId": "arxiv-lg"
-    },
-    {
-      "title": "Wide Sparse Networks at the Speed of Narrow Dense Ones: N:M Activation and Weight Sparsity for Off-Policy Reinforcement Learning",
-      "link": "https://arxiv.org/abs/2612.41557",
-      "date": "2026-12-29T05:00:00.000Z",
-      "source": "arXiv cs.LG",
-      "category": "周报/研究",
-      "feedId": "arxiv-lg"
-    },
-    {
-      "title": "HeadPoseFormer: A Compact Motion-Token Transformer for Low-Latency Head-Pose Prediction on XR Edge Devices",
-      "link": "https://arxiv.org/abs/2612.41559",
-      "date": "2026-12-29T05:00:00.000Z",
-      "source": "arXiv cs.LG",
-      "category": "周报/研究",
-      "feedId": "arxiv-lg"
-    },
-    {
-      "title": "A Reliable Reading of LLMs' Internal Representation of Code Correctness",
-      "link": "https://arxiv.org/abs/2612.41589",
-      "date": "2026-12-29T05:00:00.000Z",
-      "source": "arXiv cs.LG",
-      "category": "周报/研究",
-      "feedId": "arxiv-lg"
+      "feedId": "arxiv-cl",
+      "titleZh": "门控机制何时以及为何有助于注意力机制"
     },
     {
       "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
@@ -1100,7 +1124,8 @@
       "date": "2026-12-29T04:56:02.000Z",
       "source": "量子位",
       "category": "中文",
-      "feedId": "qbit"
+      "feedId": "qbit",
+      "titleZh": ""
     },
     {
       "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
@@ -1108,7 +1133,8 @@
       "date": "2026-12-29T03:17:30.000Z",
       "source": "量子位",
       "category": "中文",
-      "feedId": "qbit"
+      "feedId": "qbit",
+      "titleZh": ""
     },
     {
       "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
@@ -1116,7 +1142,8 @@
       "date": "2026-12-29T02:51:21.000Z",
       "source": "量子位",
       "category": "中文",
-      "feedId": "qbit"
+      "feedId": "qbit",
+      "titleZh": ""
     },
     {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -1124,7 +1151,8 @@
       "date": "2026-12-28T22:30:28.000Z",
       "source": "TechCrunch AI",
       "category": "AI 媒体",
-      "feedId": "techcrunch"
+      "feedId": "techcrunch",
+      "titleZh": "2027年AI给员工的“礼物”可能是更多需要修补的安全漏洞"
     },
     {
       "title": "Can a word-guessing game keep AI under control?",
@@ -1132,7 +1160,8 @@
       "date": "2026-12-28T21:27:00.000Z",
       "source": "TechCrunch AI",
       "category": "AI 媒体",
-      "feedId": "techcrunch"
+      "feedId": "techcrunch",
+      "titleZh": "猜词游戏能控制AI吗？"
     },
     {
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -1140,7 +1169,8 @@
       "date": "2026-12-28T20:33:01.000Z",
       "source": "TechCrunch AI",
       "category": "AI 媒体",
-      "feedId": "techcrunch"
+      "feedId": "techcrunch",
+      "titleZh": "当OpenAI发布你的路线图：给2027年AI创始人的5个教训"
     },
     {
       "title": "6 ways to stick to your 2027 resolutions with Search",
@@ -1148,7 +1178,8 @@
       "date": "2026-12-28T16:00:00.000Z",
       "source": "Google AI Blog",
       "category": "AI 官方",
-      "feedId": "googleai"
+      "feedId": "googleai",
+      "titleZh": "利用搜索坚持2027年目标的6种方法"
     },
     {
       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
@@ -1156,7 +1187,8 @@
       "date": "2026-12-28T15:13:10.000Z",
       "source": "The Verge AI",
       "category": "AI 媒体",
-      "feedId": "verge"
+      "feedId": "verge",
+      "titleZh": "特朗普拒绝签署更严格的AI出口管制法案，但将允许其自动生效"
     },
     {
       "title": "Brain-Like Computing Is Coming to Consumers in 2027",
@@ -1164,7 +1196,8 @@
       "date": "2026-12-28T15:00:03.000Z",
       "source": "IEEE Spectrum AI",
       "category": "AI 媒体",
-      "feedId": "ieee"
+      "feedId": "ieee",
+      "titleZh": "类脑计算将于2027年进入消费市场"
     },
     {
       "title": "I’m ready to hand my inbox over to AI",
@@ -1172,7 +1205,8 @@
       "date": "2026-12-28T13:00:00.000Z",
       "source": "The Verge AI",
       "category": "AI 媒体",
-      "feedId": "verge"
+      "feedId": "verge",
+      "titleZh": "我准备把收件箱交给AI打理了"
     },
     {
       "title": "The year AI broke our faith in the written world",
@@ -1180,7 +1214,8 @@
       "date": "2026-12-28T12:30:00.000Z",
       "source": "The Verge AI",
       "category": "AI 媒体",
-      "feedId": "verge"
+      "feedId": "verge",
+      "titleZh": "AI摧毁我们对文字世界信任的一年"
     },
     {
       "title": "The AI race to where?",
@@ -1188,7 +1223,8 @@
       "date": "2026-12-28T12:00:00.000Z",
       "source": "The Verge AI",
       "category": "AI 媒体",
-      "feedId": "verge"
+      "feedId": "verge",
+      "titleZh": "AI竞赛的终点在哪里？"
     },
     {
       "title": "刚刚，中国第一家年销百万的新势力诞生了",
@@ -1196,7 +1232,8 @@
       "date": "2026-12-28T11:49:55.000Z",
       "source": "量子位",
       "category": "中文",
-      "feedId": "qbit"
+      "feedId": "qbit",
+      "titleZh": ""
     },
     {
       "title": "Math Drama Is Officially the Sexiest Drama",
@@ -1204,7 +1241,8 @@
       "date": "2026-12-28T11:00:00.000Z",
       "source": "Wired AI",
       "category": "AI 媒体",
-      "feedId": "wired"
+      "feedId": "wired",
+      "titleZh": "数学界的戏剧性事件正式成为最热门的话题"
     },
     {
       "title": "The Most Dangerous People on the Internet in 2026",
@@ -1212,7 +1250,8 @@
       "date": "2026-12-28T10:00:00.000Z",
       "source": "Wired AI",
       "category": "AI 媒体",
-      "feedId": "wired"
+      "feedId": "wired",
+      "titleZh": "2026年互联网上最危险的人"
     },
     {
       "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
@@ -1220,7 +1259,8 @@
       "date": "2026-12-28T09:56:53.000Z",
       "source": "量子位",
       "category": "中文",
-      "feedId": "qbit"
+      "feedId": "qbit",
+      "titleZh": ""
     },
     {
       "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
@@ -1228,31 +1268,8 @@
       "date": "2026-12-28T09:03:02.000Z",
       "source": "量子位",
       "category": "中文",
-      "feedId": "qbit"
-    },
-    {
-      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
-      "link": "https://www.qbitai.com/2026/12/519945.html",
-      "date": "2026-12-28T07:32:44.000Z",
-      "source": "量子位",
-      "category": "中文",
-      "feedId": "qbit"
-    },
-    {
-      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
-      "link": "https://www.qbitai.com/2026/12/519915.html",
-      "date": "2026-12-28T07:02:16.000Z",
-      "source": "量子位",
-      "category": "中文",
-      "feedId": "qbit"
-    },
-    {
-      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
-      "link": "https://www.qbitai.com/2026/12/519897.html",
-      "date": "2026-12-28T05:51:57.000Z",
-      "source": "量子位",
-      "category": "中文",
-      "feedId": "qbit"
+      "feedId": "qbit",
+      "titleZh": ""
     },
     {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -1260,7 +1277,8 @@
       "date": "2026-12-27T22:15:00.000Z",
       "source": "TechCrunch AI",
       "category": "AI 媒体",
-      "feedId": "techcrunch"
+      "feedId": "techcrunch",
+      "titleZh": "特朗普警告共和党人：芯片出口法案将使台湾遭受攻击变得“不可避免”"
     },
     {
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -1268,7 +1286,8 @@
       "date": "2026-12-27T19:32:22.000Z",
       "source": "TechCrunch AI",
       "category": "AI 媒体",
-      "feedId": "techcrunch"
+      "feedId": "techcrunch",
+      "titleZh": "谷歌称将增加防护措施，防止Gemini削弱加密技术"
     },
     {
       "title": "Asia-Pacific ends 2026 on high cyber alert",
@@ -1276,15 +1295,8 @@
       "date": "2026-12-27T17:00:00.000Z",
       "source": "TechCrunch AI",
       "category": "AI 媒体",
-      "feedId": "techcrunch"
-    },
-    {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "date": "2026-12-27T14:50:31.000Z",
-      "source": "Google DeepMind",
-      "category": "AI 官方",
-      "feedId": "deepmind"
+      "feedId": "techcrunch",
+      "titleZh": "亚太地区在高度网络警戒中结束2026年"
     },
     {
       "title": "Vibe Printing Is the Future of Manufacturing",
@@ -1292,7 +1304,8 @@
       "date": "2026-12-27T11:00:00.000Z",
       "source": "Wired AI",
       "category": "AI 媒体",
-      "feedId": "wired"
+      "feedId": "wired",
+      "titleZh": "“氛围打印”是制造业的未来"
     },
     {
       "title": "It’s Official. I’m a Widget Guy Now",
@@ -1300,7 +1313,8 @@
       "date": "2026-12-27T10:30:00.000Z",
       "source": "Wired AI",
       "category": "AI 媒体",
-      "feedId": "wired"
+      "feedId": "wired",
+      "titleZh": "正式宣布：我现在是个小组件爱好者了"
     },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -1308,7 +1322,8 @@
       "date": "2026-12-26T21:30:32.000Z",
       "source": "TechCrunch AI",
       "category": "AI 媒体",
-      "feedId": "techcrunch"
+      "feedId": "techcrunch",
+      "titleZh": "据报道，朝鲜加密货币黑客攻击由AI和社会工程学驱动"
     },
     {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -1316,7 +1331,8 @@
       "date": "2026-12-26T18:25:12.000Z",
       "source": "TechCrunch AI",
       "category": "AI 媒体",
-      "feedId": "techcrunch"
+      "feedId": "techcrunch",
+      "titleZh": "研究发现，当用户反驳时，AI聊天机器人会放弃安全的医疗建议"
     },
     {
       "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
@@ -1324,7 +1340,8 @@
       "date": "2026-12-26T15:00:02.000Z",
       "source": "IEEE Spectrum AI",
       "category": "AI 媒体",
-      "feedId": "ieee"
+      "feedId": "ieee",
+      "titleZh": "高耗能数据中心在2027年迎来模拟芯片"
     },
     {
       "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
@@ -1332,7 +1349,8 @@
       "date": "2026-12-26T10:30:00.000Z",
       "source": "Wired AI",
       "category": "AI 媒体",
-      "feedId": "wired"
+      "feedId": "wired",
+      "titleZh": "Google Gemini AI Gems 升级为技能，且对所有人免费开放"
     },
     {
       "title": "You’ll Need to Update Your Phone More Often Now",
@@ -1340,7 +1358,8 @@
       "date": "2026-12-26T10:00:00.000Z",
       "source": "Wired AI",
       "category": "AI 媒体",
-      "feedId": "wired"
+      "feedId": "wired",
+      "titleZh": "你现在需要更频繁地更新手机了"
     },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -1348,7 +1367,8 @@
       "date": "2026-12-25T23:25:29.000Z",
       "source": "TechCrunch AI",
       "category": "AI 媒体",
-      "feedId": "techcrunch"
+      "feedId": "techcrunch",
+      "titleZh": "2026年是AI“节奏性离职”成为常态的一年"
     },
     {
       "title": "Jensen Huang and the dark side of the founder myth",
@@ -1356,7 +1376,8 @@
       "date": "2026-12-25T12:00:00.000Z",
       "source": "The Verge AI",
       "category": "AI 媒体",
-      "feedId": "verge"
+      "feedId": "verge",
+      "titleZh": "黄仁勋与创始人神话的阴暗面"
     },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -1364,7 +1385,8 @@
       "date": "2026-12-24T22:32:42.000Z",
       "source": "TechCrunch AI",
       "category": "AI 媒体",
-      "feedId": "techcrunch"
+      "feedId": "techcrunch",
+      "titleZh": "为OpenAI的“反资本主义”诗人AI智能体辩护"
     },
     {
       "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
@@ -1372,7 +1394,8 @@
       "date": "2026-12-24T11:00:00.000Z",
       "source": "Wired AI",
       "category": "AI 媒体",
-      "feedId": "wired"
+      "feedId": "wired",
+      "titleZh": "互联网学会不再担忧并拥抱虚假内容的一年"
     },
     {
       "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
@@ -1380,7 +1403,8 @@
       "date": "2026-12-24T11:00:00.000Z",
       "source": "Wired AI",
       "category": "AI 媒体",
-      "feedId": "wired"
+      "feedId": "wired",
+      "titleZh": "硅谷正在经历精神觉醒，从教皇开始"
     },
     {
       "title": "AI is giving people an extreme case of future shock",
@@ -1388,7 +1412,8 @@
       "date": "2026-12-24T10:00:00.000Z",
       "source": "MIT Technology Review AI",
       "category": "AI 媒体",
-      "feedId": "mittr"
+      "feedId": "mittr",
+      "titleZh": "AI正在引发人们极端的“未来冲击”"
     },
     {
       "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
@@ -1396,7 +1421,8 @@
       "date": "2026-12-24T08:09:05.000Z",
       "source": "Latent Space AI News",
       "category": "周报/研究",
-      "feedId": "latent"
+      "feedId": "latent",
+      "titleZh": "[AI新闻] OpenAI (EIM-1)、Anthropic与思维机器的智能体监管"
     },
     {
       "title": "See the data behind our investigation of deaths at the border",
@@ -1404,7 +1430,8 @@
       "date": "2026-12-23T17:00:00.000Z",
       "source": "MIT Technology Review AI",
       "category": "AI 媒体",
-      "feedId": "mittr"
+      "feedId": "mittr",
+      "titleZh": "查看我们调查边境死亡事件背后的数据"
     },
     {
       "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
@@ -1412,7 +1439,8 @@
       "date": "2026-12-23T17:00:00.000Z",
       "source": "MIT Technology Review AI",
       "category": "AI 媒体",
-      "feedId": "mittr"
+      "feedId": "mittr",
+      "titleZh": "联邦监控录像本可揭示边境死亡真相，但当地调查人员却看不到"
     },
     {
       "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
@@ -1420,7 +1448,8 @@
       "date": "2026-12-23T12:17:45.000Z",
       "source": "IEEE Spectrum AI",
       "category": "AI 媒体",
-      "feedId": "ieee"
+      "feedId": "ieee",
+      "titleZh": "微流控技术能解决数据中心最大的冷却难题吗？"
     },
     {
       "title": "[AINews] The $100M market for your company's data",
@@ -1428,7 +1457,8 @@
       "date": "2026-12-23T07:44:11.000Z",
       "source": "Latent Space AI News",
       "category": "周报/研究",
-      "feedId": "latent"
+      "feedId": "latent",
+      "titleZh": "[AI新闻] 企业数据价值1亿美元的市场"
     },
     {
       "title": "Animating worlds",
@@ -1436,7 +1466,8 @@
       "date": "2026-12-23T00:00:00.000Z",
       "source": "OpenAI News",
       "category": "AI 官方",
-      "feedId": "openai"
+      "feedId": "openai",
+      "titleZh": "动画世界"
     },
     {
       "title": "A Sonnet for Another Machine",
@@ -1444,7 +1475,8 @@
       "date": "2026-12-23T00:00:00.000Z",
       "source": "OpenAI News",
       "category": "AI 官方",
-      "feedId": "openai"
+      "feedId": "openai",
+      "titleZh": "献给另一台机器的十四行诗"
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -1452,15 +1484,8 @@
       "date": "2026-12-22T19:00:00.000Z",
       "source": "OpenAI News",
       "category": "AI 官方",
-      "feedId": "openai"
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "date": "2026-12-22T14:02:46.000Z",
-      "source": "Google DeepMind",
-      "category": "AI 官方",
-      "feedId": "deepmind"
+      "feedId": "openai",
+      "titleZh": "全新的金融服务版ChatGPT通过GPT-6.3 Astra变得更智能"
     },
     {
       "title": "AI’s Next New Thing Could Be an Old Idea",
@@ -1468,7 +1493,8 @@
       "date": "2026-12-22T14:00:01.000Z",
       "source": "IEEE Spectrum AI",
       "category": "AI 媒体",
-      "feedId": "ieee"
+      "feedId": "ieee",
+      "titleZh": "AI的下一个新事物可能是个旧点子"
     },
     {
       "title": "An update on OpenAI’s approach to safety cases",
@@ -1476,7 +1502,8 @@
       "date": "2026-12-22T12:00:00.000Z",
       "source": "OpenAI News",
       "category": "AI 官方",
-      "feedId": "openai"
+      "feedId": "openai",
+      "titleZh": "关于OpenAI安全案例方法的最新进展"
     },
     {
       "title": "AI in science: 5 existential questions, answered",
@@ -1484,7 +1511,8 @@
       "date": "2026-12-22T10:00:00.000Z",
       "source": "MIT Technology Review AI",
       "category": "AI 媒体",
-      "feedId": "mittr"
+      "feedId": "mittr",
+      "titleZh": "科学领域的AI：5个存在主义问题的解答"
     },
     {
       "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
@@ -1492,7 +1520,8 @@
       "date": "2026-12-22T03:18:21.000Z",
       "source": "Latent Space AI News",
       "category": "周报/研究",
-      "feedId": "latent"
+      "feedId": "latent",
+      "titleZh": "[AI新闻] Claude Opus 5.6与Sonnet 5.6实现SOTA大模型，智能成本降低10倍，深陷#DeClaude争议"
     },
     {
       "title": "Opening an OpenAI Office in Canada",
@@ -1500,7 +1529,8 @@
       "date": "2026-12-22T00:00:00.000Z",
       "source": "OpenAI News",
       "category": "AI 官方",
-      "feedId": "openai"
+      "feedId": "openai",
+      "titleZh": "OpenAI在加拿大开设新办公室"
     },
     {
       "title": "Why biologists sense an AI reckoning ahead",
@@ -1508,23 +1538,8 @@
       "date": "2026-12-21T19:26:41.000Z",
       "source": "MIT Technology Review AI",
       "category": "AI 媒体",
-      "feedId": "mittr"
-    },
-    {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "date": "2026-12-21T18:12:39.000Z",
-      "source": "Hugging Face Blog",
-      "category": "AI 官方",
-      "feedId": "hf"
-    },
-    {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "date": "2026-12-21T17:08:49.000Z",
-      "source": "Hugging Face Blog",
-      "category": "AI 官方",
-      "feedId": "hf"
+      "feedId": "mittr",
+      "titleZh": "为什么生物学家预感AI即将迎来清算"
     },
     {
       "title": "The Top 6 Tech Policy Stories of 2026",
@@ -1532,7 +1547,8 @@
       "date": "2026-12-21T16:00:02.000Z",
       "source": "IEEE Spectrum AI",
       "category": "AI 媒体",
-      "feedId": "ieee"
+      "feedId": "ieee",
+      "titleZh": "2026年六大科技政策新闻"
     },
     {
       "title": "70 of our most helpful tips and prompts of 2026",
@@ -1540,7 +1556,8 @@
       "date": "2026-12-21T16:00:00.000Z",
       "source": "Google AI Blog",
       "category": "AI 官方",
-      "feedId": "googleai"
+      "feedId": "googleai",
+      "titleZh": "2026年70个最有用的提示词与技巧"
     },
     {
       "title": "Introducing OpenAI Voyager",
@@ -1548,7 +1565,8 @@
       "date": "2026-12-21T14:00:00.000Z",
       "source": "OpenAI News",
       "category": "AI 官方",
-      "feedId": "openai"
+      "feedId": "openai",
+      "titleZh": "OpenAI Voyager发布"
     },
     {
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -1556,7 +1574,8 @@
       "date": "2026-12-21T06:00:00.000Z",
       "source": "OpenAI News",
       "category": "AI 官方",
-      "feedId": "openai"
+      "feedId": "openai",
+      "titleZh": "GPT-Ada助力物理学家攻克数十年难题"
     },
     {
       "title": "The next generation of game development",
@@ -1564,7 +1583,8 @@
       "date": "2026-12-21T05:44:00.000Z",
       "source": "OpenAI News",
       "category": "AI 官方",
-      "feedId": "openai"
+      "feedId": "openai",
+      "titleZh": "游戏开发的下一代技术"
     },
     {
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
@@ -1572,7 +1592,8 @@
       "date": "2026-12-21T00:00:00.000Z",
       "source": "OpenAI News",
       "category": "AI 官方",
-      "feedId": "openai"
+      "feedId": "openai",
+      "titleZh": "Hebbia利用GPT-6.3以减少40%的步骤获得正确答案"
     },
     {
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
@@ -1580,7 +1601,8 @@
       "date": "2026-12-21T00:00:00.000Z",
       "source": "OpenAI News",
       "category": "AI 官方",
-      "feedId": "openai"
+      "feedId": "openai",
+      "titleZh": "Daybreak发布GPT-6.2 Cyber及网络关键模型"
     },
     {
       "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
@@ -1588,7 +1610,8 @@
       "date": "2026-12-19T14:00:01.000Z",
       "source": "IEEE Spectrum AI",
       "category": "AI 媒体",
-      "feedId": "ieee"
+      "feedId": "ieee",
+      "titleZh": "加州强制大型科技公司标记媒体内容以揭露深度伪造"
     },
     {
       "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
@@ -1596,7 +1619,8 @@
       "date": "2026-12-19T06:17:33.000Z",
       "source": "Latent Space AI News",
       "category": "周报/研究",
-      "feedId": "latent"
+      "feedId": "latent",
+      "titleZh": "[AI新闻] OpenAI、Google与Thinking Machines推出实时Duplex AI，成本低于最低工资！另有Atlassian CEO播客"
     },
     {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -1604,7 +1628,8 @@
       "date": "2026-12-18T16:00:00.000Z",
       "source": "Google AI Blog",
       "category": "AI 官方",
-      "feedId": "googleai"
+      "feedId": "googleai",
+      "titleZh": "Google 2026年度回顾：代理人时代的科研突破"
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -1612,7 +1637,8 @@
       "date": "2026-12-18T11:30:00.000Z",
       "source": "OpenAI News",
       "category": "AI 官方",
-      "feedId": "openai"
+      "feedId": "openai",
+      "titleZh": "保持参与：衡量人类对代理人辅助AI研究的监督"
     },
     {
       "title": "How we built Intelligent UI in ChatGPT",
@@ -1620,7 +1646,8 @@
       "date": "2026-12-18T08:00:00.000Z",
       "source": "OpenAI News",
       "category": "AI 官方",
-      "feedId": "openai"
+      "feedId": "openai",
+      "titleZh": "我们如何构建ChatGPT的智能UI"
     },
     {
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -1628,7 +1655,8 @@
       "date": "2026-12-18T08:00:00.000Z",
       "source": "OpenAI News",
       "category": "AI 官方",
-      "feedId": "openai"
+      "feedId": "openai",
+      "titleZh": "发布支持全双工视频的GPT-Live-1.2"
     },
     {
       "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
@@ -1636,7 +1664,8 @@
       "date": "2026-12-18T03:39:31.000Z",
       "source": "Latent Space AI News",
       "category": "周报/研究",
-      "feedId": "latent"
+      "feedId": "latent",
+      "titleZh": "[AI新闻] Claude Conjectures：投入高达1亿美元验证230万条AI生成线索的假设"
     },
     {
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
@@ -1644,7 +1673,8 @@
       "date": "2026-12-18T00:00:00.000Z",
       "source": "OpenAI News",
       "category": "AI 官方",
-      "feedId": "openai"
+      "feedId": "openai",
+      "titleZh": "Qodo代码审查速度提升1.5倍，Token消耗减少50%"
     },
     {
       "title": "Market beyond your means",
@@ -1652,31 +1682,8 @@
       "date": "2026-12-18T00:00:00.000Z",
       "source": "OpenAI News",
       "category": "AI 官方",
-      "feedId": "openai"
-    },
-    {
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "date": "2026-12-18T00:00:00.000Z",
-      "source": "Hugging Face Blog",
-      "category": "AI 官方",
-      "feedId": "hf"
-    },
-    {
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "date": "2026-12-17T19:24:18.000Z",
-      "source": "Hugging Face Blog",
-      "category": "AI 官方",
-      "feedId": "hf"
-    },
-    {
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "date": "2026-12-17T17:52:43.000Z",
-      "source": "Hugging Face Blog",
-      "category": "AI 官方",
-      "feedId": "hf"
+      "feedId": "openai",
+      "titleZh": "超越能力的营销"
     },
     {
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
@@ -1684,7 +1691,8 @@
       "date": "2026-12-17T17:00:35.000Z",
       "source": "NVIDIA Blog",
       "category": "AI 官方",
-      "feedId": "nvidia"
+      "feedId": "nvidia",
+      "titleZh": "进入全宇宙：开发者如何利用前沿AI代理将创意转化为模拟"
     },
     {
       "title": "Introducing EmbeddingGemma for Biomedicine",
@@ -1692,7 +1700,8 @@
       "date": "2026-12-17T17:00:00.000Z",
       "source": "Google AI Blog",
       "category": "AI 官方",
-      "feedId": "googleai"
+      "feedId": "googleai",
+      "titleZh": "发布用于生物医学的EmbeddingGemma"
     },
     {
       "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
@@ -1700,7 +1709,8 @@
       "date": "2026-12-17T17:00:00.000Z",
       "source": "Google AI Blog",
       "category": "AI 官方",
-      "feedId": "googleai"
+      "feedId": "googleai",
+      "titleZh": "尝试全新的iOS版Google Finance应用，获取实时市场数据与即时洞察"
     },
     {
       "title": "Could Hardwired Hardware Pause Frontier AI Development?",
@@ -1708,7 +1718,8 @@
       "date": "2026-12-17T14:00:01.000Z",
       "source": "IEEE Spectrum AI",
       "category": "AI 媒体",
-      "feedId": "ieee"
+      "feedId": "ieee",
+      "titleZh": "硬连线硬件会阻碍前沿AI发展吗？"
     },
     {
       "title": "What artists taught us about creative tools in 2026",
@@ -1716,7 +1727,8 @@
       "date": "2026-12-17T14:00:00.000Z",
       "source": "Google AI Blog",
       "category": "AI 官方",
-      "feedId": "googleai"
+      "feedId": "googleai",
+      "titleZh": "2026年艺术家教会我们关于创意工具的那些事"
     },
     {
       "title": "These 10 charts show what changed in AI in 2026",
@@ -1724,7 +1736,8 @@
       "date": "2026-12-17T09:40:09.000Z",
       "source": "MIT Technology Review AI",
       "category": "AI 媒体",
-      "feedId": "mittr"
+      "feedId": "mittr",
+      "titleZh": "这10张图表揭示了2026年AI的变化"
     },
     {
       "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
@@ -1732,39 +1745,8 @@
       "date": "2026-12-17T08:45:17.000Z",
       "source": "Latent Space AI News",
       "category": "周报/研究",
-      "feedId": "latent"
-    },
-    {
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "date": "2026-12-17T00:00:00.000Z",
-      "source": "Hugging Face Blog",
-      "category": "AI 官方",
-      "feedId": "hf"
-    },
-    {
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "link": "https://huggingface.co/blog/smolswarm",
-      "date": "2026-12-17T00:00:00.000Z",
-      "source": "Hugging Face Blog",
-      "category": "AI 官方",
-      "feedId": "hf"
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "date": "2026-12-16T20:03:38.000Z",
-      "source": "Google DeepMind",
-      "category": "AI 官方",
-      "feedId": "deepmind"
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "date": "2026-12-16T16:00:35.000Z",
-      "source": "Google DeepMind",
-      "category": "AI 官方",
-      "feedId": "deepmind"
+      "feedId": "latent",
+      "titleZh": "[AI新闻] Gemini Titanium：前沿蓝/红队网络安全"
     },
     {
       "title": "The Solution to AI Slop Code May Be Formal Verification",
@@ -1772,7 +1754,8 @@
       "date": "2026-12-16T16:00:02.000Z",
       "source": "IEEE Spectrum AI",
       "category": "AI 媒体",
-      "feedId": "ieee"
+      "feedId": "ieee",
+      "titleZh": "解决AI垃圾代码的方案可能是形式化验证"
     },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -1780,7 +1763,8 @@
       "date": "2026-12-16T16:00:00.000Z",
       "source": "Google AI Blog",
       "category": "AI 官方",
-      "feedId": "googleai"
+      "feedId": "googleai",
+      "titleZh": "利用Gemini Titanium推进前沿网络防御"
     },
     {
       "title": "Bots have taken over the internet. The data confirms it",
@@ -1788,7 +1772,8 @@
       "date": "2026-12-16T14:00:00.000Z",
       "source": "MIT Technology Review AI",
       "category": "AI 媒体",
-      "feedId": "mittr"
+      "feedId": "mittr",
+      "titleZh": "机器人已占领互联网，数据证实了这一点"
     },
     {
       "title": "Modernizing enterprise infrastructure for AI",
@@ -1796,7 +1781,8 @@
       "date": "2026-12-16T13:30:00.000Z",
       "source": "MIT Technology Review AI",
       "category": "AI 媒体",
-      "feedId": "mittr"
+      "feedId": "mittr",
+      "titleZh": "为AI实现企业基础设施现代化"
     },
     {
       "title": "Making data security an advantage in the AI era",
@@ -1804,15 +1790,8 @@
       "date": "2026-12-16T13:00:00.000Z",
       "source": "MIT Technology Review AI",
       "category": "AI 媒体",
-      "feedId": "mittr"
-    },
-    {
-      "title": "Hugging Face Memo Series",
-      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "date": "2026-12-16T12:20:44.000Z",
-      "source": "Hugging Face Blog",
-      "category": "AI 官方",
-      "feedId": "hf"
+      "feedId": "mittr",
+      "titleZh": "在AI时代将数据安全转化为优势"
     },
     {
       "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
@@ -1820,23 +1799,8 @@
       "date": "2026-12-16T05:10:37.000Z",
       "source": "Latent Space AI News",
       "category": "周报/研究",
-      "feedId": "latent"
-    },
-    {
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "link": "https://huggingface.co/blog/tokenizers-v1-release",
-      "date": "2026-12-16T00:00:00.000Z",
-      "source": "Hugging Face Blog",
-      "category": "AI 官方",
-      "feedId": "hf"
-    },
-    {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "date": "2026-12-15T18:01:30.000Z",
-      "source": "Google DeepMind",
-      "category": "AI 官方",
-      "feedId": "deepmind"
+      "feedId": "latent",
+      "titleZh": "[AI新闻] GPT-6.3：还原碎纸，震撼人心"
     },
     {
       "title": "A more helpful creative agent in Google Flow",
@@ -1844,15 +1808,8 @@
       "date": "2026-12-15T18:00:00.000Z",
       "source": "Google AI Blog",
       "category": "AI 官方",
-      "feedId": "googleai"
-    },
-    {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "date": "2026-12-15T17:53:30.000Z",
-      "source": "Google DeepMind",
-      "category": "AI 官方",
-      "feedId": "deepmind"
+      "feedId": "googleai",
+      "titleZh": "Google Flow中更实用的创意代理"
     },
     {
       "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -1860,23 +1817,8 @@
       "date": "2026-12-15T17:30:00.000Z",
       "source": "Google AI Blog",
       "category": "AI 官方",
-      "feedId": "googleai"
-    },
-    {
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "date": "2026-12-15T15:47:52.000Z",
-      "source": "Hugging Face Blog",
-      "category": "AI 官方",
-      "feedId": "hf"
-    },
-    {
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "date": "2026-12-15T15:13:08.000Z",
-      "source": "Hugging Face Blog",
-      "category": "AI 官方",
-      "feedId": "hf"
+      "feedId": "googleai",
+      "titleZh": "Gemini 4如何助力科学家加速研究"
     },
     {
       "title": "How scientists really use AI, according to new data",
@@ -1884,7 +1826,8 @@
       "date": "2026-12-15T15:00:00.000Z",
       "source": "Google AI Blog",
       "category": "AI 官方",
-      "feedId": "googleai"
+      "feedId": "googleai",
+      "titleZh": "新数据显示科学家如何真正使用AI"
     },
     {
       "title": "3 things we learned from 60 million AI interactions",
@@ -1892,7 +1835,8 @@
       "date": "2026-12-15T14:00:00.000Z",
       "source": "Google AI Blog",
       "category": "AI 官方",
-      "feedId": "googleai"
+      "feedId": "googleai",
+      "titleZh": "从6000万次AI交互中我们学到的3件事"
     },
     {
       "title": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
@@ -1900,15 +1844,8 @@
       "date": "2026-12-15T13:00:01.000Z",
       "source": "IEEE Spectrum AI",
       "category": "AI 媒体",
-      "feedId": "ieee"
-    },
-    {
-      "title": "Gemini Decision 2: A frontier decision model",
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "date": "2026-12-15T09:55:26.000Z",
-      "source": "Google DeepMind",
-      "category": "AI 官方",
-      "feedId": "deepmind"
+      "feedId": "ieee",
+      "titleZh": "中国初创公司为2G手机和小型机器人构建AI微模型"
     },
     {
       "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
@@ -1916,7 +1853,8 @@
       "date": "2026-12-15T09:00:02.000Z",
       "source": "IEEE Spectrum AI",
       "category": "AI 媒体",
-      "feedId": "ieee"
+      "feedId": "ieee",
+      "titleZh": "TARSBOT如何将具身智能从演示推向工厂车间"
     },
     {
       "title": "AI taught robots to think. Now they need to learn to move.",
@@ -1924,7 +1862,8 @@
       "date": "2026-12-15T08:24:23.000Z",
       "source": "MIT Technology Review AI",
       "category": "AI 媒体",
-      "feedId": "mittr"
+      "feedId": "mittr",
+      "titleZh": "AI教会了机器人思考，现在它们需要学习移动"
     },
     {
       "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
@@ -1932,23 +1871,8 @@
       "date": "2026-12-15T07:03:53.000Z",
       "source": "Latent Space AI News",
       "category": "周报/研究",
-      "feedId": "latent"
-    },
-    {
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "link": "https://huggingface.co/blog/diffusersjs",
-      "date": "2026-12-15T00:00:00.000Z",
-      "source": "Hugging Face Blog",
-      "category": "AI 官方",
-      "feedId": "hf"
-    },
-    {
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "link": "https://huggingface.co/blog/phonon-small",
-      "date": "2026-12-15T00:00:00.000Z",
-      "source": "Hugging Face Blog",
-      "category": "AI 官方",
-      "feedId": "hf"
+      "feedId": "latent",
+      "titleZh": "[AI新闻] OpenAI的Skydive实现10倍至26倍的实时计算机使用速度提升"
     },
     {
       "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
@@ -1956,7 +1880,8 @@
       "date": "2026-12-14T17:01:03.000Z",
       "source": "Microsoft Research",
       "category": "AI 官方",
-      "feedId": "msr"
+      "feedId": "msr",
+      "titleZh": "小模型编辑可消除AI拒绝行为，但基于训练的防御依然存在"
     },
     {
       "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
@@ -1964,7 +1889,8 @@
       "date": "2026-12-14T17:00:57.000Z",
       "source": "NVIDIA Blog",
       "category": "AI 官方",
-      "feedId": "nvidia"
+      "feedId": "nvidia",
+      "titleZh": "当AI模型不断进步时，企业应该投资什么？"
     },
     {
       "title": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
@@ -1972,7 +1898,8 @@
       "date": "2026-12-14T15:30:01.000Z",
       "source": "IEEE Spectrum AI",
       "category": "AI 媒体",
-      "feedId": "ieee"
+      "feedId": "ieee",
+      "titleZh": "AI代理引导机器人以更动态的笔触绘画"
     },
     {
       "title": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
@@ -1980,7 +1907,8 @@
       "date": "2026-12-14T13:00:01.000Z",
       "source": "IEEE Spectrum AI",
       "category": "AI 媒体",
-      "feedId": "ieee"
+      "feedId": "ieee",
+      "titleZh": "AI代理正在处理人们的资金——如果它们犯错怎么办？"
     },
     {
       "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
@@ -1988,7 +1916,8 @@
       "date": "2026-12-12T14:00:01.000Z",
       "source": "IEEE Spectrum AI",
       "category": "AI 媒体",
-      "feedId": "ieee"
+      "feedId": "ieee",
+      "titleZh": "取证分析揭示开源权重AI模型的芯片来源"
     },
     {
       "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
@@ -1996,7 +1925,8 @@
       "date": "2026-12-12T04:30:34.000Z",
       "source": "Latent Space AI News",
       "category": "周报/研究",
-      "feedId": "latent"
+      "feedId": "latent",
+      "titleZh": "[AI新闻] GPT-6.3 Astra：OpenAI 11周年礼物，更智能、任务成本降低3倍、原生音视频、强大的3D渲染及持久模式"
     },
     {
       "title": "[AINews] TRACE Act tracks Open Weights Downloads",
@@ -2004,15 +1934,8 @@
       "date": "2026-12-12T01:57:00.000Z",
       "source": "Latent Space AI News",
       "category": "周报/研究",
-      "feedId": "latent"
-    },
-    {
-      "title": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "date": "2026-12-11T14:59:34.000Z",
-      "source": "Google DeepMind",
-      "category": "AI 官方",
-      "feedId": "deepmind"
+      "feedId": "latent",
+      "titleZh": "[AI新闻] TRACE法案追踪开源权重下载"
     },
     {
       "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
@@ -2020,31 +1943,8 @@
       "date": "2026-12-11T02:00:19.000Z",
       "source": "Microsoft Research",
       "category": "AI 官方",
-      "feedId": "msr"
-    },
-    {
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "link": "https://huggingface.co/blog/training-swarms-part-2",
-      "date": "2026-12-11T00:00:00.000Z",
-      "source": "Hugging Face Blog",
-      "category": "AI 官方",
-      "feedId": "hf"
-    },
-    {
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "link": "https://huggingface.co/blog/hf-s3ream",
-      "date": "2026-12-11T00:00:00.000Z",
-      "source": "Hugging Face Blog",
-      "category": "AI 官方",
-      "feedId": "hf"
-    },
-    {
-      "title": "Accurate, robust transcription for real-world audio",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "date": "2026-12-10T17:06:40.000Z",
-      "source": "Google DeepMind",
-      "category": "AI 官方",
-      "feedId": "deepmind"
+      "feedId": "msr",
+      "titleZh": "塑造AI未来：微软在NeurIPS 2026"
     },
     {
       "title": "New updates to SynthID Detector",
@@ -2052,7 +1952,8 @@
       "date": "2026-12-10T17:00:00.000Z",
       "source": "Google AI Blog",
       "category": "AI 官方",
-      "feedId": "googleai"
+      "feedId": "googleai",
+      "titleZh": "SynthID Detector新更新"
     },
     {
       "title": "Playground is expanding to more countries and languages around the world.",
@@ -2060,15 +1961,8 @@
       "date": "2026-12-10T17:00:00.000Z",
       "source": "Google AI Blog",
       "category": "AI 官方",
-      "feedId": "googleai"
-    },
-    {
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "date": "2026-12-10T13:59:25.000Z",
-      "source": "Google DeepMind",
-      "category": "AI 官方",
-      "feedId": "deepmind"
+      "feedId": "googleai",
+      "titleZh": "Playground扩展至全球更多国家和语言"
     },
     {
       "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
@@ -2076,7 +1970,8 @@
       "date": "2026-12-10T04:44:23.000Z",
       "source": "Latent Space AI News",
       "category": "周报/研究",
-      "feedId": "latent"
+      "feedId": "latent",
+      "titleZh": "[AI新闻] 个人超级智能竞赛：Muse月活用户达3000万，D14留存率32%，超越ChatGPT，好评如潮"
     },
     {
       "title": "[AINews] Nano Banana 3: Editability is All You Need",
@@ -2084,7 +1979,8 @@
       "date": "2026-12-09T12:07:44.000Z",
       "source": "Latent Space AI News",
       "category": "周报/研究",
-      "feedId": "latent"
+      "feedId": "latent",
+      "titleZh": "[AI新闻] Nano Banana 3：可编辑性至上"
     },
     {
       "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
@@ -2092,23 +1988,8 @@
       "date": "2026-12-08T16:12:03.000Z",
       "source": "NVIDIA Blog",
       "category": "AI 官方",
-      "feedId": "nvidia"
-    },
-    {
-      "title": "Introducing Gemini Helium",
-      "link": "https://deepmind.google/blog/introducing-gemini-helium/",
-      "date": "2026-12-08T14:20:38.000Z",
-      "source": "Google DeepMind",
-      "category": "AI 官方",
-      "feedId": "deepmind"
-    },
-    {
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "date": "2026-12-08T14:20:38.000Z",
-      "source": "Google DeepMind",
-      "category": "AI 官方",
-      "feedId": "deepmind"
+      "feedId": "nvidia",
+      "titleZh": "Perplexity Computer采用NVIDIA加速计算，提升生产力"
     },
     {
       "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
@@ -2116,7 +1997,8 @@
       "date": "2026-12-08T04:26:52.000Z",
       "source": "Latent Space AI News",
       "category": "周报/研究",
-      "feedId": "latent"
+      "feedId": "latent",
+      "titleZh": "[AI新闻] 2026年度百大论文与NeurIPS 2026现场报告"
     },
     {
       "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
@@ -2124,7 +2006,8 @@
       "date": "2026-12-07T23:05:46.000Z",
       "source": "NVIDIA Blog",
       "category": "AI 官方",
-      "feedId": "nvidia"
+      "feedId": "nvidia",
+      "titleZh": "NVIDIA供应商：美国制造业需要你"
     },
     {
       "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
@@ -2132,7 +2015,8 @@
       "date": "2026-12-07T22:09:17.000Z",
       "source": "NVIDIA Blog",
       "category": "AI 官方",
-      "feedId": "nvidia"
+      "feedId": "nvidia",
+      "titleZh": "NVIDIA开放模型邀请研究人员在各领域取得突破"
     },
     {
       "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
@@ -2140,7 +2024,8 @@
       "date": "2026-12-05T02:53:58.000Z",
       "source": "Latent Space AI News",
       "category": "周报/研究",
-      "feedId": "latent"
+      "feedId": "latent",
+      "titleZh": "[AI新闻] Anthropic加入OpenAI和MAI行列，展示预训练曲线"
     },
     {
       "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
@@ -2148,7 +2033,8 @@
       "date": "2026-12-03T23:53:06.000Z",
       "source": "NVIDIA Blog",
       "category": "AI 官方",
-      "feedId": "nvidia"
+      "feedId": "nvidia",
+      "titleZh": "NVIDIA Gilad Shainer：网络将服务器机架连接为“一台计算机”"
     },
     {
       "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
@@ -2156,7 +2042,8 @@
       "date": "2026-12-03T23:41:53.000Z",
       "source": "NVIDIA Blog",
       "category": "AI 官方",
-      "feedId": "nvidia"
+      "feedId": "nvidia",
+      "titleZh": "从开关到调光：NVIDIA Vladimir Troy与Warren Barkley谈数据中心与电网协同"
     },
     {
       "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
@@ -2164,7 +2051,8 @@
       "date": "2026-12-03T17:43:50.000Z",
       "source": "NVIDIA Blog",
       "category": "AI 官方",
-      "feedId": "nvidia"
+      "feedId": "nvidia",
+      "titleZh": "NVIDIA Sam Stanwyck：超级智能、模拟与纠错突破加速量子时间表"
     },
     {
       "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
@@ -2172,7 +2060,8 @@
       "date": "2026-12-03T16:00:33.000Z",
       "source": "NVIDIA Blog",
       "category": "AI 官方",
-      "feedId": "nvidia"
+      "feedId": "nvidia",
+      "titleZh": "NVIDIA Rory Kelleher：医疗领域，AI智能体走向床边与实验室"
     },
     {
       "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
@@ -2180,7 +2069,8 @@
       "date": "2026-12-02T21:58:18.000Z",
       "source": "NVIDIA Blog",
       "category": "AI 官方",
-      "feedId": "nvidia"
+      "feedId": "nvidia",
+      "titleZh": "“关键在于行动”：美国能源部Darío Gil与NVIDIA Ian Buck谈Genesis任务首年"
     },
     {
       "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
@@ -2188,7 +2078,8 @@
       "date": "2026-12-02T01:19:00.000Z",
       "source": "NVIDIA Blog",
       "category": "AI 官方",
-      "feedId": "nvidia"
+      "feedId": "nvidia",
+      "titleZh": "NVIDIA Rev Lebaredian：美国工厂复兴，实现人机协作"
     },
     {
       "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
@@ -2196,7 +2087,8 @@
       "date": "2026-12-01T23:13:57.000Z",
       "source": "NVIDIA Blog",
       "category": "AI 官方",
-      "feedId": "nvidia"
+      "feedId": "nvidia",
+      "titleZh": "NVIDIA Kari Briski：开放模型正在推动“软件开发与构建的根本性转变”"
     },
     {
       "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
@@ -2204,7 +2096,8 @@
       "date": "2026-12-01T22:23:50.000Z",
       "source": "NVIDIA Blog",
       "category": "AI 官方",
-      "feedId": "nvidia"
+      "feedId": "nvidia",
+      "titleZh": "NVIDIA Justin Boitano：构建安全可靠智能体的技术基础"
     },
     {
       "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
@@ -2212,7 +2105,8 @@
       "date": "2026-12-01T22:12:59.000Z",
       "source": "NVIDIA Blog",
       "category": "AI 官方",
-      "feedId": "nvidia"
+      "feedId": "nvidia",
+      "titleZh": "NVIDIA Ian Buck：美国超级智能基础设施正在本土建设，并迈向轨道"
     },
     {
       "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
@@ -2220,23 +2114,8 @@
       "date": "2026-12-01T18:00:22.000Z",
       "source": "NVIDIA Blog",
       "category": "AI 官方",
-      "feedId": "nvidia"
-    },
-    {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "date": "2026-12-01T17:01:46.000Z",
-      "source": "Google DeepMind",
-      "category": "AI 官方",
-      "feedId": "deepmind"
-    },
-    {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "date": "2026-12-01T16:58:29.000Z",
-      "source": "Google DeepMind",
-      "category": "AI 官方",
-      "feedId": "deepmind"
+      "feedId": "nvidia",
+      "titleZh": "NVIDIA与AWS在Amazon EC2上正式推出Vera Rubin，推进智能体与物理AI"
     },
     {
       "title": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
@@ -2244,7 +2123,8 @@
       "date": "2026-12-01T09:59:52.000Z",
       "source": "Last Week in AI",
       "category": "周报/研究",
-      "feedId": "lastweek"
+      "feedId": "lastweek",
+      "titleZh": "AI上周回顾 #349 - 黄仁勋回归，AI解决数学难题，市场波动"
     },
     {
       "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
@@ -2252,15 +2132,8 @@
       "date": "2026-11-30T17:00:54.000Z",
       "source": "Microsoft Research",
       "category": "AI 官方",
-      "feedId": "msr"
-    },
-    {
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "date": "2026-11-24T13:07:53.000Z",
-      "source": "Google DeepMind",
-      "category": "AI 官方",
-      "feedId": "deepmind"
+      "feedId": "msr",
+      "titleZh": "被遗忘还是被隐藏？AI模型遗忘能力的压力测试"
     },
     {
       "title": "Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate",
@@ -2268,7 +2141,8 @@
       "date": "2026-11-21T08:41:43.000Z",
       "source": "Last Week in AI",
       "category": "周报/研究",
-      "feedId": "lastweek"
+      "feedId": "lastweek",
+      "titleZh": "AI上周回顾 #348 - IPO回调，新GPT与Gemini，NVIDIA的命运"
     },
     {
       "title": "Can AI help build a healthier future?",
@@ -2276,7 +2150,8 @@
       "date": "2026-11-17T16:52:17.000Z",
       "source": "Microsoft Research",
       "category": "AI 官方",
-      "feedId": "msr"
+      "feedId": "msr",
+      "titleZh": "AI能助力构建更健康的未来吗？"
     },
     {
       "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
@@ -2284,7 +2159,8 @@
       "date": "2026-11-16T17:01:35.000Z",
       "source": "Microsoft Research",
       "category": "AI 官方",
-      "feedId": "msr"
+      "feedId": "msr",
+      "titleZh": "TokenEconomizer：通过经验学习提升AI编程智能体效率"
     },
     {
       "title": "Microsoft Research Focus – Edition #98",
@@ -2292,7 +2168,8 @@
       "date": "2026-11-12T21:31:57.000Z",
       "source": "Microsoft Research",
       "category": "AI 官方",
-      "feedId": "msr"
+      "feedId": "msr",
+      "titleZh": "微软研究院焦点 – 第98期"
     },
     {
       "title": "Last Week (Month) in AI #347 - Nvidia's spy, Anthropic's $1.4T IPO, AI's blue wave",
@@ -2300,7 +2177,8 @@
       "date": "2026-11-11T14:21:42.000Z",
       "source": "Last Week in AI",
       "category": "周报/研究",
-      "feedId": "lastweek"
+      "feedId": "lastweek",
+      "titleZh": "AI上周（月）回顾 #347 - Nvidia的间谍、Anthropic的1.4万亿美元IPO、AI的蓝色浪潮"
     },
     {
       "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
@@ -2308,7 +2186,8 @@
       "date": "2026-11-10T20:52:56.000Z",
       "source": "Microsoft Research",
       "category": "AI 官方",
-      "feedId": "msr"
+      "feedId": "msr",
+      "titleZh": "Lazare, veni foras：重编程休眠神经元以植入AI代理后门"
     },
     {
       "title": "Formally verifying agent-written full-stack web apps with PDD Kit",
@@ -2316,7 +2195,8 @@
       "date": "2026-11-05T16:00:00.000Z",
       "source": "Microsoft Research",
       "category": "AI 官方",
-      "feedId": "msr"
+      "feedId": "msr",
+      "titleZh": "使用PDD Kit形式化验证代理编写的全栈Web应用"
     },
     {
       "title": "Learn the rules: The hacker mindset",
@@ -2324,7 +2204,8 @@
       "date": "2026-11-03T17:14:38.000Z",
       "source": "Microsoft Research",
       "category": "AI 官方",
-      "feedId": "msr"
+      "feedId": "msr",
+      "titleZh": "学习规则：黑客思维"
     },
     {
       "title": "From synthetic enterprise data evaluations to real Microsoft Copilot AI confidence",
@@ -2332,7 +2213,8 @@
       "date": "2026-10-30T13:05:28.000Z",
       "source": "Microsoft Research",
       "category": "AI 官方",
-      "feedId": "msr"
+      "feedId": "msr",
+      "titleZh": "从合成企业数据评估到真实的Microsoft Copilot AI信心"
     },
     {
       "title": "Last Week in AI #346 - 719 math manuscripts, 2 Western open models, 1 more safety resignation",
@@ -2340,7 +2222,8 @@
       "date": "2026-10-09T05:06:58.000Z",
       "source": "Last Week in AI",
       "category": "周报/研究",
-      "feedId": "lastweek"
+      "feedId": "lastweek",
+      "titleZh": "AI上周回顾 #346 - 719篇数学手稿、2个西方开源模型、1次安全辞职"
     },
     {
       "title": "LWiAI Podcast #258 - Opus 5.5, Sol and Luna, Muse, DeepSeek-V4.1-Flash, Xi",
@@ -2348,7 +2231,8 @@
       "date": "2026-10-03T07:32:03.000Z",
       "source": "Last Week in AI",
       "category": "周报/研究",
-      "feedId": "lastweek"
+      "feedId": "lastweek",
+      "titleZh": "LWiAI播客 #258 - Opus 5.5、Sol和Luna、Muse、DeepSeek-V4.1-Flash、Xi"
     },
     {
       "title": "Last Week in AI #345 - 5 new models, 9 misalignment incidents, some Dots",
@@ -2356,7 +2240,8 @@
       "date": "2026-09-30T11:23:54.000Z",
       "source": "Last Week in AI",
       "category": "周报/研究",
-      "feedId": "lastweek"
+      "feedId": "lastweek",
+      "titleZh": "AI上周回顾 #345 - 5个新模型、9起失准事件、一些Dots"
     },
     {
       "title": "LWiAI Podcast #257 - GPT 6 Astra, AI Extinction, Security Incidents",
@@ -2364,7 +2249,8 @@
       "date": "2026-09-24T09:12:28.000Z",
       "source": "Last Week in AI",
       "category": "周报/研究",
-      "feedId": "lastweek"
+      "feedId": "lastweek",
+      "titleZh": "LWiAI播客 #257 - GPT 6 Astra、AI灭绝、安全事件"
     },
     {
       "title": "Last Week in AI #344 - Navier–Stokes, Pacing the Frontier, AI Misuse",
@@ -2372,7 +2258,8 @@
       "date": "2026-09-17T08:02:55.000Z",
       "source": "Last Week in AI",
       "category": "周报/研究",
-      "feedId": "lastweek"
+      "feedId": "lastweek",
+      "titleZh": "AI上周回顾 #344 - Navier–Stokes、跟进前沿、AI滥用"
     },
     {
       "title": "LWiAI Podcast #256 - Fable 5.1, Astra Tease, Gemini 3.8 Flash",
@@ -2380,7 +2267,8 @@
       "date": "2026-09-09T08:01:40.000Z",
       "source": "Last Week in AI",
       "category": "周报/研究",
-      "feedId": "lastweek"
+      "feedId": "lastweek",
+      "titleZh": "LWiAI播客 #256 - Fable 5.1、Astra预告、Gemini 3.8 Flash"
     },
     {
       "title": "Last Week in AI #343 - GPT-6, OpenAI’s agents chatted on a wiki, Fable 5.1",
@@ -2388,7 +2276,8 @@
       "date": "2026-09-07T13:02:49.000Z",
       "source": "Last Week in AI",
       "category": "周报/研究",
-      "feedId": "lastweek"
+      "feedId": "lastweek",
+      "titleZh": "AI上周回顾 #343 - GPT-6、OpenAI代理在维基上聊天、Fable 5.1"
     },
     {
       "title": "LWiAI Podcast #255 - Gemini 3.7, Jalapeño, Qwen 3.8, Drones",
@@ -2396,7 +2285,8 @@
       "date": "2026-08-31T08:20:04.000Z",
       "source": "Last Week in AI",
       "category": "周报/研究",
-      "feedId": "lastweek"
+      "feedId": "lastweek",
+      "titleZh": "LWiAI播客 #255 - Gemini 3.7、Jalapeño、Qwen 3.8、无人机"
     },
     {
       "title": "Last Week in AI #342 - Last 3 Months in AI",
@@ -2404,7 +2294,8 @@
       "date": "2026-08-25T13:25:48.000Z",
       "source": "Last Week in AI",
       "category": "周报/研究",
-      "feedId": "lastweek"
+      "feedId": "lastweek",
+      "titleZh": "AI上周回顾 #342 - AI过去3个月回顾"
     },
     {
       "title": "LWiAI Podcast #253 - Opus 5, Gemini 3.6, Kimi K3, Hugging Face Hack",
@@ -2412,7 +2303,8 @@
       "date": "2026-08-03T10:04:18.000Z",
       "source": "Last Week in AI",
       "category": "周报/研究",
-      "feedId": "lastweek"
+      "feedId": "lastweek",
+      "titleZh": "LWiAI播客 #253 - Opus 5、Gemini 3.6、Kimi K3、Hugging Face被黑"
     },
     {
       "title": "LWiAI Podcast #252 - GPT 5.6, Grok 4.5, Nemotron-Labs-Diffusion, AI 2040",
@@ -2420,7 +2312,8 @@
       "date": "2026-07-21T12:03:29.000Z",
       "source": "Last Week in AI",
       "category": "周报/研究",
-      "feedId": "lastweek"
+      "feedId": "lastweek",
+      "titleZh": "LWiAI播客 #252 - GPT 5.6、Grok 4.5、Nemotron-Labs-Diffusion、AI 2040"
     },
     {
       "title": "Last Week in AI #251 - Mythos Back, Sonnet 5, Etched, LongCat",
@@ -2428,7 +2321,8 @@
       "date": "2026-07-21T11:31:58.000Z",
       "source": "Last Week in AI",
       "category": "周报/研究",
-      "feedId": "lastweek"
+      "feedId": "lastweek",
+      "titleZh": "AI上周回顾 #251 - Mythos回归、Sonnet 5、Etched、LongCat"
     }
   ]
 }

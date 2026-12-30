@@ -8,6 +8,11 @@ on:
 permissions:
   contents: write
 
+env:
+  GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+  GEMINI_BASE_URL: https://gcli.ggchan.dev
+  GEMINI_MODEL: pg-gemini-3.1-flash-lite
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -23,7 +28,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs
+          git add docs translations.json
           if git diff --cached --quiet; then
             echo "No changes"
           else

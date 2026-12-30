@@ -5,7 +5,7 @@
     <link>https://XXXCelia.github.io/ai-hot-dashboard/</link>
     <description>AI 新闻、周报与小红书/抖音热榜</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 04:04:25 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:39:34 GMT</lastBuildDate>
     <atom:link href="https://XXXCelia.github.io/ai-hot-dashboard/feed-all.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>用万能旅行拍照姿势美美出片</title>
@@ -736,6 +736,30 @@
       <description>AI 媒体 · Wired AI</description>
     </item>
     <item>
+      <title>周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系</title>
+      <link>https://www.qbitai.com/2026/12/520070.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520070.html</guid>
+      <pubDate>Tue, 29 Dec 2026 09:43:52 GMT</pubDate>
+      <category>量子位</category>
+      <description>中文 · 量子位</description>
+    </item>
+    <item>
+      <title>A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密</title>
+      <link>https://www.qbitai.com/2026/12/520049.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520049.html</guid>
+      <pubDate>Tue, 29 Dec 2026 09:20:50 GMT</pubDate>
+      <category>量子位</category>
+      <description>中文 · 量子位</description>
+    </item>
+    <item>
+      <title>OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码</title>
+      <link>https://www.qbitai.com/2026/12/520043.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520043.html</guid>
+      <pubDate>Tue, 29 Dec 2026 07:58:20 GMT</pubDate>
+      <category>量子位</category>
+      <description>中文 · 量子位</description>
+    </item>
+    <item>
       <title>视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重</title>
       <link>https://www.qbitai.com/2026/12/520025.html</link>
       <guid isPermaLink="true">https://www.qbitai.com/2026/12/520025.html</guid>
@@ -750,70 +774,6 @@
       <pubDate>Tue, 29 Dec 2026 06:27:20 GMT</pubDate>
       <category>Latent Space AI News</category>
       <description>周报/研究 · Latent Space AI News</description>
-    </item>
-    <item>
-      <title>ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill</title>
-      <link>https://arxiv.org/abs/2612.41482</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41482</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
-      <category>arXiv cs.AI</category>
-      <description>周报/研究 · arXiv cs.AI</description>
-    </item>
-    <item>
-      <title>Penelope Chess: Two Paths to Victory</title>
-      <link>https://arxiv.org/abs/2612.41516</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41516</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
-      <category>arXiv cs.AI</category>
-      <description>周报/研究 · arXiv cs.AI</description>
-    </item>
-    <item>
-      <title>An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel</title>
-      <link>https://arxiv.org/abs/2612.41536</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41536</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
-      <category>arXiv cs.AI</category>
-      <description>周报/研究 · arXiv cs.AI</description>
-    </item>
-    <item>
-      <title>AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health</title>
-      <link>https://arxiv.org/abs/2612.41541</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41541</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
-      <category>arXiv cs.AI</category>
-      <description>周报/研究 · arXiv cs.AI</description>
-    </item>
-    <item>
-      <title>Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework</title>
-      <link>https://arxiv.org/abs/2612.41563</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41563</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
-      <category>arXiv cs.AI</category>
-      <description>周报/研究 · arXiv cs.AI</description>
-    </item>
-    <item>
-      <title>A Tractable Circuit Zoo</title>
-      <link>https://arxiv.org/abs/2612.41599</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41599</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
-      <category>arXiv cs.AI</category>
-      <description>周报/研究 · arXiv cs.AI</description>
-    </item>
-    <item>
-      <title>CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner&apos;s Guide to On-Device Inference Without a GPU</title>
-      <link>https://arxiv.org/abs/2612.41603</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41603</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
-      <category>arXiv cs.AI</category>
-      <description>周报/研究 · arXiv cs.AI</description>
-    </item>
-    <item>
-      <title>Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model</title>
-      <link>https://arxiv.org/abs/2612.41617</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41617</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
-      <category>arXiv cs.AI</category>
-      <description>周报/研究 · arXiv cs.AI</description>
     </item>
     <item>
       <title>Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers</title>
@@ -880,70 +840,6 @@
       <description>周报/研究 · arXiv cs.CL</description>
     </item>
     <item>
-      <title>Training Deep Networks as Teams of Reinforcement Learning Agents</title>
-      <link>https://arxiv.org/abs/2612.41475</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41475</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
-      <category>arXiv cs.LG</category>
-      <description>周报/研究 · arXiv cs.LG</description>
-    </item>
-    <item>
-      <title>JETO: Joint Estimation of Treatment Assignment and Outcomes for Heterogeneous Treatment Effect Analysis</title>
-      <link>https://arxiv.org/abs/2612.41513</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41513</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
-      <category>arXiv cs.LG</category>
-      <description>周报/研究 · arXiv cs.LG</description>
-    </item>
-    <item>
-      <title>GSAC: Guided Soft Actor Critic using Heterogeneous Demonstrations</title>
-      <link>https://arxiv.org/abs/2612.41519</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41519</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
-      <category>arXiv cs.LG</category>
-      <description>周报/研究 · arXiv cs.LG</description>
-    </item>
-    <item>
-      <title>Back to State: Explicit Physical State World Models for Continuous Control</title>
-      <link>https://arxiv.org/abs/2612.41525</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41525</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
-      <category>arXiv cs.LG</category>
-      <description>周报/研究 · arXiv cs.LG</description>
-    </item>
-    <item>
-      <title>What Does Straight-Through SGD Converge To? Rounded Activations and Quantized Weights</title>
-      <link>https://arxiv.org/abs/2612.41547</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41547</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
-      <category>arXiv cs.LG</category>
-      <description>周报/研究 · arXiv cs.LG</description>
-    </item>
-    <item>
-      <title>Wide Sparse Networks at the Speed of Narrow Dense Ones: N:M Activation and Weight Sparsity for Off-Policy Reinforcement Learning</title>
-      <link>https://arxiv.org/abs/2612.41557</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41557</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
-      <category>arXiv cs.LG</category>
-      <description>周报/研究 · arXiv cs.LG</description>
-    </item>
-    <item>
-      <title>HeadPoseFormer: A Compact Motion-Token Transformer for Low-Latency Head-Pose Prediction on XR Edge Devices</title>
-      <link>https://arxiv.org/abs/2612.41559</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41559</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
-      <category>arXiv cs.LG</category>
-      <description>周报/研究 · arXiv cs.LG</description>
-    </item>
-    <item>
-      <title>A Reliable Reading of LLMs&apos; Internal Representation of Code Correctness</title>
-      <link>https://arxiv.org/abs/2612.41589</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41589</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
-      <category>arXiv cs.LG</category>
-      <description>周报/研究 · arXiv cs.LG</description>
-    </item>
-    <item>
       <title>用iPhone直接开发App，OpenAI新功能把Mac省了</title>
       <link>https://www.qbitai.com/2026/12/520014.html</link>
       <guid isPermaLink="true">https://www.qbitai.com/2026/12/520014.html</guid>
@@ -964,6 +860,110 @@
       <link>https://www.qbitai.com/2026/12/519988.html</link>
       <guid isPermaLink="true">https://www.qbitai.com/2026/12/519988.html</guid>
       <pubDate>Tue, 29 Dec 2026 02:51:21 GMT</pubDate>
+      <category>量子位</category>
+      <description>中文 · 量子位</description>
+    </item>
+    <item>
+      <title>AI’s gift to workers in 2027 could be more security holes to patch</title>
+      <link>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</guid>
+      <pubDate>Mon, 28 Dec 2026 22:30:28 GMT</pubDate>
+      <category>TechCrunch AI</category>
+      <description>AI 媒体 · TechCrunch AI</description>
+    </item>
+    <item>
+      <title>Can a word-guessing game keep AI under control?</title>
+      <link>https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 GMT</pubDate>
+      <category>TechCrunch AI</category>
+      <description>AI 媒体 · TechCrunch AI</description>
+    </item>
+    <item>
+      <title>When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</title>
+      <link>https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</guid>
+      <pubDate>Mon, 28 Dec 2026 20:33:01 GMT</pubDate>
+      <category>TechCrunch AI</category>
+      <description>AI 媒体 · TechCrunch AI</description>
+    </item>
+    <item>
+      <title>6 ways to stick to your 2027 resolutions with Search</title>
+      <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
+      <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <category>Google AI Blog</category>
+      <description>AI 官方 · Google AI Blog</description>
+    </item>
+    <item>
+      <title>Trump refuses to sign tougher AI export control bill — but will let it become law</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</guid>
+      <pubDate>Mon, 28 Dec 2026 15:13:10 GMT</pubDate>
+      <category>The Verge AI</category>
+      <description>AI 媒体 · The Verge AI</description>
+    </item>
+    <item>
+      <title>Brain-Like Computing Is Coming to Consumers in 2027</title>
+      <link>https://spectrum.ieee.org/neuromorphic-gadgets</link>
+      <guid isPermaLink="true">https://spectrum.ieee.org/neuromorphic-gadgets</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:03 GMT</pubDate>
+      <category>IEEE Spectrum AI</category>
+      <description>AI 媒体 · IEEE Spectrum AI</description>
+    </item>
+    <item>
+      <title>I’m ready to hand my inbox over to AI</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents</guid>
+      <pubDate>Mon, 28 Dec 2026 13:00:00 GMT</pubDate>
+      <category>The Verge AI</category>
+      <description>AI 媒体 · The Verge AI</description>
+    </item>
+    <item>
+      <title>The year AI broke our faith in the written world</title>
+      <link>https://www.theverge.com/tech/1062023/pangram-ai-writing-2026</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1062023/pangram-ai-writing-2026</guid>
+      <pubDate>Mon, 28 Dec 2026 12:30:00 GMT</pubDate>
+      <category>The Verge AI</category>
+      <description>AI 媒体 · The Verge AI</description>
+    </item>
+    <item>
+      <title>The AI race to where?</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>The Verge AI</category>
+      <description>AI 媒体 · The Verge AI</description>
+    </item>
+    <item>
+      <title>刚刚，中国第一家年销百万的新势力诞生了</title>
+      <link>https://www.qbitai.com/2026/12/519965.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519965.html</guid>
+      <pubDate>Mon, 28 Dec 2026 11:49:55 GMT</pubDate>
+      <category>量子位</category>
+      <description>中文 · 量子位</description>
+    </item>
+    <item>
+      <title>Math Drama Is Officially the Sexiest Drama</title>
+      <link>https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/</link>
+      <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/</guid>
+      <pubDate>Mon, 28 Dec 2026 11:00:00 GMT</pubDate>
+      <category>Wired AI</category>
+      <description>AI 媒体 · Wired AI</description>
+    </item>
+    <item>
+      <title>The Most Dangerous People on the Internet in 2026</title>
+      <link>https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/</link>
+      <guid isPermaLink="true">https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/</guid>
+      <pubDate>Mon, 28 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Wired AI</category>
+      <description>AI 媒体 · Wired AI</description>
+    </item>
+    <item>
+      <title>国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布</title>
+      <link>https://www.qbitai.com/2026/12/519961.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519961.html</guid>
+      <pubDate>Mon, 28 Dec 2026 09:56:53 GMT</pubDate>
       <category>量子位</category>
       <description>中文 · 量子位</description>
     </item>

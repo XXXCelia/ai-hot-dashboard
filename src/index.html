@@ -21,6 +21,12 @@
     .subscribe a { color:var(--accent2); text-decoration:none; border-bottom:1px dashed #4b6a8a; }
     main { max-width:1180px; margin:0 auto; padding:8px 18px 50px; }
     .meta { color:var(--muted); font-size:12px; margin:14px 0 12px; display:flex; flex-wrap:wrap; gap:8px 16px; }
+    .digest { background:linear-gradient(135deg,#13251f,#121926 60%); border:1px solid #2f5a4b; border-radius:16px; padding:16px 18px; margin:8px 0 16px; }
+    .digest-head { display:flex; align-items:center; justify-content:space-between; gap:10px; font-size:12px; color:var(--muted); margin-bottom:8px; }
+    .digest h2 { margin:0 0 8px; font-size:18px; line-height:1.5; }
+    .digest ul { margin:8px 0 0; padding-left:20px; line-height:1.7; font-size:14px; }
+    .digest .hot { margin-top:10px; font-size:13px; color:#fca5a5; }
+    .digest .note { margin-top:10px; color:var(--muted); font-size:11px; }
     .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(310px, 1fr)); gap:12px; }
     article.card { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:14px 15px; display:flex; flex-direction:column; gap:10px; min-height:128px; }
     article.card:hover { border-color:#3b4d66; }
@@ -30,6 +36,7 @@
     article.card h2 { margin:0; font-size:15px; line-height:1.45; font-weight:600; }
     article.card h2 a { color:var(--text); text-decoration:none; }
     article.card h2 a:hover { color:var(--accent); }
+    article.card .orig { color:var(--muted); font-size:11px; line-height:1.4; margin-top:-4px; }
     .foot { display:flex; justify-content:space-between; gap:8px; color:var(--muted); font-size:12px; margin-top:auto; }
     .empty { color:var(--muted); padding:30px 0; }
     footer { max-width:1180px; margin:0 auto; padding:0 18px 30px; color:var(--muted); font-size:12px; line-height:1.7; }
@@ -49,9 +56,17 @@
       <a href="./feed-all.xml">全部 RSS</a>
       <a href="./feed-ai.xml">AI 新闻 RSS</a>
       <a href="./feed-hot.xml">小红书 / 抖音热榜 RSS</a>
+      <a href="./feed-zh.xml">中文标题 RSS</a>
     </div>
   </header>
   <main>
+    <section class="digest" id="digest" hidden>
+      <div class="digest-head"><span class="badge">今日摘要</span><span id="digestDate"></span></div>
+      <h2 id="digestSummary"></h2>
+      <ul id="digestPoints"></ul>
+      <div class="hot" id="digestHot"></div>
+      <div class="note">由 AI 基于标题自动生成，细节请点原文。</div>
+    </section>
     <div class="meta" id="meta"></div>
     <div class="grid" id="grid"></div>
     <div class="empty" id="empty" hidden>没有匹配的内容。</div>
@@ -61,24 +76,40 @@
   </footer>
   <script>
     let DATA = null;
-    let active = "全部";
-    const tabs = ["全部", "AI 官方", "AI 媒体", "周报/研究", "中文", "热榜"];
+    let active = "精选";
+    const tabs = ["精选", "AI 官方", "AI 媒体", "周报/研究", "中文", "热榜", "全部"];
     const $ = (s) => document.querySelector(s);
     function esc(s) { return String(s || "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
     function fmt(iso) { const d = new Date(iso); return Number.isNaN(d.getTime()) ? "" : d.toLocaleString("zh-CN", { month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }); }
     function render() {
       if (!DATA) return;
       const q = ($("#q").value || "").trim().toLowerCase();
-      const items = DATA.items.filter(it => {
+      let items = DATA.items.filter(it => {
+        if (active === "精选") return !String(it.feedId || "").startsWith("arxiv");
         if (active !== "全部" && it.category !== active) return false;
-        if (!q) return true;
-        return [it.title, it.source, it.category].some(x => String(x || "").toLowerCase().includes(q));
+        return true;
       });
+      items = items.filter(it => {
+        if (!q) return true;
+        return [it.title, it.titleZh, it.source, it.category].some(x => String(x || "").toLowerCase().includes(q));
+      });
+      if (active === "精选") items = items.slice(0, 20);
       $("#meta").innerHTML = `<span>更新：${fmt(DATA.generatedAt)}</span><span>当前：${items.length} 条</span><span>来源：${DATA.statuses.filter(s => s.ok).length}/${DATA.statuses.length} 正常</span>`;
+      const d = DATA.digest;
+      if (d && d.summary) {
+        $("#digest").hidden = false;
+        $("#digestDate").textContent = d.date || "";
+        $("#digestSummary").textContent = d.summary;
+        $("#digestPoints").innerHTML = (d.points || []).map(p => `<li>${esc(p)}</li>`).join("");
+        $("#digestHot").textContent = (d.hot || []).length ? "热榜话题：" + d.hot.join(" · ") : "";
+      } else {
+        $("#digest").hidden = true;
+      }
       $("#grid").innerHTML = items.map(it => `
         <article class="card">
           <div class="source"><span class="badge ${it.category === "热榜" ? "hot" : ""}">${esc(it.category)}</span><span>${esc(it.source)}</span></div>
-          <h2><a href="${esc(it.link)}" target="_blank" rel="noopener noreferrer">${esc(it.title)}</a></h2>
+          <h2><a href="${esc(it.link)}" target="_blank" rel="noopener noreferrer">${esc(it.titleZh || it.title)}</a></h2>
+          ${it.titleZh && it.titleZh !== it.title ? `<div class="orig">${esc(it.title)}</div>` : ""}
           <div class="foot"><span>${fmt(it.date)}</span><span>↗</span></div>
         </article>`).join("");
       $("#empty").hidden = items.length > 0;
