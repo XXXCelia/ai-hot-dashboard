@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T04:02:36.013Z",
+  "generatedAt": "2026-12-30T04:04:25.911Z",
   "statuses": [
     {
       "id": "openai",
@@ -19,9 +19,8 @@
       "id": "googleai",
       "name": "Google AI Blog",
       "category": "AI 官方",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 15
     },
     {
       "id": "msr",
@@ -41,9 +40,8 @@
       "id": "hf",
       "name": "Hugging Face Blog",
       "category": "AI 官方",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 15
     },
     {
       "id": "verge",
@@ -93,7 +91,7 @@
       "category": "周报/研究",
       "ok": false,
       "count": 0,
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "id": "lastweek",
@@ -817,6 +815,22 @@
       "feedId": "techcrunch"
     },
     {
+      "title": "60 of our biggest announcements in 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "date": "2026-12-29T15:00:00.000Z",
+      "source": "Google AI Blog",
+      "category": "AI 官方",
+      "feedId": "googleai"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "date": "2026-12-29T15:00:00.000Z",
+      "source": "Google AI Blog",
+      "category": "AI 官方",
+      "feedId": "googleai"
+    },
+    {
       "title": "The Top 5 AI Stories of 2026",
       "link": "https://spectrum.ieee.org/top-ai-news-2026",
       "date": "2026-12-29T14:00:03.000Z",
@@ -1127,6 +1141,14 @@
       "source": "TechCrunch AI",
       "category": "AI 媒体",
       "feedId": "techcrunch"
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "date": "2026-12-28T16:00:00.000Z",
+      "source": "Google AI Blog",
+      "category": "AI 官方",
+      "feedId": "googleai"
     },
     {
       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
@@ -1489,12 +1511,36 @@
       "feedId": "mittr"
     },
     {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "date": "2026-12-21T18:12:39.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "date": "2026-12-21T17:08:49.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf"
+    },
+    {
       "title": "The Top 6 Tech Policy Stories of 2026",
       "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
       "date": "2026-12-21T16:00:02.000Z",
       "source": "IEEE Spectrum AI",
       "category": "AI 媒体",
       "feedId": "ieee"
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "date": "2026-12-21T16:00:00.000Z",
+      "source": "Google AI Blog",
+      "category": "AI 官方",
+      "feedId": "googleai"
     },
     {
       "title": "Introducing OpenAI Voyager",
@@ -1553,6 +1599,14 @@
       "feedId": "latent"
     },
     {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "date": "2026-12-18T16:00:00.000Z",
+      "source": "Google AI Blog",
+      "category": "AI 官方",
+      "feedId": "googleai"
+    },
+    {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "link": "https://openai.com/index/human-oversight-of-ai-research",
       "date": "2026-12-18T11:30:00.000Z",
@@ -1601,6 +1655,30 @@
       "feedId": "openai"
     },
     {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "date": "2026-12-18T00:00:00.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "date": "2026-12-17T19:24:18.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "date": "2026-12-17T17:52:43.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf"
+    },
+    {
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
       "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
       "date": "2026-12-17T17:00:35.000Z",
@@ -1609,12 +1687,36 @@
       "feedId": "nvidia"
     },
     {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "date": "2026-12-17T17:00:00.000Z",
+      "source": "Google AI Blog",
+      "category": "AI 官方",
+      "feedId": "googleai"
+    },
+    {
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "date": "2026-12-17T17:00:00.000Z",
+      "source": "Google AI Blog",
+      "category": "AI 官方",
+      "feedId": "googleai"
+    },
+    {
       "title": "Could Hardwired Hardware Pause Frontier AI Development?",
       "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
       "date": "2026-12-17T14:00:01.000Z",
       "source": "IEEE Spectrum AI",
       "category": "AI 媒体",
       "feedId": "ieee"
+    },
+    {
+      "title": "What artists taught us about creative tools in 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "date": "2026-12-17T14:00:00.000Z",
+      "source": "Google AI Blog",
+      "category": "AI 官方",
+      "feedId": "googleai"
     },
     {
       "title": "These 10 charts show what changed in AI in 2026",
@@ -1631,6 +1733,22 @@
       "source": "Latent Space AI News",
       "category": "周报/研究",
       "feedId": "latent"
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "date": "2026-12-17T00:00:00.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf"
+    },
+    {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "link": "https://huggingface.co/blog/smolswarm",
+      "date": "2026-12-17T00:00:00.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf"
     },
     {
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -1657,6 +1775,14 @@
       "feedId": "ieee"
     },
     {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "date": "2026-12-16T16:00:00.000Z",
+      "source": "Google AI Blog",
+      "category": "AI 官方",
+      "feedId": "googleai"
+    },
+    {
       "title": "Bots have taken over the internet. The data confirms it",
       "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
       "date": "2026-12-16T14:00:00.000Z",
@@ -1681,12 +1807,28 @@
       "feedId": "mittr"
     },
     {
+      "title": "Hugging Face Memo Series",
+      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "date": "2026-12-16T12:20:44.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf"
+    },
+    {
       "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
       "link": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
       "date": "2026-12-16T05:10:37.000Z",
       "source": "Latent Space AI News",
       "category": "周报/研究",
       "feedId": "latent"
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "link": "https://huggingface.co/blog/tokenizers-v1-release",
+      "date": "2026-12-16T00:00:00.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf"
     },
     {
       "title": "Lyria 4: Evolving music generation into co-production",
@@ -1697,12 +1839,60 @@
       "feedId": "deepmind"
     },
     {
+      "title": "A more helpful creative agent in Google Flow",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "date": "2026-12-15T18:00:00.000Z",
+      "source": "Google AI Blog",
+      "category": "AI 官方",
+      "feedId": "googleai"
+    },
+    {
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
       "date": "2026-12-15T17:53:30.000Z",
       "source": "Google DeepMind",
       "category": "AI 官方",
       "feedId": "deepmind"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "date": "2026-12-15T17:30:00.000Z",
+      "source": "Google AI Blog",
+      "category": "AI 官方",
+      "feedId": "googleai"
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "date": "2026-12-15T15:47:52.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf"
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "date": "2026-12-15T15:13:08.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf"
+    },
+    {
+      "title": "How scientists really use AI, according to new data",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "date": "2026-12-15T15:00:00.000Z",
+      "source": "Google AI Blog",
+      "category": "AI 官方",
+      "feedId": "googleai"
+    },
+    {
+      "title": "3 things we learned from 60 million AI interactions",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "date": "2026-12-15T14:00:00.000Z",
+      "source": "Google AI Blog",
+      "category": "AI 官方",
+      "feedId": "googleai"
     },
     {
       "title": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
@@ -1743,6 +1933,22 @@
       "source": "Latent Space AI News",
       "category": "周报/研究",
       "feedId": "latent"
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "link": "https://huggingface.co/blog/diffusersjs",
+      "date": "2026-12-15T00:00:00.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf"
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "link": "https://huggingface.co/blog/phonon-small",
+      "date": "2026-12-15T00:00:00.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf"
     },
     {
       "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
@@ -1817,12 +2023,44 @@
       "feedId": "msr"
     },
     {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "link": "https://huggingface.co/blog/training-swarms-part-2",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf"
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "link": "https://huggingface.co/blog/hf-s3ream",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf"
+    },
+    {
       "title": "Accurate, robust transcription for real-world audio",
       "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "date": "2026-12-10T17:06:40.000Z",
       "source": "Google DeepMind",
       "category": "AI 官方",
       "feedId": "deepmind"
+    },
+    {
+      "title": "New updates to SynthID Detector",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "date": "2026-12-10T17:00:00.000Z",
+      "source": "Google AI Blog",
+      "category": "AI 官方",
+      "feedId": "googleai"
+    },
+    {
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "date": "2026-12-10T17:00:00.000Z",
+      "source": "Google AI Blog",
+      "category": "AI 官方",
+      "feedId": "googleai"
     },
     {
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
