@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI + 热榜 · 每日聚合</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0b0f17; --panel:#121926; --line:#253041; --text:#e8eef7; --muted:#8fa0b6; --accent:#6ee7b7; --accent2:#93c5fd; --hot:#fca5a5; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+    header { max-width:1180px; margin:0 auto; padding:28px 18px 10px; }
+    h1 { margin:0 0 6px; font-size:26px; letter-spacing:-.02em; }
+    .sub { color:var(--muted); font-size:13px; }
+    .topbar { display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin:18px 0 6px; }
+    input[type=search] { flex:1; min-width:220px; background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:10px; padding:11px 13px; font-size:14px; outline:none; }
+    input[type=search]:focus { border-color:var(--accent); }
+    .tabs { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 4px; }
+    button.tab { background:var(--panel); color:var(--muted); border:1px solid var(--line); border-radius:999px; padding:8px 14px; cursor:pointer; font-size:13px; }
+    button.tab.active { color:#0b0f17; background:var(--accent); border-color:var(--accent); font-weight:600; }
+    .subscribe { display:flex; flex-wrap:wrap; gap:10px; margin:12px 0 0; font-size:13px; color:var(--muted); }
+    .subscribe a { color:var(--accent2); text-decoration:none; border-bottom:1px dashed #4b6a8a; }
+    main { max-width:1180px; margin:0 auto; padding:8px 18px 50px; }
+    .meta { color:var(--muted); font-size:12px; margin:14px 0 12px; display:flex; flex-wrap:wrap; gap:8px 16px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(310px, 1fr)); gap:12px; }
+    article.card { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:14px 15px; display:flex; flex-direction:column; gap:10px; min-height:128px; }
+    article.card:hover { border-color:#3b4d66; }
+    .source { display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:12px; color:var(--muted); }
+    .badge { display:inline-block; padding:2px 8px; border-radius:999px; background:#1a2433; color:var(--accent2); white-space:nowrap; }
+    .badge.hot { color:var(--hot); }
+    article.card h2 { margin:0; font-size:15px; line-height:1.45; font-weight:600; }
+    article.card h2 a { color:var(--text); text-decoration:none; }
+    article.card h2 a:hover { color:var(--accent); }
+    .foot { display:flex; justify-content:space-between; gap:8px; color:var(--muted); font-size:12px; margin-top:auto; }
+    .empty { color:var(--muted); padding:30px 0; }
+    footer { max-width:1180px; margin:0 auto; padding:0 18px 30px; color:var(--muted); font-size:12px; line-height:1.7; }
+    code { background:#162033; padding:2px 6px; border-radius:6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AI + 热榜 · 每日聚合</h1>
+    <div class="sub">公开 RSS 聚合 · 自动更新 · 标题链接到原文</div>
+    <div class="topbar">
+      <input id="q" type="search" placeholder="搜索标题 / 来源 / 分类…" autocomplete="off">
+    </div>
+    <div class="tabs" id="tabs"></div>
+    <div class="subscribe">
+      <span>订阅：</span>
+      <a href="./feed-all.xml">全部 RSS</a>
+      <a href="./feed-ai.xml">AI 新闻 RSS</a>
+      <a href="./feed-hot.xml">小红书 / 抖音热榜 RSS</a>
+    </div>
+  </header>
+  <main>
+    <div class="meta" id="meta"></div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>没有匹配的内容。</div>
+  </main>
+  <footer>
+    数据来自公开 RSS，版权归原作者所有；本站只做标题与链接聚合，不转载正文。更新时间见上方。
+  </footer>
+  <script>
+    let DATA = null;
+    let active = "全部";
+    const tabs = ["全部", "AI 官方", "AI 媒体", "周报/研究", "中文", "热榜"];
+    const $ = (s) => document.querySelector(s);
+    function esc(s) { return String(s || "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
+    function fmt(iso) { const d = new Date(iso); return Number.isNaN(d.getTime()) ? "" : d.toLocaleString("zh-CN", { month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }); }
+    function render() {
+      if (!DATA) return;
+      const q = ($("#q").value || "").trim().toLowerCase();
+      const items = DATA.items.filter(it => {
+        if (active !== "全部" && it.category !== active) return false;
+        if (!q) return true;
+        return [it.title, it.source, it.category].some(x => String(x || "").toLowerCase().includes(q));
+      });
+      $("#meta").innerHTML = `<span>更新：${fmt(DATA.generatedAt)}</span><span>当前：${items.length} 条</span><span>来源：${DATA.statuses.filter(s => s.ok).length}/${DATA.statuses.length} 正常</span>`;
+      $("#grid").innerHTML = items.map(it => `
+        <article class="card">
+          <div class="source"><span class="badge ${it.category === "热榜" ? "hot" : ""}">${esc(it.category)}</span><span>${esc(it.source)}</span></div>
+          <h2><a href="${esc(it.link)}" target="_blank" rel="noopener noreferrer">${esc(it.title)}</a></h2>
+          <div class="foot"><span>${fmt(it.date)}</span><span>↗</span></div>
+        </article>`).join("");
+      $("#empty").hidden = items.length > 0;
+    }
+    function renderTabs() {
+      $("#tabs").innerHTML = tabs.map(t => `<button class="tab ${t === active ? "active" : ""}" data-tab="${esc(t)}">${esc(t)}</button>`).join("");
+      document.querySelectorAll("button.tab").forEach(b => b.addEventListener("click", () => { active = b.dataset.tab; renderTabs(); render(); }));
+    }
+    $("#q").addEventListener("input", render);
+    fetch("./data.json").then(r => r.json()).then(d => { DATA = d; renderTabs(); render(); }).catch(e => { $("#meta").textContent = "数据加载失败：" + e.message; });
+  </script>
+</body>
+</html>
