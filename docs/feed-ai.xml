@@ -5,7 +5,7 @@
     <link>https://XXXCelia.github.io/ai-hot-dashboard/</link>
     <description>AI 官方、媒体、研究与中文资讯</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 04:01:19 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:02:36 GMT</lastBuildDate>
     <atom:link href="https://XXXCelia.github.io/ai-hot-dashboard/feed-ai.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>A federal judge rules Trump Media&apos;s Truth API, which sells &quot;real-time&quot; access to Trump&apos;s Truth Social posts, likely violates the First and Fifth amendments (Todd Spangler/Variety)</title>
@@ -238,30 +238,6 @@
       <pubDate>Tue, 29 Dec 2026 10:00:00 GMT</pubDate>
       <category>Wired AI</category>
       <description>AI 媒体 · Wired AI</description>
-    </item>
-    <item>
-      <title>周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系</title>
-      <link>https://www.qbitai.com/2026/12/520070.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520070.html</guid>
-      <pubDate>Tue, 29 Dec 2026 09:43:52 GMT</pubDate>
-      <category>量子位</category>
-      <description>中文 · 量子位</description>
-    </item>
-    <item>
-      <title>A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密</title>
-      <link>https://www.qbitai.com/2026/12/520049.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520049.html</guid>
-      <pubDate>Tue, 29 Dec 2026 09:20:50 GMT</pubDate>
-      <category>量子位</category>
-      <description>中文 · 量子位</description>
-    </item>
-    <item>
-      <title>OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码</title>
-      <link>https://www.qbitai.com/2026/12/520043.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520043.html</guid>
-      <pubDate>Tue, 29 Dec 2026 07:58:20 GMT</pubDate>
-      <category>量子位</category>
-      <description>中文 · 量子位</description>
     </item>
     <item>
       <title>视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重</title>
@@ -596,6 +572,30 @@
       <link>https://www.qbitai.com/2026/12/519952.html</link>
       <guid isPermaLink="true">https://www.qbitai.com/2026/12/519952.html</guid>
       <pubDate>Mon, 28 Dec 2026 09:03:02 GMT</pubDate>
+      <category>量子位</category>
+      <description>中文 · 量子位</description>
+    </item>
+    <item>
+      <title>突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答</title>
+      <link>https://www.qbitai.com/2026/12/519945.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519945.html</guid>
+      <pubDate>Mon, 28 Dec 2026 07:32:44 GMT</pubDate>
+      <category>量子位</category>
+      <description>中文 · 量子位</description>
+    </item>
+    <item>
+      <title>openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本</title>
+      <link>https://www.qbitai.com/2026/12/519915.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519915.html</guid>
+      <pubDate>Mon, 28 Dec 2026 07:02:16 GMT</pubDate>
+      <category>量子位</category>
+      <description>中文 · 量子位</description>
+    </item>
+    <item>
+      <title>MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务</title>
+      <link>https://www.qbitai.com/2026/12/519897.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519897.html</guid>
+      <pubDate>Mon, 28 Dec 2026 05:51:57 GMT</pubDate>
       <category>量子位</category>
       <description>中文 · 量子位</description>
     </item>

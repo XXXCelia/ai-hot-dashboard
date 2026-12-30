@@ -59,34 +59,41 @@ function isoDate(item) {
   return Number.isNaN(d.getTime()) ? new Date().toISOString() : d.toISOString();
 }
 
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
 async function fetchFeed(feed) {
   const started = Date.now();
-  try {
-    const res = await fetch(feed.url, {
-      redirect: "follow",
-      headers: {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-        "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"
-      },
-      signal: AbortSignal.timeout(30000)
-    });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const xml = await res.text();
-    const parsed = await parser.parseString(xml);
-    const items = (parsed.items || []).slice(0, feed.maxItems || 15).map((item) => ({
-      title: cleanText(item.title || item["dc:title"] || "(无标题)"),
-      link: item.link || item.guid || "",
-      date: isoDate(item),
-      source: feed.name,
-      category: feed.category,
-      feedId: feed.id
-    })).filter((item) => item.title && item.link);
-    console.log(`OK   ${feed.name.padEnd(26)} ${items.length} items (${Date.now() - started}ms)`);
-    return { ok: true, items, status: { id: feed.id, name: feed.name, category: feed.category, ok: true, count: items.length } };
-  } catch (err) {
-    console.log(`FAIL ${feed.name.padEnd(26)} ${err.message}`);
-    return { ok: false, items: [], status: { id: feed.id, name: feed.name, category: feed.category, ok: false, count: 0, error: err.message } };
+  let lastError;
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      const res = await fetch(feed.url, {
+        redirect: "follow",
+        headers: {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"
+        },
+        signal: AbortSignal.timeout(30000)
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const xml = await res.text();
+      const parsed = await parser.parseString(xml);
+      const items = (parsed.items || []).slice(0, feed.maxItems || 15).map((item) => ({
+        title: cleanText(item.title || item["dc:title"] || "(无标题)"),
+        link: item.link || item.guid || "",
+        date: isoDate(item),
+        source: feed.name,
+        category: feed.category,
+        feedId: feed.id
+      })).filter((item) => item.title && item.link);
+      console.log(`OK   ${feed.name.padEnd(26)} ${items.length} items (${Date.now() - started}ms)`);
+      return { ok: true, items, status: { id: feed.id, name: feed.name, category: feed.category, ok: true, count: items.length } };
+    } catch (err) {
+      lastError = err;
+      if (attempt < 3) await sleep(1200 * attempt);
+    }
   }
+  console.log(`FAIL ${feed.name.padEnd(26)} ${lastError.message}`);
+  return { ok: false, items: [], status: { id: feed.id, name: feed.name, category: feed.category, ok: false, count: 0, error: lastError.message } };
 }
 
 function xmlEscape(s = "") {
