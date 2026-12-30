@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T04:39:34.775Z",
+  "generatedAt": "2026-12-30T04:44:50.250Z",
   "statuses": [
     {
       "id": "openai",
@@ -12,9 +12,8 @@
       "id": "deepmind",
       "name": "Google DeepMind",
       "category": "AI 官方",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 15
     },
     {
       "id": "googleai",
@@ -41,9 +40,8 @@
       "id": "hf",
       "name": "Hugging Face Blog",
       "category": "AI 官方",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 15
     },
     {
       "id": "verge",
@@ -93,7 +91,7 @@
       "category": "周报/研究",
       "ok": false,
       "count": 0,
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "id": "lastweek",
@@ -113,9 +111,8 @@
       "id": "arxiv-ai",
       "name": "arXiv cs.AI",
       "category": "周报/研究",
-      "ok": false,
-      "count": 0,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "count": 8
     },
     {
       "id": "arxiv-cl",
@@ -128,9 +125,8 @@
       "id": "arxiv-lg",
       "name": "arXiv cs.LG",
       "category": "周报/研究",
-      "ok": false,
-      "count": 0,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "count": 8
     },
     {
       "id": "qbit",
@@ -1002,33 +998,6 @@
       "titleZh": "2026年最严重的黑客攻击"
     },
     {
-      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
-      "link": "https://www.qbitai.com/2026/12/520070.html",
-      "date": "2026-12-29T09:43:52.000Z",
-      "source": "量子位",
-      "category": "中文",
-      "feedId": "qbit",
-      "titleZh": ""
-    },
-    {
-      "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
-      "link": "https://www.qbitai.com/2026/12/520049.html",
-      "date": "2026-12-29T09:20:50.000Z",
-      "source": "量子位",
-      "category": "中文",
-      "feedId": "qbit",
-      "titleZh": ""
-    },
-    {
-      "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
-      "link": "https://www.qbitai.com/2026/12/520043.html",
-      "date": "2026-12-29T07:58:20.000Z",
-      "source": "量子位",
-      "category": "中文",
-      "feedId": "qbit",
-      "titleZh": ""
-    },
-    {
       "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
       "link": "https://www.qbitai.com/2026/12/520025.html",
       "date": "2026-12-29T06:47:36.000Z",
@@ -1045,6 +1014,78 @@
       "category": "周报/研究",
       "feedId": "latent",
       "titleZh": "[AI新闻] #DeClaude — 开发者对Anthropic的情绪降至冰点...同时$ANT市值突破2万亿美元"
+    },
+    {
+      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "link": "https://arxiv.org/abs/2612.41482",
+      "date": "2026-12-29T05:00:00.000Z",
+      "source": "arXiv cs.AI",
+      "category": "周报/研究",
+      "feedId": "arxiv-ai",
+      "titleZh": "ReBound：面向高效 Mamba 预填充的感知读出边界剪枝"
+    },
+    {
+      "title": "Penelope Chess: Two Paths to Victory",
+      "link": "https://arxiv.org/abs/2612.41516",
+      "date": "2026-12-29T05:00:00.000Z",
+      "source": "arXiv cs.AI",
+      "category": "周报/研究",
+      "feedId": "arxiv-ai",
+      "titleZh": "Penelope Chess：通往胜利的两条路径"
+    },
+    {
+      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+      "link": "https://arxiv.org/abs/2612.41536",
+      "date": "2026-12-29T05:00:00.000Z",
+      "source": "arXiv cs.AI",
+      "category": "周报/研究",
+      "feedId": "arxiv-ai",
+      "titleZh": "循环不等式的精确 Positivstellensatz 证书、等式表征及 Lean 4 形式化证明：DMVK 验证内核能力驱动升级案例研究"
+    },
+    {
+      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+      "link": "https://arxiv.org/abs/2612.41541",
+      "date": "2026-12-29T05:00:00.000Z",
+      "source": "arXiv cs.AI",
+      "category": "周报/研究",
+      "feedId": "arxiv-ai",
+      "titleZh": "AI 辅助个性化瑜伽：改善个人与公共整体健康的挑战与机遇"
+    },
+    {
+      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+      "link": "https://arxiv.org/abs/2612.41563",
+      "date": "2026-12-29T05:00:00.000Z",
+      "source": "arXiv cs.AI",
+      "category": "周报/研究",
+      "feedId": "arxiv-ai",
+      "titleZh": "基于大语言模型的非酒精性脂肪肝系统文献筛选多级集成学习：一种 Bagging 与元学习框架"
+    },
+    {
+      "title": "A Tractable Circuit Zoo",
+      "link": "https://arxiv.org/abs/2612.41599",
+      "date": "2026-12-29T05:00:00.000Z",
+      "source": "arXiv cs.AI",
+      "category": "周报/研究",
+      "feedId": "arxiv-ai",
+      "titleZh": "一个易于处理的电路库"
+    },
+    {
+      "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+      "link": "https://arxiv.org/abs/2612.41603",
+      "date": "2026-12-29T05:00:00.000Z",
+      "source": "arXiv cs.AI",
+      "category": "周报/研究",
+      "feedId": "arxiv-ai",
+      "titleZh": "CPUTalks：在 CPU 上实现语音与语言流水线——无需 GPU 的端侧推理实践指南"
+    },
+    {
+      "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+      "link": "https://arxiv.org/abs/2612.41617",
+      "date": "2026-12-29T05:00:00.000Z",
+      "source": "arXiv cs.AI",
+      "category": "周报/研究",
+      "feedId": "arxiv-ai",
+      "titleZh": "基于 K-spin Ising 模型的图组合优化课程学习"
     },
     {
       "title": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers",
@@ -1117,6 +1158,78 @@
       "category": "周报/研究",
       "feedId": "arxiv-cl",
       "titleZh": "门控机制何时以及为何有助于注意力机制"
+    },
+    {
+      "title": "Training Deep Networks as Teams of Reinforcement Learning Agents",
+      "link": "https://arxiv.org/abs/2612.41475",
+      "date": "2026-12-29T05:00:00.000Z",
+      "source": "arXiv cs.LG",
+      "category": "周报/研究",
+      "feedId": "arxiv-lg",
+      "titleZh": "将深度网络训练为强化学习智能体团队"
+    },
+    {
+      "title": "JETO: Joint Estimation of Treatment Assignment and Outcomes for Heterogeneous Treatment Effect Analysis",
+      "link": "https://arxiv.org/abs/2612.41513",
+      "date": "2026-12-29T05:00:00.000Z",
+      "source": "arXiv cs.LG",
+      "category": "周报/研究",
+      "feedId": "arxiv-lg",
+      "titleZh": "JETO：用于异质处理效应分析的处理分配与结果联合估计"
+    },
+    {
+      "title": "GSAC: Guided Soft Actor Critic using Heterogeneous Demonstrations",
+      "link": "https://arxiv.org/abs/2612.41519",
+      "date": "2026-12-29T05:00:00.000Z",
+      "source": "arXiv cs.LG",
+      "category": "周报/研究",
+      "feedId": "arxiv-lg",
+      "titleZh": "GSAC：使用异质演示的引导式 Soft Actor Critic"
+    },
+    {
+      "title": "Back to State: Explicit Physical State World Models for Continuous Control",
+      "link": "https://arxiv.org/abs/2612.41525",
+      "date": "2026-12-29T05:00:00.000Z",
+      "source": "arXiv cs.LG",
+      "category": "周报/研究",
+      "feedId": "arxiv-lg",
+      "titleZh": "回归状态：用于连续控制的显式物理状态世界模型"
+    },
+    {
+      "title": "What Does Straight-Through SGD Converge To? Rounded Activations and Quantized Weights",
+      "link": "https://arxiv.org/abs/2612.41547",
+      "date": "2026-12-29T05:00:00.000Z",
+      "source": "arXiv cs.LG",
+      "category": "周报/研究",
+      "feedId": "arxiv-lg",
+      "titleZh": "直通 SGD 收敛于何处？舍入激活与量化权重"
+    },
+    {
+      "title": "Wide Sparse Networks at the Speed of Narrow Dense Ones: N:M Activation and Weight Sparsity for Off-Policy Reinforcement Learning",
+      "link": "https://arxiv.org/abs/2612.41557",
+      "date": "2026-12-29T05:00:00.000Z",
+      "source": "arXiv cs.LG",
+      "category": "周报/研究",
+      "feedId": "arxiv-lg",
+      "titleZh": "以窄稠密网络速度运行的宽稀疏网络：用于离策略强化学习的 N:M 激活与权重稀疏化"
+    },
+    {
+      "title": "HeadPoseFormer: A Compact Motion-Token Transformer for Low-Latency Head-Pose Prediction on XR Edge Devices",
+      "link": "https://arxiv.org/abs/2612.41559",
+      "date": "2026-12-29T05:00:00.000Z",
+      "source": "arXiv cs.LG",
+      "category": "周报/研究",
+      "feedId": "arxiv-lg",
+      "titleZh": "HeadPoseFormer：用于 XR 边缘设备低延迟头部姿态预测的紧凑型运动 Token Transformer"
+    },
+    {
+      "title": "A Reliable Reading of LLMs' Internal Representation of Code Correctness",
+      "link": "https://arxiv.org/abs/2612.41589",
+      "date": "2026-12-29T05:00:00.000Z",
+      "source": "arXiv cs.LG",
+      "category": "周报/研究",
+      "feedId": "arxiv-lg",
+      "titleZh": "对 LLM 代码正确性内部表征的可靠解读"
     },
     {
       "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
@@ -1272,6 +1385,33 @@
       "titleZh": ""
     },
     {
+      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "link": "https://www.qbitai.com/2026/12/519945.html",
+      "date": "2026-12-28T07:32:44.000Z",
+      "source": "量子位",
+      "category": "中文",
+      "feedId": "qbit",
+      "titleZh": ""
+    },
+    {
+      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "link": "https://www.qbitai.com/2026/12/519915.html",
+      "date": "2026-12-28T07:02:16.000Z",
+      "source": "量子位",
+      "category": "中文",
+      "feedId": "qbit",
+      "titleZh": ""
+    },
+    {
+      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "link": "https://www.qbitai.com/2026/12/519897.html",
+      "date": "2026-12-28T05:51:57.000Z",
+      "source": "量子位",
+      "category": "中文",
+      "feedId": "qbit",
+      "titleZh": ""
+    },
+    {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "date": "2026-12-27T22:15:00.000Z",
@@ -1297,6 +1437,15 @@
       "category": "AI 媒体",
       "feedId": "techcrunch",
       "titleZh": "亚太地区在高度网络警戒中结束2026年"
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "date": "2026-12-27T14:50:31.000Z",
+      "source": "Google DeepMind",
+      "category": "AI 官方",
+      "feedId": "deepmind",
+      "titleZh": "Gemini 的专用密码分析安全保障"
     },
     {
       "title": "Vibe Printing Is the Future of Manufacturing",
@@ -1488,6 +1637,15 @@
       "titleZh": "全新的金融服务版ChatGPT通过GPT-6.3 Astra变得更智能"
     },
     {
+      "title": "Bringing real-time security oversight to AI agents",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "date": "2026-12-22T14:02:46.000Z",
+      "source": "Google DeepMind",
+      "category": "AI 官方",
+      "feedId": "deepmind",
+      "titleZh": "为 AI 智能体引入实时安全监管"
+    },
+    {
       "title": "AI’s Next New Thing Could Be an Old Idea",
       "link": "https://spectrum.ieee.org/recurrent-neural-network",
       "date": "2026-12-22T14:00:01.000Z",
@@ -1540,6 +1698,24 @@
       "category": "AI 媒体",
       "feedId": "mittr",
       "titleZh": "为什么生物学家预感AI即将迎来清算"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "date": "2026-12-21T18:12:39.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf",
+      "titleZh": "利用 DFlash2 草稿器在笔记本电脑和手机上实现最高 4.5 倍的 LFM3 加速"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "date": "2026-12-21T17:08:49.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf",
+      "titleZh": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的智能体控制"
     },
     {
       "title": "The Top 6 Tech Policy Stories of 2026",
@@ -1686,6 +1862,33 @@
       "titleZh": "超越能力的营销"
     },
     {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "date": "2026-12-18T00:00:00.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf",
+      "titleZh": "最精细的 Qwen4 适配器：用于各推理级别高效智能体编码的单一 LoRA 适配器"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "date": "2026-12-17T19:24:18.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf",
+      "titleZh": "为 Molmo 3 的 vLLM 添加分割与无文本指向功能"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "date": "2026-12-17T17:52:43.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf",
+      "titleZh": "Granite Switch 4.1.2：利用 Granite Switch 增强前沿模型"
+    },
+    {
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
       "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
       "date": "2026-12-17T17:00:35.000Z",
@@ -1749,6 +1952,42 @@
       "titleZh": "[AI新闻] Gemini Titanium：前沿蓝/红队网络安全"
     },
     {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "date": "2026-12-17T00:00:00.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf",
+      "titleZh": "绘制 AI 评估生态系统：专业性、访问权限与开放性"
+    },
+    {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "link": "https://huggingface.co/blog/smolswarm",
+      "date": "2026-12-17T00:00:00.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf",
+      "titleZh": "SmolSwarm：通过自蒸馏学习协作"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "date": "2026-12-16T20:03:38.000Z",
+      "source": "Google DeepMind",
+      "category": "AI 官方",
+      "feedId": "deepmind",
+      "titleZh": "利用 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话边界"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "date": "2026-12-16T16:00:35.000Z",
+      "source": "Google DeepMind",
+      "category": "AI 官方",
+      "feedId": "deepmind",
+      "titleZh": "利用Gemini Titanium推进前沿网络防御"
+    },
+    {
       "title": "The Solution to AI Slop Code May Be Formal Verification",
       "link": "https://spectrum.ieee.org/formal-verification-code",
       "date": "2026-12-16T16:00:02.000Z",
@@ -1794,6 +2033,15 @@
       "titleZh": "在AI时代将数据安全转化为优势"
     },
     {
+      "title": "Hugging Face Memo Series",
+      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "date": "2026-12-16T12:20:44.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf",
+      "titleZh": "Hugging Face 备忘录系列"
+    },
+    {
       "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
       "link": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
       "date": "2026-12-16T05:10:37.000Z",
@@ -1801,6 +2049,24 @@
       "category": "周报/研究",
       "feedId": "latent",
       "titleZh": "[AI新闻] GPT-6.3：还原碎纸，震撼人心"
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "link": "https://huggingface.co/blog/tokenizers-v1-release",
+      "date": "2026-12-16T00:00:00.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf",
+      "titleZh": "tokenizers v1.0.0：更快、更准、更通用"
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "date": "2026-12-15T18:01:30.000Z",
+      "source": "Google DeepMind",
+      "category": "AI 官方",
+      "feedId": "deepmind",
+      "titleZh": "Lyria 4：将音乐生成演进为协同创作"
     },
     {
       "title": "A more helpful creative agent in Google Flow",
@@ -1813,12 +2079,39 @@
     },
     {
       "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "date": "2026-12-15T17:53:30.000Z",
+      "source": "Google DeepMind",
+      "category": "AI 官方",
+      "feedId": "deepmind",
+      "titleZh": "Gemini 4如何助力科学家加速研究"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
       "date": "2026-12-15T17:30:00.000Z",
       "source": "Google AI Blog",
       "category": "AI 官方",
       "feedId": "googleai",
       "titleZh": "Gemini 4如何助力科学家加速研究"
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "date": "2026-12-15T15:47:52.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf",
+      "titleZh": "Ash 在 8GB Jetson 上驱动真实机械臂，技能源自仿真学习"
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "date": "2026-12-15T15:13:08.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf",
+      "titleZh": "构建稳健且领域适配的表格基础模型"
     },
     {
       "title": "How scientists really use AI, according to new data",
@@ -1848,6 +2141,15 @@
       "titleZh": "中国初创公司为2G手机和小型机器人构建AI微模型"
     },
     {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "date": "2026-12-15T09:55:26.000Z",
+      "source": "Google DeepMind",
+      "category": "AI 官方",
+      "feedId": "deepmind",
+      "titleZh": "Gemini Decision 2：前沿决策模型"
+    },
+    {
       "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
       "link": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
       "date": "2026-12-15T09:00:02.000Z",
@@ -1873,6 +2175,24 @@
       "category": "周报/研究",
       "feedId": "latent",
       "titleZh": "[AI新闻] OpenAI的Skydive实现10倍至26倍的实时计算机使用速度提升"
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "link": "https://huggingface.co/blog/diffusersjs",
+      "date": "2026-12-15T00:00:00.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf",
+      "titleZh": "推出 Diffusers.js：在浏览器中实现本地图像、视频和音乐生成"
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "link": "https://huggingface.co/blog/phonon-small",
+      "date": "2026-12-15T00:00:00.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf",
+      "titleZh": "Phonon 轻量化：开源三个 12MB 至 22MB 的语音合成模型"
     },
     {
       "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
@@ -1938,6 +2258,15 @@
       "titleZh": "[AI新闻] TRACE法案追踪开源权重下载"
     },
     {
+      "title": "Easing power grid congestion",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "date": "2026-12-11T14:59:34.000Z",
+      "source": "Google DeepMind",
+      "category": "AI 官方",
+      "feedId": "deepmind",
+      "titleZh": "缓解电网拥堵"
+    },
+    {
       "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
       "link": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
       "date": "2026-12-11T02:00:19.000Z",
@@ -1945,6 +2274,33 @@
       "category": "AI 官方",
       "feedId": "msr",
       "titleZh": "塑造AI未来：微软在NeurIPS 2026"
+    },
+    {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "link": "https://huggingface.co/blog/training-swarms-part-2",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf",
+      "titleZh": "群体、单体、留言板与制品库：群体交流何时有益？"
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "link": "https://huggingface.co/blog/hf-s3ream",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "Hugging Face Blog",
+      "category": "AI 官方",
+      "feedId": "hf",
+      "titleZh": "从 Amazon S3 到 Hugging Face 存储桶的 PB 级流式复制"
+    },
+    {
+      "title": "Accurate, robust transcription for real-world audio",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "date": "2026-12-10T17:06:40.000Z",
+      "source": "Google DeepMind",
+      "category": "AI 官方",
+      "feedId": "deepmind",
+      "titleZh": "面向真实场景的精准稳健转录"
     },
     {
       "title": "New updates to SynthID Detector",
@@ -1963,6 +2319,15 @@
       "category": "AI 官方",
       "feedId": "googleai",
       "titleZh": "Playground扩展至全球更多国家和语言"
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "date": "2026-12-10T13:59:25.000Z",
+      "source": "Google DeepMind",
+      "category": "AI 官方",
+      "feedId": "deepmind",
+      "titleZh": "AlphaFold Kinome：绘制细胞内部运作图谱"
     },
     {
       "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
@@ -1990,6 +2355,24 @@
       "category": "AI 官方",
       "feedId": "nvidia",
       "titleZh": "Perplexity Computer采用NVIDIA加速计算，提升生产力"
+    },
+    {
+      "title": "Introducing Gemini Helium",
+      "link": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "date": "2026-12-08T14:20:38.000Z",
+      "source": "Google DeepMind",
+      "category": "AI 官方",
+      "feedId": "deepmind",
+      "titleZh": "推出 Gemini Helium"
+    },
+    {
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "date": "2026-12-08T14:20:38.000Z",
+      "source": "Google DeepMind",
+      "category": "AI 官方",
+      "feedId": "deepmind",
+      "titleZh": "Nano Banana 3 为图像创作带来精准控制"
     },
     {
       "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
@@ -2118,6 +2501,24 @@
       "titleZh": "NVIDIA与AWS在Amazon EC2上正式推出Vera Rubin，推进智能体与物理AI"
     },
     {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "date": "2026-12-01T17:01:46.000Z",
+      "source": "Google DeepMind",
+      "category": "AI 官方",
+      "feedId": "deepmind",
+      "titleZh": "CellGemma：预测细胞反应以加速癌症研究"
+    },
+    {
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "date": "2026-12-01T16:58:29.000Z",
+      "source": "Google DeepMind",
+      "category": "AI 官方",
+      "feedId": "deepmind",
+      "titleZh": "利用 Google Antigravity 实现精准科学数据管理与引用验证"
+    },
+    {
       "title": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
       "link": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
       "date": "2026-12-01T09:59:52.000Z",
@@ -2134,6 +2535,15 @@
       "category": "AI 官方",
       "feedId": "msr",
       "titleZh": "被遗忘还是被隐藏？AI模型遗忘能力的压力测试"
+    },
+    {
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "date": "2026-11-24T13:07:53.000Z",
+      "source": "Google DeepMind",
+      "category": "AI 官方",
+      "feedId": "deepmind",
+      "titleZh": "从光谱到结构：利用 Google Antigravity 的质谱技能识别分子"
     },
     {
       "title": "Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate",

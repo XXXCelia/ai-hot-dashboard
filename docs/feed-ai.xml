@@ -5,7 +5,7 @@
     <link>https://XXXCelia.github.io/ai-hot-dashboard/</link>
     <description>AI 官方、媒体、研究与中文资讯</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 04:39:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:44:50 GMT</lastBuildDate>
     <atom:link href="https://XXXCelia.github.io/ai-hot-dashboard/feed-ai.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>A federal judge rules Trump Media&apos;s Truth API, which sells &quot;real-time&quot; access to Trump&apos;s Truth Social posts, likely violates the First and Fifth amendments (Todd Spangler/Variety)</title>
@@ -256,30 +256,6 @@
       <description>AI 媒体 · Wired AI</description>
     </item>
     <item>
-      <title>周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系</title>
-      <link>https://www.qbitai.com/2026/12/520070.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520070.html</guid>
-      <pubDate>Tue, 29 Dec 2026 09:43:52 GMT</pubDate>
-      <category>量子位</category>
-      <description>中文 · 量子位</description>
-    </item>
-    <item>
-      <title>A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密</title>
-      <link>https://www.qbitai.com/2026/12/520049.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520049.html</guid>
-      <pubDate>Tue, 29 Dec 2026 09:20:50 GMT</pubDate>
-      <category>量子位</category>
-      <description>中文 · 量子位</description>
-    </item>
-    <item>
-      <title>OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码</title>
-      <link>https://www.qbitai.com/2026/12/520043.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520043.html</guid>
-      <pubDate>Tue, 29 Dec 2026 07:58:20 GMT</pubDate>
-      <category>量子位</category>
-      <description>中文 · 量子位</description>
-    </item>
-    <item>
       <title>视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重</title>
       <link>https://www.qbitai.com/2026/12/520025.html</link>
       <guid isPermaLink="true">https://www.qbitai.com/2026/12/520025.html</guid>
@@ -294,6 +270,70 @@
       <pubDate>Tue, 29 Dec 2026 06:27:20 GMT</pubDate>
       <category>Latent Space AI News</category>
       <description>周报/研究 · Latent Space AI News</description>
+    </item>
+    <item>
+      <title>ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill</title>
+      <link>https://arxiv.org/abs/2612.41482</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41482</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
+      <category>arXiv cs.AI</category>
+      <description>周报/研究 · arXiv cs.AI</description>
+    </item>
+    <item>
+      <title>Penelope Chess: Two Paths to Victory</title>
+      <link>https://arxiv.org/abs/2612.41516</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41516</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
+      <category>arXiv cs.AI</category>
+      <description>周报/研究 · arXiv cs.AI</description>
+    </item>
+    <item>
+      <title>An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel</title>
+      <link>https://arxiv.org/abs/2612.41536</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41536</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
+      <category>arXiv cs.AI</category>
+      <description>周报/研究 · arXiv cs.AI</description>
+    </item>
+    <item>
+      <title>AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health</title>
+      <link>https://arxiv.org/abs/2612.41541</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41541</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
+      <category>arXiv cs.AI</category>
+      <description>周报/研究 · arXiv cs.AI</description>
+    </item>
+    <item>
+      <title>Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework</title>
+      <link>https://arxiv.org/abs/2612.41563</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41563</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
+      <category>arXiv cs.AI</category>
+      <description>周报/研究 · arXiv cs.AI</description>
+    </item>
+    <item>
+      <title>A Tractable Circuit Zoo</title>
+      <link>https://arxiv.org/abs/2612.41599</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41599</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
+      <category>arXiv cs.AI</category>
+      <description>周报/研究 · arXiv cs.AI</description>
+    </item>
+    <item>
+      <title>CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner&apos;s Guide to On-Device Inference Without a GPU</title>
+      <link>https://arxiv.org/abs/2612.41603</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41603</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
+      <category>arXiv cs.AI</category>
+      <description>周报/研究 · arXiv cs.AI</description>
+    </item>
+    <item>
+      <title>Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model</title>
+      <link>https://arxiv.org/abs/2612.41617</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41617</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
+      <category>arXiv cs.AI</category>
+      <description>周报/研究 · arXiv cs.AI</description>
     </item>
     <item>
       <title>Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers</title>
@@ -358,6 +398,70 @@
       <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
       <category>arXiv cs.CL</category>
       <description>周报/研究 · arXiv cs.CL</description>
+    </item>
+    <item>
+      <title>Training Deep Networks as Teams of Reinforcement Learning Agents</title>
+      <link>https://arxiv.org/abs/2612.41475</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41475</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
+      <category>arXiv cs.LG</category>
+      <description>周报/研究 · arXiv cs.LG</description>
+    </item>
+    <item>
+      <title>JETO: Joint Estimation of Treatment Assignment and Outcomes for Heterogeneous Treatment Effect Analysis</title>
+      <link>https://arxiv.org/abs/2612.41513</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41513</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
+      <category>arXiv cs.LG</category>
+      <description>周报/研究 · arXiv cs.LG</description>
+    </item>
+    <item>
+      <title>GSAC: Guided Soft Actor Critic using Heterogeneous Demonstrations</title>
+      <link>https://arxiv.org/abs/2612.41519</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41519</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
+      <category>arXiv cs.LG</category>
+      <description>周报/研究 · arXiv cs.LG</description>
+    </item>
+    <item>
+      <title>Back to State: Explicit Physical State World Models for Continuous Control</title>
+      <link>https://arxiv.org/abs/2612.41525</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41525</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
+      <category>arXiv cs.LG</category>
+      <description>周报/研究 · arXiv cs.LG</description>
+    </item>
+    <item>
+      <title>What Does Straight-Through SGD Converge To? Rounded Activations and Quantized Weights</title>
+      <link>https://arxiv.org/abs/2612.41547</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41547</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
+      <category>arXiv cs.LG</category>
+      <description>周报/研究 · arXiv cs.LG</description>
+    </item>
+    <item>
+      <title>Wide Sparse Networks at the Speed of Narrow Dense Ones: N:M Activation and Weight Sparsity for Off-Policy Reinforcement Learning</title>
+      <link>https://arxiv.org/abs/2612.41557</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41557</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
+      <category>arXiv cs.LG</category>
+      <description>周报/研究 · arXiv cs.LG</description>
+    </item>
+    <item>
+      <title>HeadPoseFormer: A Compact Motion-Token Transformer for Low-Latency Head-Pose Prediction on XR Edge Devices</title>
+      <link>https://arxiv.org/abs/2612.41559</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41559</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
+      <category>arXiv cs.LG</category>
+      <description>周报/研究 · arXiv cs.LG</description>
+    </item>
+    <item>
+      <title>A Reliable Reading of LLMs&apos; Internal Representation of Code Correctness</title>
+      <link>https://arxiv.org/abs/2612.41589</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41589</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
+      <category>arXiv cs.LG</category>
+      <description>周报/研究 · arXiv cs.LG</description>
     </item>
     <item>
       <title>用iPhone直接开发App，OpenAI新功能把Mac省了</title>
@@ -496,6 +600,30 @@
       <description>中文 · 量子位</description>
     </item>
     <item>
+      <title>突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答</title>
+      <link>https://www.qbitai.com/2026/12/519945.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519945.html</guid>
+      <pubDate>Mon, 28 Dec 2026 07:32:44 GMT</pubDate>
+      <category>量子位</category>
+      <description>中文 · 量子位</description>
+    </item>
+    <item>
+      <title>openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本</title>
+      <link>https://www.qbitai.com/2026/12/519915.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519915.html</guid>
+      <pubDate>Mon, 28 Dec 2026 07:02:16 GMT</pubDate>
+      <category>量子位</category>
+      <description>中文 · 量子位</description>
+    </item>
+    <item>
+      <title>MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务</title>
+      <link>https://www.qbitai.com/2026/12/519897.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519897.html</guid>
+      <pubDate>Mon, 28 Dec 2026 05:51:57 GMT</pubDate>
+      <category>量子位</category>
+      <description>中文 · 量子位</description>
+    </item>
+    <item>
       <title>Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’</title>
       <link>https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/</link>
       <guid isPermaLink="true">https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/</guid>
@@ -518,6 +646,14 @@
       <pubDate>Sun, 27 Dec 2026 17:00:00 GMT</pubDate>
       <category>TechCrunch AI</category>
       <description>AI 媒体 · TechCrunch AI</description>
+    </item>
+    <item>
+      <title>Dedicated cryptanalysis safeguards for Gemini</title>
+      <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</guid>
+      <pubDate>Sun, 27 Dec 2026 14:50:31 GMT</pubDate>
+      <category>Google DeepMind</category>
+      <description>AI 官方 · Google DeepMind</description>
     </item>
     <item>
       <title>Vibe Printing Is the Future of Manufacturing</title>
@@ -688,6 +824,14 @@
       <description>AI 官方 · OpenAI News</description>
     </item>
     <item>
+      <title>Bringing real-time security oversight to AI agents</title>
+      <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
+      <pubDate>Tue, 22 Dec 2026 14:02:46 GMT</pubDate>
+      <category>Google DeepMind</category>
+      <description>AI 官方 · Google DeepMind</description>
+    </item>
+    <item>
       <title>AI’s Next New Thing Could Be an Old Idea</title>
       <link>https://spectrum.ieee.org/recurrent-neural-network</link>
       <guid isPermaLink="true">https://spectrum.ieee.org/recurrent-neural-network</guid>
@@ -734,6 +878,22 @@
       <pubDate>Mon, 21 Dec 2026 19:26:41 GMT</pubDate>
       <category>MIT Technology Review AI</category>
       <description>AI 媒体 · MIT Technology Review AI</description>
+    </item>
+    <item>
+      <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
+      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
+      <pubDate>Mon, 21 Dec 2026 18:12:39 GMT</pubDate>
+      <category>Hugging Face Blog</category>
+      <description>AI 官方 · Hugging Face Blog</description>
+    </item>
+    <item>
+      <title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
+      <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</guid>
+      <pubDate>Mon, 21 Dec 2026 17:08:49 GMT</pubDate>
+      <category>Hugging Face Blog</category>
+      <description>AI 官方 · Hugging Face Blog</description>
     </item>
     <item>
       <title>The Top 6 Tech Policy Stories of 2026</title>
@@ -804,166 +964,6 @@
       <link>https://latent.space/p/ainews-gpt-live-1-2/</link>
       <guid isPermaLink="true">https://latent.space/p/ainews-gpt-live-1-2/</guid>
       <pubDate>Sat, 19 Dec 2026 06:17:33 GMT</pubDate>
-      <category>Latent Space AI News</category>
-      <description>周报/研究 · Latent Space AI News</description>
-    </item>
-    <item>
-      <title>Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
-      <category>Google AI Blog</category>
-      <description>AI 官方 · Google AI Blog</description>
-    </item>
-    <item>
-      <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
-      <link>https://openai.com/index/human-oversight-of-ai-research</link>
-      <guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
-      <pubDate>Fri, 18 Dec 2026 11:30:00 GMT</pubDate>
-      <category>OpenAI News</category>
-      <description>AI 官方 · OpenAI News</description>
-    </item>
-    <item>
-      <title>How we built Intelligent UI in ChatGPT</title>
-      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
-      <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-      <category>OpenAI News</category>
-      <description>AI 官方 · OpenAI News</description>
-    </item>
-    <item>
-      <title>Introducing GPT-Live-1.2 with full-duplex video</title>
-      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
-      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-      <category>OpenAI News</category>
-      <description>AI 官方 · OpenAI News</description>
-    </item>
-    <item>
-      <title>[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads</title>
-      <link>https://latent.space/p/ainews-claude-conjectures/</link>
-      <guid isPermaLink="true">https://latent.space/p/ainews-claude-conjectures/</guid>
-      <pubDate>Fri, 18 Dec 2026 03:39:31 GMT</pubDate>
-      <category>Latent Space AI News</category>
-      <description>周报/研究 · Latent Space AI News</description>
-    </item>
-    <item>
-      <title>Qodo reviews code 1.5x as fast with 50% fewer tokens</title>
-      <link>https://openai.com/business/customer-stories/qodo</link>
-      <guid isPermaLink="true">https://openai.com/business/customer-stories/qodo</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>OpenAI News</category>
-      <description>AI 官方 · OpenAI News</description>
-    </item>
-    <item>
-      <title>Market beyond your means</title>
-      <link>https://openai.com/index/market-beyond-your-means</link>
-      <guid isPermaLink="true">https://openai.com/index/market-beyond-your-means</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>OpenAI News</category>
-      <description>AI 官方 · OpenAI News</description>
-    </item>
-    <item>
-      <title>Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents</title>
-      <link>https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/</link>
-      <guid isPermaLink="true">https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:35 GMT</pubDate>
-      <category>NVIDIA Blog</category>
-      <description>AI 官方 · NVIDIA Blog</description>
-    </item>
-    <item>
-      <title>Introducing EmbeddingGemma for Biomedicine</title>
-      <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
-      <category>Google AI Blog</category>
-      <description>AI 官方 · Google AI Blog</description>
-    </item>
-    <item>
-      <title>Try the new Google Finance app on iOS for real-time market data and instant insights.</title>
-      <link>https://blog.google/products-and-platforms/products/search/google-finance-ios-app/</link>
-      <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/google-finance-ios-app/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
-      <category>Google AI Blog</category>
-      <description>AI 官方 · Google AI Blog</description>
-    </item>
-    <item>
-      <title>Could Hardwired Hardware Pause Frontier AI Development?</title>
-      <link>https://spectrum.ieee.org/hardwired-pause-ai-frontier-models</link>
-      <guid isPermaLink="true">https://spectrum.ieee.org/hardwired-pause-ai-frontier-models</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:01 GMT</pubDate>
-      <category>IEEE Spectrum AI</category>
-      <description>AI 媒体 · IEEE Spectrum AI</description>
-    </item>
-    <item>
-      <title>What artists taught us about creative tools in 2026</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
-      <category>Google AI Blog</category>
-      <description>AI 官方 · Google AI Blog</description>
-    </item>
-    <item>
-      <title>These 10 charts show what changed in AI in 2026</title>
-      <link>https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/</link>
-      <guid isPermaLink="true">https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/</guid>
-      <pubDate>Thu, 17 Dec 2026 09:40:09 GMT</pubDate>
-      <category>MIT Technology Review AI</category>
-      <description>AI 媒体 · MIT Technology Review AI</description>
-    </item>
-    <item>
-      <title>[AINews] Gemini Titanium: frontier blue/red team cybersecurity</title>
-      <link>https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/</link>
-      <guid isPermaLink="true">https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/</guid>
-      <pubDate>Thu, 17 Dec 2026 08:45:17 GMT</pubDate>
-      <category>Latent Space AI News</category>
-      <description>周报/研究 · Latent Space AI News</description>
-    </item>
-    <item>
-      <title>The Solution to AI Slop Code May Be Formal Verification</title>
-      <link>https://spectrum.ieee.org/formal-verification-code</link>
-      <guid isPermaLink="true">https://spectrum.ieee.org/formal-verification-code</guid>
-      <pubDate>Wed, 16 Dec 2026 16:00:02 GMT</pubDate>
-      <category>IEEE Spectrum AI</category>
-      <description>AI 媒体 · IEEE Spectrum AI</description>
-    </item>
-    <item>
-      <title>Advancing frontier cyber defense with Gemini Titanium</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</guid>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <category>Google AI Blog</category>
-      <description>AI 官方 · Google AI Blog</description>
-    </item>
-    <item>
-      <title>Bots have taken over the internet. The data confirms it</title>
-      <link>https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/</link>
-      <guid isPermaLink="true">https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/</guid>
-      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
-      <category>MIT Technology Review AI</category>
-      <description>AI 媒体 · MIT Technology Review AI</description>
-    </item>
-    <item>
-      <title>Modernizing enterprise infrastructure for AI</title>
-      <link>https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/</link>
-      <guid isPermaLink="true">https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/</guid>
-      <pubDate>Wed, 16 Dec 2026 13:30:00 GMT</pubDate>
-      <category>MIT Technology Review AI</category>
-      <description>AI 媒体 · MIT Technology Review AI</description>
-    </item>
-    <item>
-      <title>Making data security an advantage in the AI era</title>
-      <link>https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/</link>
-      <guid isPermaLink="true">https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/</guid>
-      <pubDate>Wed, 16 Dec 2026 13:00:00 GMT</pubDate>
-      <category>MIT Technology Review AI</category>
-      <description>AI 媒体 · MIT Technology Review AI</description>
-    </item>
-    <item>
-      <title>[AINews] GPT-6.3 Unshreds Paper and Shreds Minds</title>
-      <link>https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/</link>
-      <guid isPermaLink="true">https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/</guid>
-      <pubDate>Wed, 16 Dec 2026 05:10:37 GMT</pubDate>
       <category>Latent Space AI News</category>
       <description>周报/研究 · Latent Space AI News</description>
     </item>
