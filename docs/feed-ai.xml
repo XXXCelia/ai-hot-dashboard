@@ -5,8 +5,112 @@
     <link>https://XXXCelia.github.io/ai-hot-dashboard/</link>
     <description>AI 官方、媒体、研究与中文资讯</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:30:25 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:43:07 GMT</lastBuildDate>
     <atom:link href="https://XXXCelia.github.io/ai-hot-dashboard/feed-ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)</title>
+      <link>https://www.techmeme.com/261231/p22#a261231p22</link>
+      <guid isPermaLink="true">https://www.techmeme.com/261231/p22#a261231p22</guid>
+      <pubDate>Thu, 31 Dec 2026 21:40:01 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)</title>
+      <link>https://www.techmeme.com/261231/p21#a261231p21</link>
+      <guid isPermaLink="true">https://www.techmeme.com/261231/p21#a261231p21</guid>
+      <pubDate>Thu, 31 Dec 2026 21:20:01 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)</title>
+      <link>https://www.techmeme.com/261231/p20#a261231p20</link>
+      <guid isPermaLink="true">https://www.techmeme.com/261231/p20#a261231p20</guid>
+      <pubDate>Thu, 31 Dec 2026 21:02:43 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)</title>
+      <link>https://www.techmeme.com/261231/p19#a261231p19</link>
+      <guid isPermaLink="true">https://www.techmeme.com/261231/p19#a261231p19</guid>
+      <pubDate>Thu, 31 Dec 2026 20:10:01 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>Sources: Alexandr Wang apologized to Meta staff, saying he doesn&apos;t believe humans are &quot;stupid or replaceable&quot; and he will be &quot;more thoughtful&quot; in the future (Jyoti Mann/The Information)</title>
+      <link>https://www.techmeme.com/261231/p18#a261231p18</link>
+      <guid isPermaLink="true">https://www.techmeme.com/261231/p18#a261231p18</guid>
+      <pubDate>Thu, 31 Dec 2026 19:45:01 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)</title>
+      <link>https://www.techmeme.com/261231/p17#a261231p17</link>
+      <guid isPermaLink="true">https://www.techmeme.com/261231/p17#a261231p17</guid>
+      <pubDate>Thu, 31 Dec 2026 19:35:01 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>AI is coming up with math that even experts find strange</title>
+      <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</guid>
+      <pubDate>Thu, 31 Dec 2026 19:27:58 GMT</pubDate>
+      <category>TechCrunch AI</category>
+      <description>AI 媒体 · TechCrunch AI</description>
+    </item>
+    <item>
+      <title>OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)</title>
+      <link>https://www.techmeme.com/261231/p16#a261231p16</link>
+      <guid isPermaLink="true">https://www.techmeme.com/261231/p16#a261231p16</guid>
+      <pubDate>Thu, 31 Dec 2026 19:15:03 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>Security company Mooth: ChatGPT&apos;s Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)</title>
+      <link>https://www.techmeme.com/261231/p15#a261231p15</link>
+      <guid isPermaLink="true">https://www.techmeme.com/261231/p15#a261231p15</guid>
+      <pubDate>Thu, 31 Dec 2026 19:10:01 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>xAI co-founder Igor Babuschkin&apos;s River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)</title>
+      <link>https://www.techmeme.com/261231/p14#a261231p14</link>
+      <guid isPermaLink="true">https://www.techmeme.com/261231/p14#a261231p14</guid>
+      <pubDate>Thu, 31 Dec 2026 18:54:34 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
+      <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</guid>
+      <pubDate>Thu, 31 Dec 2026 18:30:00 GMT</pubDate>
+      <category>TechCrunch AI</category>
+      <description>AI 媒体 · TechCrunch AI</description>
+    </item>
+    <item>
+      <title>In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys (Stephanie Palazzolo/The Information)</title>
+      <link>https://www.techmeme.com/261231/p13#a261231p13</link>
+      <guid isPermaLink="true">https://www.techmeme.com/261231/p13#a261231p13</guid>
+      <pubDate>Thu, 31 Dec 2026 17:55:00 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>Ethereum researcher Justin Drake urges users to &quot;safely&quot; exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)</title>
+      <link>https://www.techmeme.com/261231/p12#a261231p12</link>
+      <guid isPermaLink="true">https://www.techmeme.com/261231/p12#a261231p12</guid>
+      <pubDate>Thu, 31 Dec 2026 17:35:02 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
     <item>
       <title>France&apos;s Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services (William Horobin/Bloomberg)</title>
       <link>https://www.techmeme.com/261231/p11#a261231p11</link>
@@ -64,14 +168,6 @@
       <description>AI 媒体 · Wired AI</description>
     </item>
     <item>
-      <title>Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more (David Bellamy/@davidrbellamy)</title>
-      <link>https://www.techmeme.com/261231/p7#a261231p7</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261231/p7#a261231p7</guid>
-      <pubDate>Thu, 31 Dec 2026 10:45:01 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
-    </item>
-    <item>
       <title>I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes</title>
       <link>https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/</link>
       <guid isPermaLink="true">https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/</guid>
@@ -80,60 +176,12 @@
       <description>AI 媒体 · Wired AI</description>
     </item>
     <item>
-      <title>OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)</title>
-      <link>https://www.techmeme.com/261231/p6#a261231p6</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261231/p6#a261231p6</guid>
-      <pubDate>Thu, 31 Dec 2026 07:35:01 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
-    </item>
-    <item>
-      <title>Analysis: Spotify&apos;s top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better (Soulless)</title>
-      <link>https://www.techmeme.com/261231/p5#a261231p5</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261231/p5#a261231p5</guid>
-      <pubDate>Thu, 31 Dec 2026 06:45:01 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
-    </item>
-    <item>
       <title>[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open</title>
       <link>https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/</link>
       <guid isPermaLink="true">https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/</guid>
       <pubDate>Thu, 31 Dec 2026 06:33:49 GMT</pubDate>
       <category>Latent Space AI News</category>
       <description>周报/研究 · Latent Space AI News</description>
-    </item>
-    <item>
-      <title>Hedge funds are on track for their worst year since the 2022 tech stock slump, after the AI trade began to unwind in the second half of 2026 (Financial Times)</title>
-      <link>https://www.techmeme.com/261231/p4#a261231p4</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261231/p4#a261231p4</guid>
-      <pubDate>Thu, 31 Dec 2026 06:30:00 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
-    </item>
-    <item>
-      <title>Documents show Chinese chipmakers rely heavily on foreign machinery and expertise; SemiAnalysis says China produced just five immersion DUV machines in 2026 (Eduardo Baptista/Reuters)</title>
-      <link>https://www.techmeme.com/261231/p3#a261231p3</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261231/p3#a261231p3</guid>
-      <pubDate>Thu, 31 Dec 2026 06:15:03 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
-    </item>
-    <item>
-      <title>FDM CCS Insight: Chinese manufacturers accounted for just 19% of smartphones in Europe and 12% in the UK in 2026, down from 25% and 16%, respectively, in 2025 (Kieran Smith/Financial Times)</title>
-      <link>https://www.techmeme.com/261231/p2#a261231p2</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261231/p2#a261231p2</guid>
-      <pubDate>Thu, 31 Dec 2026 05:50:01 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
-    </item>
-    <item>
-      <title>Following a probe, China&apos;s market regulator issues 10 food delivery rules, including a ban on subsidies that drive prices below cost or disrupt &quot;normal pricing&quot; (Aileen Chuang/Bloomberg)</title>
-      <link>https://www.techmeme.com/261231/p1#a261231p1</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261231/p1#a261231p1</guid>
-      <pubDate>Thu, 31 Dec 2026 05:30:02 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
     </item>
     <item>
       <title>Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations</title>
@@ -328,22 +376,6 @@
       <description>周报/研究 · arXiv cs.LG</description>
     </item>
     <item>
-      <title>Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian Food and NZ$90M in New Zealand Food (Achol Arok/The Guardian)</title>
-      <link>https://www.techmeme.com/261230/p38#a261230p38</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261230/p38#a261230p38</guid>
-      <pubDate>Thu, 31 Dec 2026 04:15:01 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
-    </item>
-    <item>
-      <title>A profile of CFTC Chairman Michael Selig, who has focused on asserting the agency&apos;s authority over prediction markets and on challenging US state regulations (Bloomberg)</title>
-      <link>https://www.techmeme.com/261230/p37#a261230p37</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261230/p37#a261230p37</guid>
-      <pubDate>Thu, 31 Dec 2026 03:55:00 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
-    </item>
-    <item>
       <title>200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了</title>
       <link>https://www.qbitai.com/2026/12/520277.html</link>
       <guid isPermaLink="true">https://www.qbitai.com/2026/12/520277.html</guid>
@@ -358,22 +390,6 @@
       <pubDate>Thu, 31 Dec 2026 03:16:53 GMT</pubDate>
       <category>量子位</category>
       <description>中文 · 量子位</description>
-    </item>
-    <item>
-      <title>Dario Amodei says Anthropic is &quot;making security its top priority in the new year&quot; and supports legislation tying AI labs&apos; R&amp;D compute to security milestones (Dario Amodei/@darioamodei)</title>
-      <link>https://www.techmeme.com/261230/p36#a261230p36</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261230/p36#a261230p36</guid>
-      <pubDate>Thu, 31 Dec 2026 02:35:01 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
-    </item>
-    <item>
-      <title>US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs&apos; findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)</title>
-      <link>https://www.techmeme.com/261230/p35#a261230p35</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261230/p35#a261230p35</guid>
-      <pubDate>Thu, 31 Dec 2026 00:35:02 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
     </item>
     <item>
       <title>How to get the AI pop-ups in your Google Docs to go away</title>
@@ -502,6 +518,14 @@
       <pubDate>Wed, 30 Dec 2026 00:02:26 GMT</pubDate>
       <category>TechCrunch AI</category>
       <description>AI 媒体 · TechCrunch AI</description>
+    </item>
+    <item>
+      <title>Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data</title>
+      <link>https://huggingface.co/blog/agentic-resource-discovery</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/agentic-resource-discovery</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Hugging Face Blog</category>
+      <description>AI 官方 · Hugging Face Blog</description>
     </item>
     <item>
       <title>We dug, we pestered, we published: our favorite scoops of 2026</title>
@@ -752,14 +776,6 @@
       <description>AI 媒体 · TechCrunch AI</description>
     </item>
     <item>
-      <title>Study finds AI chatbots abandon safe medical advice when users push back</title>
-      <link>https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</guid>
-      <pubDate>Sat, 26 Dec 2026 18:25:12 GMT</pubDate>
-      <category>TechCrunch AI</category>
-      <description>AI 媒体 · TechCrunch AI</description>
-    </item>
-    <item>
       <title>Power-Hungry Data Centers Welcome Analog Chips in 2027</title>
       <link>https://spectrum.ieee.org/analog-ai-chips</link>
       <guid isPermaLink="true">https://spectrum.ieee.org/analog-ai-chips</guid>
@@ -774,14 +790,6 @@
       <pubDate>Sat, 26 Dec 2026 10:30:00 GMT</pubDate>
       <category>Wired AI</category>
       <description>AI 媒体 · Wired AI</description>
-    </item>
-    <item>
-      <title>2026 was the year AI pace-quitting became a thing</title>
-      <link>https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</guid>
-      <pubDate>Fri, 25 Dec 2026 23:25:29 GMT</pubDate>
-      <category>TechCrunch AI</category>
-      <description>AI 媒体 · TechCrunch AI</description>
     </item>
     <item>
       <title>AI is giving people an extreme case of future shock</title>
@@ -956,14 +964,6 @@
       <link>https://openai.com/index/gpt-ada-physics</link>
       <guid isPermaLink="true">https://openai.com/index/gpt-ada-physics</guid>
       <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
-      <category>OpenAI News</category>
-      <description>AI 官方 · OpenAI News</description>
-    </item>
-    <item>
-      <title>The next generation of game development</title>
-      <link>https://openai.com/index/next-generation-game-development</link>
-      <guid isPermaLink="true">https://openai.com/index/next-generation-game-development</guid>
-      <pubDate>Mon, 21 Dec 2026 05:44:00 GMT</pubDate>
       <category>OpenAI News</category>
       <description>AI 官方 · OpenAI News</description>
     </item>
