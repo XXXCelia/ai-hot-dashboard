@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:00:35.828Z",
+  "generatedAt": "2026-12-31T16:30:25.450Z",
   "statuses": [
     {
       "id": "openai",
@@ -157,40 +157,39 @@
       "count": 20
     }
   ],
-  "digest": {
-    "date": "2026-12-31",
-    "generatedAt": "2026-12-31T01:07:49.103Z",
-    "summary": "今日科技界聚焦AI安全风险、机器人产业突破及全球监管动态。",
-    "points": [
-      "美国机构与NSA警告多种加密算法易受AI辅助破解，敦促加快向PQC标准迁移。",
-      "Anthropic挫败系统入侵企图，SpaceX被曝曾违规使用其模型训练Grok。",
-      "FBI正调查Google Gemini代码泄露事件，Google下架部分Pixel AI功能。",
-      "长鑫存储与CVA Innovation在港上市首日股价翻倍，国产GPU与存储芯片取得进展。",
-      "元点机器人实现5000台消费级人形机器人量产，小米发布通用机器人基座模型。",
-      "Snap就儿童安全诉讼达成5亿美元和解，加州限制16岁以下用户成瘾功能法案将生效。",
-      "特朗普签署法案禁止与暴力及死亡相关的预测市场合约。",
-      "阿里发布新一代语音模型Qwen-Audio-4，语音合成性能登顶全球。"
-    ],
-    "hot": [
-      "AI安全与加密算法的脆弱性",
-      "人形机器人量产与商业化进展",
-      "全球AI监管与企业合规风波"
-    ]
-  },
+  "digest": null,
   "items": [
     {
-      "title": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)",
-      "link": "https://www.techmeme.com/261231/p6#a261231p6",
-      "date": "2026-12-31T07:35:01.000Z",
+      "title": "France's Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services (William Horobin/Bloomberg)",
+      "link": "https://www.techmeme.com/261231/p11#a261231p11",
+      "date": "2026-12-31T16:25:03.000Z",
       "source": "Techmeme",
       "category": "AI 媒体",
       "feedId": "techmeme",
-      "titleZh": "OpenAI、Apple等计划于2027年推出新款AI设备，AI小工具将成为CES 2027焦点"
+      "titleZh": ""
     },
     {
-      "title": "2027全国两会召开时间",
-      "link": "https://www.douyin.com/search/2027%E5%85%A8%E5%9B%BD%E4%B8%A4%E4%BC%9A%E5%8F%AC%E5%BC%80%E6%97%B6%E9%97%B4",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "查收习近平主席的新年祝福",
+      "link": "https://www.douyin.com/search/%E6%9F%A5%E6%94%B6%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%84%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F",
+      "date": "2026-12-31T15:45:35.000Z",
+      "source": "抖音热搜",
+      "category": "热榜",
+      "feedId": "douyin-hot",
+      "titleZh": ""
+    },
+    {
+      "title": "习近平：努力建设世界一流军队",
+      "link": "https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%EF%BC%9A%E5%8A%AA%E5%8A%9B%E5%BB%BA%E8%AE%BE%E4%B8%96%E7%95%8C%E4%B8%80%E6%B5%81%E5%86%9B%E9%98%9F",
+      "date": "2026-12-31T15:45:35.000Z",
+      "source": "抖音热搜",
+      "category": "热榜",
+      "feedId": "douyin-hot",
+      "titleZh": ""
+    },
+    {
+      "title": "带着热爱和期许一起奔赴2027",
+      "link": "https://www.douyin.com/search/%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E4%B8%80%E8%B5%B7%E5%A5%94%E8%B5%B42027",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
@@ -199,61 +198,79 @@
     {
       "title": "2026年最后一天",
       "link": "https://www.douyin.com/search/2026%E5%B9%B4%E6%9C%80%E5%90%8E%E4%B8%80%E5%A4%A9",
-      "date": "2026-12-31T07:25:34.000Z",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "节前消费市场热起来了",
-      "link": "https://www.douyin.com/search/%E8%8A%82%E5%89%8D%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E7%83%AD%E8%B5%B7%E6%9D%A5%E4%BA%86",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "想看看你的跨年IP",
+      "link": "https://www.douyin.com/search/%E6%83%B3%E7%9C%8B%E7%9C%8B%E4%BD%A0%E7%9A%84%E8%B7%A8%E5%B9%B4IP",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "我的2026年终总结",
-      "link": "https://www.douyin.com/search/%E6%88%91%E7%9A%842026%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "2027新年贺词金句",
+      "link": "https://www.douyin.com/search/2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "再见2026你好2027",
-      "link": "https://www.douyin.com/search/%E5%86%8D%E8%A7%812026%E4%BD%A0%E5%A5%BD2027",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "新年贺词的暖心话",
+      "link": "https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E7%9A%84%E6%9A%96%E5%BF%83%E8%AF%9D",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "2027就要吃喝玩乐喜羊羊",
-      "link": "https://www.douyin.com/search/2027%E5%B0%B1%E8%A6%81%E5%90%83%E5%96%9D%E7%8E%A9%E4%B9%90%E5%96%9C%E7%BE%8A%E7%BE%8A",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "新年贺词为啥元旦前夕发",
+      "link": "https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E4%B8%BA%E5%95%A5%E5%85%83%E6%97%A6%E5%89%8D%E5%A4%95%E5%8F%91",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "听永乐大钟108响迎新年",
-      "link": "https://www.douyin.com/search/%E5%90%AC%E6%B0%B8%E4%B9%90%E5%A4%A7%E9%92%9F108%E5%93%8D%E8%BF%8E%E6%96%B0%E5%B9%B4",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "古筝弹出千军万马气势",
+      "link": "https://www.douyin.com/search/%E5%8F%A4%E7%AD%9D%E5%BC%B9%E5%87%BA%E5%8D%83%E5%86%9B%E4%B8%87%E9%A9%AC%E6%B0%94%E5%8A%BF",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "勇士1分险胜火箭",
-      "link": "https://www.douyin.com/search/%E5%8B%87%E5%A3%AB1%E5%88%86%E9%99%A9%E8%83%9C%E7%81%AB%E7%AE%AD",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "用BoomClap迎接2027",
+      "link": "https://www.douyin.com/search/%E7%94%A8BoomClap%E8%BF%8E%E6%8E%A52027",
+      "date": "2026-12-31T15:45:35.000Z",
+      "source": "抖音热搜",
+      "category": "热榜",
+      "feedId": "douyin-hot",
+      "titleZh": ""
+    },
+    {
+      "title": "浙江卫视跨年演唱会",
+      "link": "https://www.douyin.com/search/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "date": "2026-12-31T15:45:35.000Z",
+      "source": "抖音热搜",
+      "category": "热榜",
+      "feedId": "douyin-hot",
+      "titleZh": ""
+    },
+    {
+      "title": "好好生活的你就很了不起",
+      "link": "https://www.douyin.com/search/%E5%A5%BD%E5%A5%BD%E7%94%9F%E6%B4%BB%E7%9A%84%E4%BD%A0%E5%B0%B1%E5%BE%88%E4%BA%86%E4%B8%8D%E8%B5%B7",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
@@ -262,290 +279,335 @@
     {
       "title": "用十二颗葡萄打开各地跨年美食",
       "link": "https://www.douyin.com/search/%E7%94%A8%E5%8D%81%E4%BA%8C%E9%A2%97%E8%91%A1%E8%90%84%E6%89%93%E5%BC%80%E5%90%84%E5%9C%B0%E8%B7%A8%E5%B9%B4%E7%BE%8E%E9%A3%9F",
-      "date": "2026-12-31T07:25:34.000Z",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "2026这本书读到了结尾",
-      "link": "https://www.douyin.com/search/2026%E8%BF%99%E6%9C%AC%E4%B9%A6%E8%AF%BB%E5%88%B0%E4%BA%86%E7%BB%93%E5%B0%BE",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "东方跨年盛典",
+      "link": "https://www.douyin.com/search/%E4%B8%9C%E6%96%B9%E8%B7%A8%E5%B9%B4%E7%9B%9B%E5%85%B8",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "隐藏在抖音评论区的神级高中生",
-      "link": "https://www.douyin.com/search/%E9%9A%90%E8%97%8F%E5%9C%A8%E6%8A%96%E9%9F%B3%E8%AF%84%E8%AE%BA%E5%8C%BA%E7%9A%84%E7%A5%9E%E7%BA%A7%E9%AB%98%E4%B8%AD%E7%94%9F",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "江苏卫视跨年演唱会",
+      "link": "https://www.douyin.com/search/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "展示我的跨年穿搭",
-      "link": "https://www.douyin.com/search/%E5%B1%95%E7%A4%BA%E6%88%91%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "童年老伙计们陪我过新年了",
+      "link": "https://www.douyin.com/search/%E7%AB%A5%E5%B9%B4%E8%80%81%E4%BC%99%E8%AE%A1%E4%BB%AC%E9%99%AA%E6%88%91%E8%BF%87%E6%96%B0%E5%B9%B4%E4%BA%86",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "湖南耒阳供水注入有害物质系谣言",
-      "link": "https://www.douyin.com/search/%E6%B9%96%E5%8D%97%E8%80%92%E9%98%B3%E4%BE%9B%E6%B0%B4%E6%B3%A8%E5%85%A5%E6%9C%89%E5%AE%B3%E7%89%A9%E8%B4%A8%E7%B3%BB%E8%B0%A3%E8%A8%80",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "过年气氛组炒货已就位",
+      "link": "https://www.douyin.com/search/%E8%BF%87%E5%B9%B4%E6%B0%94%E6%B0%9B%E7%BB%84%E7%82%92%E8%B4%A7%E5%B7%B2%E5%B0%B1%E4%BD%8D",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "元旦高速不免费",
-      "link": "https://www.douyin.com/search/%E5%85%83%E6%97%A6%E9%AB%98%E9%80%9F%E4%B8%8D%E5%85%8D%E8%B4%B9",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "埃及舞和法老疼是怎样诞生的",
+      "link": "https://www.douyin.com/search/%E5%9F%83%E5%8F%8A%E8%88%9E%E5%92%8C%E6%B3%95%E8%80%81%E7%96%BC%E6%98%AF%E6%80%8E%E6%A0%B7%E8%AF%9E%E7%94%9F%E7%9A%84",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "2026年度回忆录",
-      "link": "https://www.douyin.com/search/2026%E5%B9%B4%E5%BA%A6%E5%9B%9E%E5%BF%86%E5%BD%95",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "2027四川卫视国风跨年夜",
+      "link": "https://www.douyin.com/search/2027%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86%E5%9B%BD%E9%A3%8E%E8%B7%A8%E5%B9%B4%E5%A4%9C",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "跨年的烟火绽放天空",
-      "link": "https://www.douyin.com/search/%E8%B7%A8%E5%B9%B4%E7%9A%84%E7%83%9F%E7%81%AB%E7%BB%BD%E6%94%BE%E5%A4%A9%E7%A9%BA",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "2027跨年文案",
+      "link": "https://www.douyin.com/search/2027%E8%B7%A8%E5%B9%B4%E6%96%87%E6%A1%88",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "后来就2027了",
-      "link": "https://www.douyin.com/search/%E5%90%8E%E6%9D%A5%E5%B0%B12027%E4%BA%86",
-      "date": "2026-12-31T07:25:34.000Z",
-      "source": "抖音热搜",
-      "category": "热榜",
-      "feedId": "douyin-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "吃上懒羊羊同款青草蛋糕",
-      "link": "https://www.douyin.com/search/%E5%90%83%E4%B8%8A%E6%87%92%E7%BE%8A%E7%BE%8A%E5%90%8C%E6%AC%BE%E9%9D%92%E8%8D%89%E8%9B%8B%E7%B3%95",
-      "date": "2026-12-31T07:25:34.000Z",
-      "source": "抖音热搜",
-      "category": "热榜",
-      "feedId": "douyin-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "利物浦5:2逆转维拉",
-      "link": "https://www.douyin.com/search/%E5%88%A9%E7%89%A9%E6%B5%A65:2%E9%80%86%E8%BD%AC%E7%BB%B4%E6%8B%89",
-      "date": "2026-12-31T07:25:34.000Z",
-      "source": "抖音热搜",
-      "category": "热榜",
-      "feedId": "douyin-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "吴艳妮的2026年度总结",
-      "link": "https://www.douyin.com/search/%E5%90%B4%E8%89%B3%E5%A6%AE%E7%9A%842026%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93",
-      "date": "2026-12-31T07:25:34.000Z",
-      "source": "抖音热搜",
-      "category": "热榜",
-      "feedId": "douyin-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "跨年节目单",
-      "link": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "2027新年贺词",
+      "link": "https://s.weibo.com/weibo?q=%232027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%23",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "跨年吃12颗葡萄许愿",
-      "link": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E5%90%8312%E9%A2%97%E8%91%A1%E8%90%84%E8%AE%B8%E6%84%BF",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "剑心",
+      "link": "https://s.weibo.com/weibo?q=%E5%89%91%E5%BF%83",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "2026年这些声音值得收藏",
-      "link": "https://s.weibo.com/weibo?q=%232026%E5%B9%B4%E8%BF%99%E4%BA%9B%E5%A3%B0%E9%9F%B3%E5%80%BC%E5%BE%97%E6%94%B6%E8%97%8F%23",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "带着热爱和期许奔赴2027",
+      "link": "https://s.weibo.com/weibo?q=%23%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E5%A5%94%E8%B5%B42027%23",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "肖战田曦薇于适站位",
-      "link": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E7%94%B0%E6%9B%A6%E8%96%87%E4%BA%8E%E9%80%82%E7%AB%99%E4%BD%8D%23",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "湖南卫视跨年演唱会",
+      "link": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "湖南卫视跨年节目单",
-      "link": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "跨年文案",
+      "link": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E6%96%87%E6%A1%88",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "影石高管炮轰大疆",
-      "link": "https://s.weibo.com/weibo?q=%23%E5%BD%B1%E7%9F%B3%E9%AB%98%E7%AE%A1%E7%82%AE%E8%BD%B0%E5%A4%A7%E7%96%86%23",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "白小纯看到张凌赫的反应",
+      "link": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9C%8B%E5%88%B0%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%9A%84%E5%8F%8D%E5%BA%94%23",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "张萌老公觉得马天宇不下车是脚崴了",
-      "link": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E8%80%81%E5%85%AC%E8%A7%89%E5%BE%97%E9%A9%AC%E5%A4%A9%E5%AE%87%E4%B8%8D%E4%B8%8B%E8%BD%A6%E6%98%AF%E8%84%9A%E5%B4%B4%E4%BA%86%23",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "王楚然穿这么美也跟陶喆怪叫吗",
+      "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E7%A9%BF%E8%BF%99%E4%B9%88%E7%BE%8E%E4%B9%9F%E8%B7%9F%E9%99%B6%E5%96%86%E6%80%AA%E5%8F%AB%E5%90%97",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "伊媒发布虚拟刺杀特朗普视频",
-      "link": "https://s.weibo.com/weibo?q=%23%E4%BC%8A%E5%AA%92%E5%8F%91%E5%B8%83%E8%99%9A%E6%8B%9F%E5%88%BA%E6%9D%80%E7%89%B9%E6%9C%97%E6%99%AE%E8%A7%86%E9%A2%91%23",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "跨年 吃葡萄",
+      "link": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4+%E5%90%83%E8%91%A1%E8%90%84",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "腾讯提出三大方向",
-      "link": "https://s.weibo.com/weibo?q=%23%E8%85%BE%E8%AE%AF%E6%8F%90%E5%87%BA%E4%B8%89%E5%A4%A7%E6%96%B9%E5%90%91%23",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "湖南卫视30年母带",
+      "link": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%8630%E5%B9%B4%E6%AF%8D%E5%B8%A6",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "AI普通用户和重度用户的区别",
-      "link": "https://s.weibo.com/weibo?q=AI%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E5%92%8C%E9%87%8D%E5%BA%A6%E7%94%A8%E6%88%B7%E7%9A%84%E5%8C%BA%E5%88%AB",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "新年贺词全文",
+      "link": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E5%85%A8%E6%96%87%23",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "赵丽颖 浪琴",
-      "link": "https://s.weibo.com/weibo?q=%E8%B5%B5%E4%B8%BD%E9%A2%96+%E6%B5%AA%E7%90%B4",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "肖战ending美成啥样了",
+      "link": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98ending%E7%BE%8E%E6%88%90%E5%95%A5%E6%A0%B7%E4%BA%86",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "吴宜泽目前世界排名第一",
-      "link": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%E7%9B%AE%E5%89%8D%E4%B8%96%E7%95%8C%E6%8E%92%E5%90%8D%E7%AC%AC%E4%B8%80%23",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "鞠婧祎公主切 少女暴君",
+      "link": "https://s.weibo.com/weibo?q=%E9%9E%A0%E5%A9%A7%E7%A5%8E%E5%85%AC%E4%B8%BB%E5%88%87+%E5%B0%91%E5%A5%B3%E6%9A%B4%E5%90%9B",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "腾讯全员信",
-      "link": "https://s.weibo.com/weibo?q=%23%E8%85%BE%E8%AE%AF%E5%85%A8%E5%91%98%E4%BF%A1%23",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "张凌赫摘面纱已经成神了",
+      "link": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%91%98%E9%9D%A2%E7%BA%B1%E5%B7%B2%E7%BB%8F%E6%88%90%E7%A5%9E%E4%BA%86",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "宋威龙红包",
-      "link": "https://s.weibo.com/weibo?q=%E5%AE%8B%E5%A8%81%E9%BE%99%E7%BA%A2%E5%8C%85",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "湖南卫视杀疯了",
+      "link": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E6%9D%80%E7%96%AF%E4%BA%86",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "厉娜什么都没说就看着许飞",
-      "link": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%E4%BB%80%E4%B9%88%E9%83%BD%E6%B2%A1%E8%AF%B4%E5%B0%B1%E7%9C%8B%E7%9D%80%E8%AE%B8%E9%A3%9E%23",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "新闻联播",
+      "link": "https://s.weibo.com/weibo?q=%E6%96%B0%E9%97%BB%E8%81%94%E6%92%AD",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "赵丽颖浪琴九年合作到期",
-      "link": "https://s.weibo.com/weibo?q=%E8%B5%B5%E4%B8%BD%E9%A2%96%E6%B5%AA%E7%90%B4%E4%B9%9D%E5%B9%B4%E5%90%88%E4%BD%9C%E5%88%B0%E6%9C%9F",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "许飞厉娜同台 气氛微妙",
+      "link": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%90%8C%E5%8F%B0+%E6%B0%94%E6%B0%9B%E5%BE%AE%E5%A6%99",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "代体检卖家称1天收入可达七八万",
-      "link": "https://s.weibo.com/weibo?q=%23%E4%BB%A3%E4%BD%93%E6%A3%80%E5%8D%96%E5%AE%B6%E7%A7%B01%E5%A4%A9%E6%94%B6%E5%85%A5%E5%8F%AF%E8%BE%BE%E4%B8%83%E5%85%AB%E4%B8%87%23",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "旧版iPhone零点击攻击",
+      "link": "https://s.weibo.com/weibo?q=%E6%97%A7%E7%89%88iPhone%E9%9B%B6%E7%82%B9%E5%87%BB%E6%94%BB%E5%87%BB",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "2027两会召开时间",
-      "link": "https://s.weibo.com/weibo?q=2027%E4%B8%A4%E4%BC%9A%E5%8F%AC%E5%BC%80%E6%97%B6%E9%97%B4",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "广东男篮vs辽宁男篮",
+      "link": "https://s.weibo.com/weibo?q=%E5%B9%BF%E4%B8%9C%E7%94%B7%E7%AF%AEvs%E8%BE%BD%E5%AE%81%E7%94%B7%E7%AF%AE",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "勇士残阵胜火箭",
-      "link": "https://s.weibo.com/weibo?q=%E5%8B%87%E5%A3%AB%E6%AE%8B%E9%98%B5%E8%83%9C%E7%81%AB%E7%AE%AD",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "特朗普禁止中国汽车进入美国市场",
+      "link": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%85%A5%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA%23",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "跨年红包",
-      "link": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E7%BA%A2%E5%8C%85",
-      "date": "2026-12-31T07:25:34.000Z",
+      "title": "Claude帮退33397元机票",
+      "link": "https://s.weibo.com/weibo?q=Claude%E5%B8%AE%E9%80%8033397%E5%85%83%E6%9C%BA%E7%A5%A8",
+      "date": "2026-12-31T15:45:35.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
+    },
+    {
+      "title": "Filing: US utility Xcel Energy signs a 20-year deal to power an unnamed hyperscaler's data center, with an ~$8B investment and ~4.4GW of new generation planned (Katha Kalia/Reuters)",
+      "link": "https://www.techmeme.com/261231/p10#a261231p10",
+      "date": "2026-12-31T15:20:02.000Z",
+      "source": "Techmeme",
+      "category": "AI 媒体",
+      "feedId": "techmeme",
+      "titleZh": ""
+    },
+    {
+      "title": "Here’s to a Year of Innovating Interestingly",
+      "link": "https://spectrum.ieee.org/weird-times-in-tech",
+      "date": "2026-12-31T14:00:03.000Z",
+      "source": "IEEE Spectrum AI",
+      "category": "AI 媒体",
+      "feedId": "ieee",
+      "titleZh": ""
+    },
+    {
+      "title": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots (Christopher Otts/Wall Street Journal)",
+      "link": "https://www.techmeme.com/261231/p9#a261231p9",
+      "date": "2026-12-31T12:25:01.000Z",
+      "source": "Techmeme",
+      "category": "AI 媒体",
+      "feedId": "techmeme",
+      "titleZh": ""
+    },
+    {
+      "title": "2026’s biggest power play",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "date": "2026-12-31T12:00:00.000Z",
+      "source": "The Verge AI",
+      "category": "AI 媒体",
+      "feedId": "verge",
+      "titleZh": ""
+    },
+    {
+      "title": "37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products (Marcus Mendes/9to5Mac)",
+      "link": "https://www.techmeme.com/261231/p8#a261231p8",
+      "date": "2026-12-31T11:25:00.000Z",
+      "source": "Techmeme",
+      "category": "AI 媒体",
+      "feedId": "techmeme",
+      "titleZh": ""
+    },
+    {
+      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+      "date": "2026-12-31T11:00:00.000Z",
+      "source": "Wired AI",
+      "category": "AI 媒体",
+      "feedId": "wired",
+      "titleZh": ""
+    },
+    {
+      "title": "Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more (David Bellamy/@davidrbellamy)",
+      "link": "https://www.techmeme.com/261231/p7#a261231p7",
+      "date": "2026-12-31T10:45:01.000Z",
+      "source": "Techmeme",
+      "category": "AI 媒体",
+      "feedId": "techmeme",
+      "titleZh": ""
+    },
+    {
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "date": "2026-12-31T10:30:00.000Z",
+      "source": "Wired AI",
+      "category": "AI 媒体",
+      "feedId": "wired",
+      "titleZh": ""
+    },
+    {
+      "title": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)",
+      "link": "https://www.techmeme.com/261231/p6#a261231p6",
+      "date": "2026-12-31T07:35:01.000Z",
+      "source": "Techmeme",
+      "category": "AI 媒体",
+      "feedId": "techmeme",
+      "titleZh": "OpenAI、Apple等计划于2027年推出新款AI设备，AI小工具将成为CES 2027焦点"
     },
     {
       "title": "Analysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better (Soulless)",
@@ -818,13 +880,13 @@
       "titleZh": "草图影响即阻尼影响加草图噪声：平均投影能修复什么，不能修复什么"
     },
     {
-      "title": "Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian food and NZ$90M in New Zealand food (Achol Arok/The Guardian)",
+      "title": "Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian Food and NZ$90M in New Zealand Food (Achol Arok/The Guardian)",
       "link": "https://www.techmeme.com/261230/p38#a261230p38",
       "date": "2026-12-31T04:15:01.000Z",
       "source": "Techmeme",
       "category": "AI 媒体",
       "feedId": "techmeme",
-      "titleZh": "澳大利亚超市 Woolworths 称两次十二月网络攻击导致约 10 亿澳元销售损失，包括澳大利亚食品 8.6 亿澳元及新西兰食品 9000 万澳元"
+      "titleZh": ""
     },
     {
       "title": "A profile of CFTC Chairman Michael Selig, who has focused on asserting the agency's authority over prediction markets and on challenging US state regulations (Bloomberg)",
@@ -870,51 +932,6 @@
       "category": "AI 媒体",
       "feedId": "techmeme",
       "titleZh": "美国机构称DSA、已弃用的Diffie-Hellman群及基于配对的密码学最易受AI实验室研究影响，敦促立即采取缓解措施"
-    },
-    {
-      "title": "A US federal judge rejects Google, Meta, and TikTok's bid to block a California law limiting addictive features for under-16s set to take effect on January 1 (Jonathan Stempel/Reuters)",
-      "link": "https://www.techmeme.com/261230/p34#a261230p34",
-      "date": "2026-12-30T23:50:00.000Z",
-      "source": "Techmeme",
-      "category": "AI 媒体",
-      "feedId": "techmeme",
-      "titleZh": "美国联邦法官驳回Google、Meta和TikTok阻止加州限制16岁以下用户成瘾功能法律的请求，该法将于1月1日生效"
-    },
-    {
-      "title": "Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months (Stephen Alpher/CoinDesk)",
-      "link": "https://www.techmeme.com/261230/p33#a261230p33",
-      "date": "2026-12-30T23:30:01.000Z",
-      "source": "Techmeme",
-      "category": "AI 媒体",
-      "feedId": "techmeme",
-      "titleZh": "Coinbase称攻击者利用Solana存款记账漏洞窃取约8750万美元公司资金，该漏洞在测试数月后被利用"
-    },
-    {
-      "title": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards (Raphael Satter/Reuters)",
-      "link": "https://www.techmeme.com/261230/p32#a261230p32",
-      "date": "2026-12-30T22:30:00.000Z",
-      "source": "Techmeme",
-      "category": "AI 媒体",
-      "feedId": "techmeme",
-      "titleZh": "NSA列出易受AI辅助破解的加密算法（包括P-256和Ed25519），敦促加快向PQC标准迁移"
-    },
-    {
-      "title": "The Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won't suffer the consequences (Nate Silver/Silver Bulletin)",
-      "link": "https://www.techmeme.com/261230/p31#a261230p31",
-      "date": "2026-12-30T22:10:00.000Z",
-      "source": "Techmeme",
-      "category": "AI 媒体",
-      "feedId": "techmeme",
-      "titleZh": "针对Alexandr Wang的抵制只是开始：AI实验室承诺的未来并非大众所愿，却将其包装为不可避免，且可能无需承担后果"
-    },
-    {
-      "title": "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010 (Sangmi Cha/Bloomberg)",
-      "link": "https://www.techmeme.com/261230/p30#a261230p30",
-      "date": "2026-12-30T21:00:12.000Z",
-      "source": "Techmeme",
-      "category": "AI 媒体",
-      "feedId": "techmeme",
-      "titleZh": "中国存储芯片制造商长鑫存储和AI芯片设计商CVA Innovation在香港上市首日分别暴涨114%和110%，创下香港自2010年以来IPO表现最好的一年"
     },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -1250,15 +1267,6 @@
       "titleZh": "利用搜索坚持2027年目标的6种方法"
     },
     {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "date": "2026-12-28T15:13:10.000Z",
-      "source": "The Verge AI",
-      "category": "AI 媒体",
-      "feedId": "verge",
-      "titleZh": "特朗普拒绝签署更严格的AI出口管制法案，但将允许其自动生效"
-    },
-    {
       "title": "Brain-Like Computing Is Coming to Consumers in 2027",
       "link": "https://spectrum.ieee.org/neuromorphic-gadgets",
       "date": "2026-12-28T15:00:03.000Z",
@@ -1376,15 +1384,6 @@
       "titleZh": "Google Gemini AI Gems 升级为技能，且对所有人免费开放"
     },
     {
-      "title": "You’ll Need to Update Your Phone More Often Now",
-      "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-      "date": "2026-12-26T10:00:00.000Z",
-      "source": "Wired AI",
-      "category": "AI 媒体",
-      "feedId": "wired",
-      "titleZh": "你现在需要更频繁地更新手机了"
-    },
-    {
       "title": "2026 was the year AI pace-quitting became a thing",
       "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "date": "2026-12-25T23:25:29.000Z",
@@ -1392,15 +1391,6 @@
       "category": "AI 媒体",
       "feedId": "techcrunch",
       "titleZh": "2026年是AI“节奏性离职”成为常态的一年"
-    },
-    {
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "date": "2026-12-24T11:00:00.000Z",
-      "source": "Wired AI",
-      "category": "AI 媒体",
-      "feedId": "wired",
-      "titleZh": "互联网学会不再担忧并拥抱虚假内容的一年"
     },
     {
       "title": "AI is giving people an extreme case of future shock",
@@ -2067,15 +2057,6 @@
       "category": "AI 媒体",
       "feedId": "ieee",
       "titleZh": "AI代理引导机器人以更动态的笔触绘画"
-    },
-    {
-      "title": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
-      "link": "https://spectrum.ieee.org/agentic-ai-in-banking-finance",
-      "date": "2026-12-14T13:00:01.000Z",
-      "source": "IEEE Spectrum AI",
-      "category": "AI 媒体",
-      "feedId": "ieee",
-      "titleZh": "AI代理正在处理人们的资金——如果它们犯错怎么办？"
     },
     {
       "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",

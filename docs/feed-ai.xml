@@ -5,8 +5,80 @@
     <link>https://XXXCelia.github.io/ai-hot-dashboard/</link>
     <description>AI 官方、媒体、研究与中文资讯</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:00:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:30:25 GMT</lastBuildDate>
     <atom:link href="https://XXXCelia.github.io/ai-hot-dashboard/feed-ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>France&apos;s Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services (William Horobin/Bloomberg)</title>
+      <link>https://www.techmeme.com/261231/p11#a261231p11</link>
+      <guid isPermaLink="true">https://www.techmeme.com/261231/p11#a261231p11</guid>
+      <pubDate>Thu, 31 Dec 2026 16:25:03 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>Filing: US utility Xcel Energy signs a 20-year deal to power an unnamed hyperscaler&apos;s data center, with an ~$8B investment and ~4.4GW of new generation planned (Katha Kalia/Reuters)</title>
+      <link>https://www.techmeme.com/261231/p10#a261231p10</link>
+      <guid isPermaLink="true">https://www.techmeme.com/261231/p10#a261231p10</guid>
+      <pubDate>Thu, 31 Dec 2026 15:20:02 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>Here’s to a Year of Innovating Interestingly</title>
+      <link>https://spectrum.ieee.org/weird-times-in-tech</link>
+      <guid isPermaLink="true">https://spectrum.ieee.org/weird-times-in-tech</guid>
+      <pubDate>Thu, 31 Dec 2026 14:00:03 GMT</pubDate>
+      <category>IEEE Spectrum AI</category>
+      <description>AI 媒体 · IEEE Spectrum AI</description>
+    </item>
+    <item>
+      <title>Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don&apos;t work on the bots (Christopher Otts/Wall Street Journal)</title>
+      <link>https://www.techmeme.com/261231/p9#a261231p9</link>
+      <guid isPermaLink="true">https://www.techmeme.com/261231/p9#a261231p9</guid>
+      <pubDate>Thu, 31 Dec 2026 12:25:01 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>2026’s biggest power play</title>
+      <link>https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</link>
+      <guid isPermaLink="true">https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+      <category>The Verge AI</category>
+      <description>AI 媒体 · The Verge AI</description>
+    </item>
+    <item>
+      <title>37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products (Marcus Mendes/9to5Mac)</title>
+      <link>https://www.techmeme.com/261231/p8#a261231p8</link>
+      <guid isPermaLink="true">https://www.techmeme.com/261231/p8#a261231p8</guid>
+      <pubDate>Thu, 31 Dec 2026 11:25:00 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons</title>
+      <link>https://www.wired.com/story/expired-tired-wired-2026-news-quiz/</link>
+      <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-2026-news-quiz/</guid>
+      <pubDate>Thu, 31 Dec 2026 11:00:00 GMT</pubDate>
+      <category>Wired AI</category>
+      <description>AI 媒体 · Wired AI</description>
+    </item>
+    <item>
+      <title>Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more (David Bellamy/@davidrbellamy)</title>
+      <link>https://www.techmeme.com/261231/p7#a261231p7</link>
+      <guid isPermaLink="true">https://www.techmeme.com/261231/p7#a261231p7</guid>
+      <pubDate>Thu, 31 Dec 2026 10:45:01 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes</title>
+      <link>https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/</link>
+      <guid isPermaLink="true">https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/</guid>
+      <pubDate>Thu, 31 Dec 2026 10:30:00 GMT</pubDate>
+      <category>Wired AI</category>
+      <description>AI 媒体 · Wired AI</description>
+    </item>
     <item>
       <title>OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)</title>
       <link>https://www.techmeme.com/261231/p6#a261231p6</link>
@@ -256,7 +328,7 @@
       <description>周报/研究 · arXiv cs.LG</description>
     </item>
     <item>
-      <title>Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian food and NZ$90M in New Zealand food (Achol Arok/The Guardian)</title>
+      <title>Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian Food and NZ$90M in New Zealand Food (Achol Arok/The Guardian)</title>
       <link>https://www.techmeme.com/261230/p38#a261230p38</link>
       <guid isPermaLink="true">https://www.techmeme.com/261230/p38#a261230p38</guid>
       <pubDate>Thu, 31 Dec 2026 04:15:01 GMT</pubDate>
@@ -300,46 +372,6 @@
       <link>https://www.techmeme.com/261230/p35#a261230p35</link>
       <guid isPermaLink="true">https://www.techmeme.com/261230/p35#a261230p35</guid>
       <pubDate>Thu, 31 Dec 2026 00:35:02 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
-    </item>
-    <item>
-      <title>A US federal judge rejects Google, Meta, and TikTok&apos;s bid to block a California law limiting addictive features for under-16s set to take effect on January 1 (Jonathan Stempel/Reuters)</title>
-      <link>https://www.techmeme.com/261230/p34#a261230p34</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261230/p34#a261230p34</guid>
-      <pubDate>Wed, 30 Dec 2026 23:50:00 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
-    </item>
-    <item>
-      <title>Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months (Stephen Alpher/CoinDesk)</title>
-      <link>https://www.techmeme.com/261230/p33#a261230p33</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261230/p33#a261230p33</guid>
-      <pubDate>Wed, 30 Dec 2026 23:30:01 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
-    </item>
-    <item>
-      <title>The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards (Raphael Satter/Reuters)</title>
-      <link>https://www.techmeme.com/261230/p32#a261230p32</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261230/p32#a261230p32</guid>
-      <pubDate>Wed, 30 Dec 2026 22:30:00 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
-    </item>
-    <item>
-      <title>The Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won&apos;t suffer the consequences (Nate Silver/Silver Bulletin)</title>
-      <link>https://www.techmeme.com/261230/p31#a261230p31</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261230/p31#a261230p31</guid>
-      <pubDate>Wed, 30 Dec 2026 22:10:00 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
-    </item>
-    <item>
-      <title>Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city&apos;s biggest year for IPOs since 2010 (Sangmi Cha/Bloomberg)</title>
-      <link>https://www.techmeme.com/261230/p30#a261230p30</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261230/p30#a261230p30</guid>
-      <pubDate>Wed, 30 Dec 2026 21:00:12 GMT</pubDate>
       <category>Techmeme</category>
       <description>AI 媒体 · Techmeme</description>
     </item>
@@ -640,14 +672,6 @@
       <description>AI 官方 · Google AI Blog</description>
     </item>
     <item>
-      <title>Trump refuses to sign tougher AI export control bill — but will let it become law</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</guid>
-      <pubDate>Mon, 28 Dec 2026 15:13:10 GMT</pubDate>
-      <category>The Verge AI</category>
-      <description>AI 媒体 · The Verge AI</description>
-    </item>
-    <item>
       <title>Brain-Like Computing Is Coming to Consumers in 2027</title>
       <link>https://spectrum.ieee.org/neuromorphic-gadgets</link>
       <guid isPermaLink="true">https://spectrum.ieee.org/neuromorphic-gadgets</guid>
@@ -752,28 +776,12 @@
       <description>AI 媒体 · Wired AI</description>
     </item>
     <item>
-      <title>You’ll Need to Update Your Phone More Often Now</title>
-      <link>https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/</link>
-      <guid isPermaLink="true">https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/</guid>
-      <pubDate>Sat, 26 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Wired AI</category>
-      <description>AI 媒体 · Wired AI</description>
-    </item>
-    <item>
       <title>2026 was the year AI pace-quitting became a thing</title>
       <link>https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</link>
       <guid isPermaLink="true">https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</guid>
       <pubDate>Fri, 25 Dec 2026 23:25:29 GMT</pubDate>
       <category>TechCrunch AI</category>
       <description>AI 媒体 · TechCrunch AI</description>
-    </item>
-    <item>
-      <title>The Year the Internet Learned to Stop Worrying and Love Fake Content</title>
-      <link>https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/</link>
-      <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/</guid>
-      <pubDate>Thu, 24 Dec 2026 11:00:00 GMT</pubDate>
-      <category>Wired AI</category>
-      <description>AI 媒体 · Wired AI</description>
     </item>
     <item>
       <title>AI is giving people an extreme case of future shock</title>
@@ -956,14 +964,6 @@
       <link>https://openai.com/index/next-generation-game-development</link>
       <guid isPermaLink="true">https://openai.com/index/next-generation-game-development</guid>
       <pubDate>Mon, 21 Dec 2026 05:44:00 GMT</pubDate>
-      <category>OpenAI News</category>
-      <description>AI 官方 · OpenAI News</description>
-    </item>
-    <item>
-      <title>Hebbia gets the right answer in 40% fewer steps with GPT-6.3</title>
-      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
-      <guid isPermaLink="true">https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
       <category>OpenAI News</category>
       <description>AI 官方 · OpenAI News</description>
     </item>
