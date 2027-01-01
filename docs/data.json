@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:51:40.867Z",
+  "generatedAt": "2027-01-01T12:57:00.044Z",
   "statuses": [
     {
       "id": "openai",
@@ -140,7 +140,7 @@
       "name": "小红书热搜",
       "category": "热榜",
       "ok": true,
-      "count": 20
+      "count": 0
     },
     {
       "id": "douyin-hot",
@@ -160,207 +160,54 @@
   "digest": null,
   "items": [
     {
-      "title": "用万能旅行拍照姿势美美出片",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E4%B8%87%E8%83%BD%E6%97%85%E8%A1%8C%E6%8B%8D%E7%85%A7%E5%A7%BF%E5%8A%BF%E7%BE%8E%E7%BE%8E%E5%87%BA%E7%89%87",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
+      "title": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press)",
+      "link": "https://www.techmeme.com/270101/p6#a270101p6",
+      "date": "2027-01-01T11:00:59.000Z",
+      "source": "Techmeme",
+      "category": "AI 媒体",
+      "feedId": "techmeme",
       "titleZh": ""
     },
     {
-      "title": "耗时三年拍下古诗词里的中国",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E8%80%97%E6%97%B6%E4%B8%89%E5%B9%B4%E6%8B%8D%E4%B8%8B%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E4%B8%AD%E5%9B%BD",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "我拍到了海鸥雨",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E6%8B%8D%E5%88%B0%E4%BA%86%E6%B5%B7%E9%B8%A5%E9%9B%A8",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "超日常美食教程速来get",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E8%B6%85%E6%97%A5%E5%B8%B8%E7%BE%8E%E9%A3%9F%E6%95%99%E7%A8%8B%E9%80%9F%E6%9D%A5get",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "定格这一刻的日照金山",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E5%AE%9A%E6%A0%BC%E8%BF%99%E4%B8%80%E5%88%BB%E7%9A%84%E6%97%A5%E7%85%A7%E9%87%91%E5%B1%B1",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "你可以永远相信赛里木湖的美景",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E4%BD%A0%E5%8F%AF%E4%BB%A5%E6%B0%B8%E8%BF%9C%E7%9B%B8%E4%BF%A1%E8%B5%9B%E9%87%8C%E6%9C%A8%E6%B9%96%E7%9A%84%E7%BE%8E%E6%99%AF",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "拼豆上也可以作画了",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E6%8B%BC%E8%B1%86%E4%B8%8A%E4%B9%9F%E5%8F%AF%E4%BB%A5%E4%BD%9C%E7%94%BB%E4%BA%86",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "我的家庭旅行更像是打副本",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E7%9A%84%E5%AE%B6%E5%BA%AD%E6%97%85%E8%A1%8C%E6%9B%B4%E5%83%8F%E6%98%AF%E6%89%93%E5%89%AF%E6%9C%AC",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "原来古诗词里的河南真的存在",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E5%8E%9F%E6%9D%A5%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E6%B2%B3%E5%8D%97%E7%9C%9F%E7%9A%84%E5%AD%98%E5%9C%A8",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "蒸出了奶香爆米花馒头",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E8%92%B8%E5%87%BA%E4%BA%86%E5%A5%B6%E9%A6%99%E7%88%86%E7%B1%B3%E8%8A%B1%E9%A6%92%E5%A4%B4",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "这可能是江西最被低估的一座山",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E8%BF%99%E5%8F%AF%E8%83%BD%E6%98%AF%E6%B1%9F%E8%A5%BF%E6%9C%80%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%B8%80%E5%BA%A7%E5%B1%B1",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "海边日落赴一场温柔约会",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E8%BE%B9%E6%97%A5%E8%90%BD%E8%B5%B4%E4%B8%80%E5%9C%BA%E6%B8%A9%E6%9F%94%E7%BA%A6%E4%BC%9A",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "拼豆也能当火漆印章玩",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E6%8B%BC%E8%B1%86%E4%B9%9F%E8%83%BD%E5%BD%93%E7%81%AB%E6%BC%86%E5%8D%B0%E7%AB%A0%E7%8E%A9",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "我创造了新型遛狗法",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E5%88%9B%E9%80%A0%E4%BA%86%E6%96%B0%E5%9E%8B%E9%81%9B%E7%8B%97%E6%B3%95",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "用镜头捕捉四季如画",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E9%95%9C%E5%A4%B4%E6%8D%95%E6%8D%89%E5%9B%9B%E5%AD%A3%E5%A6%82%E7%94%BB",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "笔墨重现课本诗意",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%AC%94%E5%A2%A8%E9%87%8D%E7%8E%B0%E8%AF%BE%E6%9C%AC%E8%AF%97%E6%84%8F",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "拍到了洱海的丁达尔效应",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E6%8B%8D%E5%88%B0%E4%BA%86%E6%B4%B1%E6%B5%B7%E7%9A%84%E4%B8%81%E8%BE%BE%E5%B0%94%E6%95%88%E5%BA%94",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "珠圆玉润妆完全是淡颜天菜",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%8F%A0%E5%9C%86%E7%8E%89%E6%B6%A6%E5%A6%86%E5%AE%8C%E5%85%A8%E6%98%AF%E6%B7%A1%E9%A2%9C%E5%A4%A9%E8%8F%9C",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "碎钻美甲指尖藏着细碎星光",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%A2%8E%E9%92%BB%E7%BE%8E%E7%94%B2%E6%8C%87%E5%B0%96%E8%97%8F%E7%9D%80%E7%BB%86%E7%A2%8E%E6%98%9F%E5%85%89",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "我来当旅行中的颜色猎手",
-      "link": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E6%9D%A5%E5%BD%93%E6%97%85%E8%A1%8C%E4%B8%AD%E7%9A%84%E9%A2%9C%E8%89%B2%E7%8C%8E%E6%89%8B",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "小红书热搜",
-      "category": "热榜",
-      "feedId": "xhs-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "查收习近平主席的新年祝福",
-      "link": "https://www.douyin.com/search/%E6%9F%A5%E6%94%B6%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%84%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "抖音热搜",
-      "category": "热榜",
-      "feedId": "douyin-hot",
+      "title": "Dating apps turn to group events as growth slows across the industry after its pandemic-era peak; Bumble hosted ~100 events in 15 US cities in 2026 (Kieran Smith/Financial Times)",
+      "link": "https://www.techmeme.com/270101/p5#a270101p5",
+      "date": "2027-01-01T10:25:11.000Z",
+      "source": "Techmeme",
+      "category": "AI 媒体",
+      "feedId": "techmeme",
       "titleZh": ""
     },
     {
       "title": "2026硬核成绩单",
       "link": "https://www.douyin.com/search/2026%E7%A1%AC%E6%A0%B8%E6%88%90%E7%BB%A9%E5%8D%95",
-      "date": "2027-01-01T02:43:15.000Z",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "幸福需要大家一起创造和守护",
-      "link": "https://www.douyin.com/search/%E5%B9%B8%E7%A6%8F%E9%9C%80%E8%A6%81%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%88%9B%E9%80%A0%E5%92%8C%E5%AE%88%E6%8A%A4",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "军人家属证正式启用",
+      "link": "https://www.douyin.com/search/%E5%86%9B%E4%BA%BA%E5%AE%B6%E5%B1%9E%E8%AF%81%E6%AD%A3%E5%BC%8F%E5%90%AF%E7%94%A8",
+      "date": "2027-01-01T10:18:54.000Z",
+      "source": "抖音热搜",
+      "category": "热榜",
+      "feedId": "douyin-hot",
+      "titleZh": ""
+    },
+    {
+      "title": "辞旧迎新的最美画卷",
+      "link": "https://www.douyin.com/search/%E8%BE%9E%E6%97%A7%E8%BF%8E%E6%96%B0%E7%9A%84%E6%9C%80%E7%BE%8E%E7%94%BB%E5%8D%B7",
+      "date": "2027-01-01T10:18:54.000Z",
+      "source": "抖音热搜",
+      "category": "热榜",
+      "feedId": "douyin-hot",
+      "titleZh": ""
+    },
+    {
+      "title": "羊年当然要做小羊美甲",
+      "link": "https://www.douyin.com/search/%E7%BE%8A%E5%B9%B4%E5%BD%93%E7%84%B6%E8%A6%81%E5%81%9A%E5%B0%8F%E7%BE%8A%E7%BE%8E%E7%94%B2",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
@@ -369,52 +216,43 @@
     {
       "title": "2027年的第一条祝福",
       "link": "https://www.douyin.com/search/2027%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E6%9D%A1%E7%A5%9D%E7%A6%8F",
-      "date": "2027-01-01T02:43:15.000Z",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "2027年第一场升旗仪式",
-      "link": "https://www.douyin.com/search/2027%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%9C%BA%E5%8D%87%E6%97%97%E4%BB%AA%E5%BC%8F",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "2027新年贺词金句",
+      "link": "https://www.douyin.com/search/2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "好好生活的你就很了不起",
-      "link": "https://www.douyin.com/search/%E5%A5%BD%E5%A5%BD%E7%94%9F%E6%B4%BB%E7%9A%84%E4%BD%A0%E5%B0%B1%E5%BE%88%E4%BA%86%E4%B8%8D%E8%B5%B7",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "特斯拉晒出第三代擎天柱最新进展",
+      "link": "https://www.douyin.com/search/%E7%89%B9%E6%96%AF%E6%8B%89%E6%99%92%E5%87%BA%E7%AC%AC%E4%B8%89%E4%BB%A3%E6%93%8E%E5%A4%A9%E6%9F%B1%E6%9C%80%E6%96%B0%E8%BF%9B%E5%B1%95",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "想看看你的跨年IP",
-      "link": "https://www.douyin.com/search/%E6%83%B3%E7%9C%8B%E7%9C%8B%E4%BD%A0%E7%9A%84%E8%B7%A8%E5%B9%B4IP",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "写给你的新年信",
+      "link": "https://www.douyin.com/search/%E5%86%99%E7%BB%99%E4%BD%A0%E7%9A%84%E6%96%B0%E5%B9%B4%E4%BF%A1",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "这是辞旧迎新的最美画卷",
-      "link": "https://www.douyin.com/search/%E8%BF%99%E6%98%AF%E8%BE%9E%E6%97%A7%E8%BF%8E%E6%96%B0%E7%9A%84%E6%9C%80%E7%BE%8E%E7%94%BB%E5%8D%B7",
-      "date": "2027-01-01T02:43:15.000Z",
-      "source": "抖音热搜",
-      "category": "热榜",
-      "feedId": "douyin-hot",
-      "titleZh": ""
-    },
-    {
-      "title": "古筝弹出千军万马气势",
-      "link": "https://www.douyin.com/search/%E5%8F%A4%E7%AD%9D%E5%BC%B9%E5%87%BA%E5%8D%83%E5%86%9B%E4%B8%87%E9%A9%AC%E6%B0%94%E5%8A%BF",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "百young非遗展闪现泉州",
+      "link": "https://www.douyin.com/search/%E7%99%BEyoung%E9%9D%9E%E9%81%97%E5%B1%95%E9%97%AA%E7%8E%B0%E6%B3%89%E5%B7%9E",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
@@ -423,7 +261,7 @@
     {
       "title": "常念乡音无改 最是故乡月明",
       "link": "https://www.douyin.com/search/%E5%B8%B8%E5%BF%B5%E4%B9%A1%E9%9F%B3%E6%97%A0%E6%94%B9%20%E6%9C%80%E6%98%AF%E6%95%85%E4%B9%A1%E6%9C%88%E6%98%8E",
-      "date": "2027-01-01T02:43:15.000Z",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
@@ -432,7 +270,7 @@
     {
       "title": "新年启新程 开篇先清朗",
       "link": "https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B%20%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97",
-      "date": "2027-01-01T02:43:15.000Z",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
@@ -441,79 +279,79 @@
     {
       "title": "2027年元旦祝福语",
       "link": "https://www.douyin.com/search/2027%E5%B9%B4%E5%85%83%E6%97%A6%E7%A5%9D%E7%A6%8F%E8%AF%AD",
-      "date": "2027-01-01T02:43:15.000Z",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "浙江卫视跨年演唱会",
-      "link": "https://www.douyin.com/search/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "隐瞒之事大结局",
+      "link": "https://www.douyin.com/search/%E9%9A%90%E7%9E%92%E4%B9%8B%E4%BA%8B%E5%A4%A7%E7%BB%93%E5%B1%80",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "埃及舞和法老疼是怎样诞生的",
-      "link": "https://www.douyin.com/search/%E5%9F%83%E5%8F%8A%E8%88%9E%E5%92%8C%E6%B3%95%E8%80%81%E7%96%BC%E6%98%AF%E6%80%8E%E6%A0%B7%E8%AF%9E%E7%94%9F%E7%9A%84",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "法院裁定恒大地产集团破产",
+      "link": "https://www.douyin.com/search/%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E9%9B%86%E5%9B%A2%E7%A0%B4%E4%BA%A7",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "长春大冬会火炬传递仪式",
-      "link": "https://www.douyin.com/search/%E9%95%BF%E6%98%A5%E5%A4%A7%E5%86%AC%E4%BC%9A%E7%81%AB%E7%82%AC%E4%BC%A0%E9%80%92%E4%BB%AA%E5%BC%8F",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "有缘无份 这结局我认",
+      "link": "https://www.douyin.com/search/%E6%9C%89%E7%BC%98%E6%97%A0%E4%BB%BD%20%E8%BF%99%E7%BB%93%E5%B1%80%E6%88%91%E8%AE%A4",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "江苏卫视跨年演唱会",
-      "link": "https://www.douyin.com/search/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "王牌对王牌第十季今日开播",
+      "link": "https://www.douyin.com/search/%E7%8E%8B%E7%89%8C%E5%AF%B9%E7%8E%8B%E7%89%8C%E7%AC%AC%E5%8D%81%E5%AD%A3%E4%BB%8A%E6%97%A5%E5%BC%80%E6%92%AD",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "展示我的跨年穿搭",
-      "link": "https://www.douyin.com/search/%E5%B1%95%E7%A4%BA%E6%88%91%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "用BoomClap迎接2027",
+      "link": "https://www.douyin.com/search/%E7%94%A8BoomClap%E8%BF%8E%E6%8E%A52027",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "东方跨年盛典",
-      "link": "https://www.douyin.com/search/%E4%B8%9C%E6%96%B9%E8%B7%A8%E5%B9%B4%E7%9B%9B%E5%85%B8",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "我的法庭观察日记",
+      "link": "https://www.douyin.com/search/%E6%88%91%E7%9A%84%E6%B3%95%E5%BA%AD%E8%A7%82%E5%AF%9F%E6%97%A5%E8%AE%B0",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "童年老伙计们陪我过新年了",
-      "link": "https://www.douyin.com/search/%E7%AB%A5%E5%B9%B4%E8%80%81%E4%BC%99%E8%AE%A1%E4%BB%AC%E9%99%AA%E6%88%91%E8%BF%87%E6%96%B0%E5%B9%B4%E4%BA%86",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "交换新年旅行愿望清单",
+      "link": "https://www.douyin.com/search/%E4%BA%A4%E6%8D%A2%E6%96%B0%E5%B9%B4%E6%97%85%E8%A1%8C%E6%84%BF%E6%9C%9B%E6%B8%85%E5%8D%95",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
       "titleZh": ""
     },
     {
-      "title": "2027四川卫视国风跨年夜",
-      "link": "https://www.douyin.com/search/2027%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86%E5%9B%BD%E9%A3%8E%E8%B7%A8%E5%B9%B4%E5%A4%9C",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "2027年第一场升旗仪式",
+      "link": "https://www.douyin.com/search/2027%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%9C%BA%E5%8D%87%E6%97%97%E4%BB%AA%E5%BC%8F",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "抖音热搜",
       "category": "热榜",
       "feedId": "douyin-hot",
@@ -522,181 +360,451 @@
     {
       "title": "2027新年贺词",
       "link": "https://s.weibo.com/weibo?q=%232027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%23",
-      "date": "2027-01-01T02:43:15.000Z",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "跨年演唱会各卫视收视率",
-      "link": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%90%84%E5%8D%AB%E8%A7%86%E6%94%B6%E8%A7%86%E7%8E%87%23",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "哈利波特",
+      "link": "https://s.weibo.com/weibo?q=%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "新年贺词温暖人心凝聚奋进力量",
-      "link": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E6%B8%A9%E6%9A%96%E4%BA%BA%E5%BF%83%E5%87%9D%E8%81%9A%E5%A5%8B%E8%BF%9B%E5%8A%9B%E9%87%8F%23",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "带着热爱和期许一起奔赴2027年",
+      "link": "https://s.weibo.com/weibo?q=%23%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E4%B8%80%E8%B5%B7%E5%A5%94%E8%B5%B42027%E5%B9%B4%23",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "车厘子自由了但不好吃了",
-      "link": "https://s.weibo.com/weibo?q=%23%E8%BD%A6%E5%8E%98%E5%AD%90%E8%87%AA%E7%94%B1%E4%BA%86%E4%BD%86%E4%B8%8D%E5%A5%BD%E5%90%83%E4%BA%86%23",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "一诺到底送了多少个皮肤",
+      "link": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E8%AF%BA%E5%88%B0%E5%BA%95%E9%80%81%E4%BA%86%E5%A4%9A%E5%B0%91%E4%B8%AA%E7%9A%AE%E8%82%A4%23",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "小米汽车2026年交付量",
-      "link": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%B1%B3%E6%B1%BD%E8%BD%A62026%E5%B9%B4%E4%BA%A4%E4%BB%98%E9%87%8F%23",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "复联5",
+      "link": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "白小纯青稚抱着必出神图的决心",
-      "link": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%9D%92%E7%A8%9A%E6%8A%B1%E7%9D%80%E5%BF%85%E5%87%BA%E7%A5%9E%E5%9B%BE%E7%9A%84%E5%86%B3%E5%BF%83%23",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "张萌回复马天宇",
+      "link": "https://s.weibo.com/weibo?q=%E5%BC%A0%E8%90%8C%E5%9B%9E%E5%A4%8D%E9%A9%AC%E5%A4%A9%E5%AE%87",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "湖南卫视杀疯了",
-      "link": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E6%9D%80%E7%96%AF%E4%BA%86",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "军人家属证正式启用",
+      "link": "https://s.weibo.com/weibo?q=%23%E5%86%9B%E4%BA%BA%E5%AE%B6%E5%B1%9E%E8%AF%81%E6%AD%A3%E5%BC%8F%E5%90%AF%E7%94%A8%23",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "BLG",
-      "link": "https://s.weibo.com/weibo?q=BLG",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "白小纯和平精英梦男",
+      "link": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E6%A2%A6%E7%94%B7%23",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "阿信回应被质疑跨年舞台假唱",
-      "link": "https://s.weibo.com/weibo?q=%23%E9%98%BF%E4%BF%A1%E5%9B%9E%E5%BA%94%E8%A2%AB%E8%B4%A8%E7%96%91%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0%E5%81%87%E5%94%B1%23",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "新新三样擦亮中国名片",
+      "link": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E6%96%B0%E4%B8%89%E6%A0%B7%E6%93%A6%E4%BA%AE%E4%B8%AD%E5%9B%BD%E5%90%8D%E7%89%87%23",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "中华儿女血脉相连",
-      "link": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%8D%8E%E5%84%BF%E5%A5%B3%E8%A1%80%E8%84%89%E7%9B%B8%E8%BF%9E%23",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "安徽卫视跨年主持人演员观众都是AI",
+      "link": "https://s.weibo.com/weibo?q=%23%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%BC%94%E5%91%98%E8%A7%82%E4%BC%97%E9%83%BD%E6%98%AFAI%23",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "汤晶媚工作室明涵孙怡",
-      "link": "https://s.weibo.com/weibo?q=%23%E6%B1%A4%E6%99%B6%E5%AA%9A%E5%B7%A5%E4%BD%9C%E5%AE%A4%E6%98%8E%E6%B6%B5%E5%AD%99%E6%80%A1%23",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "张萌马天宇和好之后昭告天下",
+      "link": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%92%8C%E5%A5%BD%E4%B9%8B%E5%90%8E%E6%98%AD%E5%91%8A%E5%A4%A9%E4%B8%8B%23",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "邓超回应舞台疯了",
-      "link": "https://s.weibo.com/weibo?q=%23%E9%82%93%E8%B6%85%E5%9B%9E%E5%BA%94%E8%88%9E%E5%8F%B0%E7%96%AF%E4%BA%86%23",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "黄思洋回应与ally分手",
+      "link": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E6%80%9D%E6%B4%8B%E5%9B%9E%E5%BA%94%E4%B8%8Eally%E5%88%86%E6%89%8B%23",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "ally黄思洋分手",
-      "link": "https://s.weibo.com/weibo?q=%23ally%E9%BB%84%E6%80%9D%E6%B4%8B%E5%88%86%E6%89%8B%23",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "小田去当爱豆算是屈才了",
+      "link": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%94%B0%E5%8E%BB%E5%BD%93%E7%88%B1%E8%B1%86%E7%AE%97%E6%98%AF%E5%B1%88%E6%89%8D%E4%BA%86%23",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "张凌赫祝你新年大吉",
-      "link": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%A5%9D%E4%BD%A0%E6%96%B0%E5%B9%B4%E5%A4%A7%E5%90%89%23",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "跨年夜上海酒店188888元",
+      "link": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E5%A4%9C%E4%B8%8A%E6%B5%B7%E9%85%92%E5%BA%97188888%E5%85%83",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "张雨霏晒男友背影照",
-      "link": "https://s.weibo.com/weibo?q=%E5%BC%A0%E9%9B%A8%E9%9C%8F%E6%99%92%E7%94%B7%E5%8F%8B%E8%83%8C%E5%BD%B1%E7%85%A7",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "Angelababy 别给我打赏",
+      "link": "https://s.weibo.com/weibo?q=Angelababy+%E5%88%AB%E7%BB%99%E6%88%91%E6%89%93%E8%B5%8F",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "肖战让镜头",
-      "link": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E8%AE%A9%E9%95%9C%E5%A4%B4%23",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "张元英金泰亨绯闻时间线",
+      "link": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%85%83%E8%8B%B1%E9%87%91%E6%B3%B0%E4%BA%A8%E7%BB%AF%E9%97%BB%E6%97%B6%E9%97%B4%E7%BA%BF%23",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "新年贺词全文",
-      "link": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E5%85%A8%E6%96%87%23",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "2027大湾区新年音乐会节目单",
+      "link": "https://s.weibo.com/weibo?q=%232027%E5%A4%A7%E6%B9%BE%E5%8C%BA%E6%96%B0%E5%B9%B4%E9%9F%B3%E4%B9%90%E4%BC%9A%E8%8A%82%E7%9B%AE%E5%8D%95%23",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "把刘旸和牛羊放在一起的人站出来",
-      "link": "https://s.weibo.com/weibo?q=%23%E6%8A%8A%E5%88%98%E6%97%B8%E5%92%8C%E7%89%9B%E7%BE%8A%E6%94%BE%E5%9C%A8%E4%B8%80%E8%B5%B7%E7%9A%84%E4%BA%BA%E7%AB%99%E5%87%BA%E6%9D%A5%23",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "国补上限五百旗舰降一千",
+      "link": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%A1%A5%E4%B8%8A%E9%99%90%E4%BA%94%E7%99%BE%E6%97%97%E8%88%B0%E9%99%8D%E4%B8%80%E5%8D%83",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "张凌赫候场时临时决定摘掉一只手套",
-      "link": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E5%80%99%E5%9C%BA%E6%97%B6%E4%B8%B4%E6%97%B6%E5%86%B3%E5%AE%9A%E6%91%98%E6%8E%89%E4%B8%80%E5%8F%AA%E6%89%8B%E5%A5%97%23",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "十几元钱一个脆皮捏捏承载了太多",
+      "link": "https://s.weibo.com/weibo?q=%23%E5%8D%81%E5%87%A0%E5%85%83%E9%92%B1%E4%B8%80%E4%B8%AA%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F%E6%89%BF%E8%BD%BD%E4%BA%86%E5%A4%AA%E5%A4%9A%23",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
       "titleZh": ""
     },
     {
-      "title": "美联储明年1月加息概率大增",
-      "link": "https://s.weibo.com/weibo?q=%E7%BE%8E%E8%81%94%E5%82%A8%E6%98%8E%E5%B9%B41%E6%9C%88%E5%8A%A0%E6%81%AF%E6%A6%82%E7%8E%87%E5%A4%A7%E5%A2%9E",
-      "date": "2027-01-01T02:43:15.000Z",
+      "title": "美国正在撤侨",
+      "link": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E6%AD%A3%E5%9C%A8%E6%92%A4%E4%BE%A8%23",
+      "date": "2027-01-01T10:18:54.000Z",
       "source": "全平台热搜",
       "category": "热榜",
       "feedId": "all-hot",
+      "titleZh": ""
+    },
+    {
+      "title": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)",
+      "link": "https://www.techmeme.com/270101/p4#a270101p4",
+      "date": "2027-01-01T07:30:01.000Z",
+      "source": "Techmeme",
+      "category": "AI 媒体",
+      "feedId": "techmeme",
+      "titleZh": ""
+    },
+    {
+      "title": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
+      "link": "https://www.techmeme.com/270101/p3#a270101p3",
+      "date": "2027-01-01T06:55:04.000Z",
+      "source": "Techmeme",
+      "category": "AI 媒体",
+      "feedId": "techmeme",
+      "titleZh": ""
+    },
+    {
+      "title": "Analysis: asked to add telemetry to a fictional coding app to curb distillation, Opus 5.6 built user tracking in all 25 runs, Opus 5.5 in 15, and Opus 5 in none (Ziqian Zhong/LessWrong)",
+      "link": "https://www.techmeme.com/270101/p2#a270101p2",
+      "date": "2027-01-01T05:50:02.000Z",
+      "source": "Techmeme",
+      "category": "AI 媒体",
+      "feedId": "techmeme",
+      "titleZh": ""
+    },
+    {
+      "title": "Meta agrees to pay Texas $150M over eight years to settle claims tied to the Cambridge Analytica privacy scandal, with the first annual payment due in January (Ryan Autullo/Bloomberg Law)",
+      "link": "https://www.techmeme.com/270101/p1#a270101p1",
+      "date": "2027-01-01T05:35:05.000Z",
+      "source": "Techmeme",
+      "category": "AI 媒体",
+      "feedId": "techmeme",
+      "titleZh": ""
+    },
+    {
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "link": "https://arxiv.org/abs/2612.49216",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.AI",
+      "category": "周报/研究",
+      "feedId": "arxiv-ai",
+      "titleZh": ""
+    },
+    {
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "link": "https://arxiv.org/abs/2612.49247",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.AI",
+      "category": "周报/研究",
+      "feedId": "arxiv-ai",
+      "titleZh": ""
+    },
+    {
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "link": "https://arxiv.org/abs/2612.49257",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.AI",
+      "category": "周报/研究",
+      "feedId": "arxiv-ai",
+      "titleZh": ""
+    },
+    {
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "link": "https://arxiv.org/abs/2612.49295",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.AI",
+      "category": "周报/研究",
+      "feedId": "arxiv-ai",
+      "titleZh": ""
+    },
+    {
+      "title": "On the reliability of introspective self-reports in language models",
+      "link": "https://arxiv.org/abs/2612.49305",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.AI",
+      "category": "周报/研究",
+      "feedId": "arxiv-ai",
+      "titleZh": ""
+    },
+    {
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "link": "https://arxiv.org/abs/2612.49306",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.AI",
+      "category": "周报/研究",
+      "feedId": "arxiv-ai",
+      "titleZh": ""
+    },
+    {
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "link": "https://arxiv.org/abs/2612.49312",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.AI",
+      "category": "周报/研究",
+      "feedId": "arxiv-ai",
+      "titleZh": ""
+    },
+    {
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "link": "https://arxiv.org/abs/2612.49335",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.AI",
+      "category": "周报/研究",
+      "feedId": "arxiv-ai",
+      "titleZh": ""
+    },
+    {
+      "title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
+      "link": "https://arxiv.org/abs/2612.49225",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.CL",
+      "category": "周报/研究",
+      "feedId": "arxiv-cl",
+      "titleZh": ""
+    },
+    {
+      "title": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
+      "link": "https://arxiv.org/abs/2612.49230",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.CL",
+      "category": "周报/研究",
+      "feedId": "arxiv-cl",
+      "titleZh": ""
+    },
+    {
+      "title": "CIMA: Toolkit for Circuit Investigation and Model Analysis",
+      "link": "https://arxiv.org/abs/2612.49266",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.CL",
+      "category": "周报/研究",
+      "feedId": "arxiv-cl",
+      "titleZh": ""
+    },
+    {
+      "title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
+      "link": "https://arxiv.org/abs/2612.49345",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.CL",
+      "category": "周报/研究",
+      "feedId": "arxiv-cl",
+      "titleZh": ""
+    },
+    {
+      "title": "How Questions Shape the Formation and Use of Inferences in Large Language Models",
+      "link": "https://arxiv.org/abs/2612.49349",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.CL",
+      "category": "周报/研究",
+      "feedId": "arxiv-cl",
+      "titleZh": ""
+    },
+    {
+      "title": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models",
+      "link": "https://arxiv.org/abs/2612.49352",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.CL",
+      "category": "周报/研究",
+      "feedId": "arxiv-cl",
+      "titleZh": ""
+    },
+    {
+      "title": "Reducing Answer Changes Caused by Irrelevant Patient Demographics in Clinical Language Models with MedParity",
+      "link": "https://arxiv.org/abs/2612.49387",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.CL",
+      "category": "周报/研究",
+      "feedId": "arxiv-cl",
+      "titleZh": ""
+    },
+    {
+      "title": "How Language Models Reconcile Grammatical Diversity with Shared Human Meaning",
+      "link": "https://arxiv.org/abs/2612.49388",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.CL",
+      "category": "周报/研究",
+      "feedId": "arxiv-cl",
+      "titleZh": ""
+    },
+    {
+      "title": "A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models",
+      "link": "https://arxiv.org/abs/2612.49175",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.LG",
+      "category": "周报/研究",
+      "feedId": "arxiv-lg",
+      "titleZh": ""
+    },
+    {
+      "title": "The Value of Feedback in Measuring Model Regressions",
+      "link": "https://arxiv.org/abs/2612.49212",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.LG",
+      "category": "周报/研究",
+      "feedId": "arxiv-lg",
+      "titleZh": ""
+    },
+    {
+      "title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+      "link": "https://arxiv.org/abs/2612.49238",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.LG",
+      "category": "周报/研究",
+      "feedId": "arxiv-lg",
+      "titleZh": ""
+    },
+    {
+      "title": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
+      "link": "https://arxiv.org/abs/2612.49254",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.LG",
+      "category": "周报/研究",
+      "feedId": "arxiv-lg",
+      "titleZh": ""
+    },
+    {
+      "title": "Reliability-Aware Neuro-Fuzzy Learning for Multimodal Physiological Signals Under Sensor Failure",
+      "link": "https://arxiv.org/abs/2612.49263",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.LG",
+      "category": "周报/研究",
+      "feedId": "arxiv-lg",
+      "titleZh": ""
+    },
+    {
+      "title": "Scaling Predictive Coding to Large Language Models",
+      "link": "https://arxiv.org/abs/2612.49276",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.LG",
+      "category": "周报/研究",
+      "feedId": "arxiv-lg",
+      "titleZh": ""
+    },
+    {
+      "title": "Continuous Oversight, Selective Deliberation: Event-Triggered Metareasoning for Judgment Revision",
+      "link": "https://arxiv.org/abs/2612.49322",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.LG",
+      "category": "周报/研究",
+      "feedId": "arxiv-lg",
+      "titleZh": ""
+    },
+    {
+      "title": "Every App Is a Gym? Reward Design for Real-World LLM Applications",
+      "link": "https://arxiv.org/abs/2612.49334",
+      "date": "2027-01-01T05:00:00.000Z",
+      "source": "arXiv cs.LG",
+      "category": "周报/研究",
+      "feedId": "arxiv-lg",
+      "titleZh": ""
+    },
+    {
+      "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+      "link": "https://www.techmeme.com/261231/p27#a261231p27",
+      "date": "2027-01-01T04:15:02.000Z",
+      "source": "Techmeme",
+      "category": "AI 媒体",
+      "feedId": "techmeme",
+      "titleZh": ""
+    },
+    {
+      "title": "Analysis: WhatsApp for Mac can compile a history of a user's relationships with others without reading messages; one analytics record has 198 fields per chat (Symbolic Software)",
+      "link": "https://www.techmeme.com/261231/p26#a261231p26",
+      "date": "2027-01-01T03:55:00.000Z",
+      "source": "Techmeme",
+      "category": "AI 媒体",
+      "feedId": "techmeme",
       "titleZh": ""
     },
     {
@@ -772,24 +880,6 @@
       "titleZh": ""
     },
     {
-      "title": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are \"stupid or replaceable\" and he will be \"more thoughtful\" in the future (Jyoti Mann/The Information)",
-      "link": "https://www.techmeme.com/261231/p18#a261231p18",
-      "date": "2026-12-31T19:45:01.000Z",
-      "source": "Techmeme",
-      "category": "AI 媒体",
-      "feedId": "techmeme",
-      "titleZh": ""
-    },
-    {
-      "title": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
-      "link": "https://www.techmeme.com/261231/p17#a261231p17",
-      "date": "2026-12-31T19:35:01.000Z",
-      "source": "Techmeme",
-      "category": "AI 媒体",
-      "feedId": "techmeme",
-      "titleZh": ""
-    },
-    {
       "title": "AI is coming up with math that even experts find strange",
       "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "date": "2026-12-31T19:27:58.000Z",
@@ -799,66 +889,12 @@
       "titleZh": ""
     },
     {
-      "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
-      "link": "https://www.techmeme.com/261231/p16#a261231p16",
-      "date": "2026-12-31T19:15:03.000Z",
-      "source": "Techmeme",
-      "category": "AI 媒体",
-      "feedId": "techmeme",
-      "titleZh": ""
-    },
-    {
-      "title": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)",
-      "link": "https://www.techmeme.com/261231/p15#a261231p15",
-      "date": "2026-12-31T19:10:01.000Z",
-      "source": "Techmeme",
-      "category": "AI 媒体",
-      "feedId": "techmeme",
-      "titleZh": ""
-    },
-    {
-      "title": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)",
-      "link": "https://www.techmeme.com/261231/p14#a261231p14",
-      "date": "2026-12-31T18:54:34.000Z",
-      "source": "Techmeme",
-      "category": "AI 媒体",
-      "feedId": "techmeme",
-      "titleZh": ""
-    },
-    {
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
       "date": "2026-12-31T18:30:00.000Z",
       "source": "TechCrunch AI",
       "category": "AI 媒体",
       "feedId": "techcrunch",
-      "titleZh": ""
-    },
-    {
-      "title": "In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys (Stephanie Palazzolo/The Information)",
-      "link": "https://www.techmeme.com/261231/p13#a261231p13",
-      "date": "2026-12-31T17:55:00.000Z",
-      "source": "Techmeme",
-      "category": "AI 媒体",
-      "feedId": "techmeme",
-      "titleZh": ""
-    },
-    {
-      "title": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)",
-      "link": "https://www.techmeme.com/261231/p12#a261231p12",
-      "date": "2026-12-31T17:35:02.000Z",
-      "source": "Techmeme",
-      "category": "AI 媒体",
-      "feedId": "techmeme",
-      "titleZh": ""
-    },
-    {
-      "title": "France's Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services (William Horobin/Bloomberg)",
-      "link": "https://www.techmeme.com/261231/p11#a261231p11",
-      "date": "2026-12-31T16:25:03.000Z",
-      "source": "Techmeme",
-      "category": "AI 媒体",
-      "feedId": "techmeme",
       "titleZh": ""
     },
     {
@@ -898,6 +934,42 @@
       "titleZh": ""
     },
     {
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "link": "https://www.qbitai.com/2026/12/520408.html",
+      "date": "2026-12-31T08:16:03.000Z",
+      "source": "量子位",
+      "category": "中文",
+      "feedId": "qbit",
+      "titleZh": ""
+    },
+    {
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "link": "https://www.qbitai.com/2026/12/520409.html",
+      "date": "2026-12-31T08:08:17.000Z",
+      "source": "量子位",
+      "category": "中文",
+      "feedId": "qbit",
+      "titleZh": ""
+    },
+    {
+      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "link": "https://www.qbitai.com/2026/12/520392.html",
+      "date": "2026-12-31T07:51:19.000Z",
+      "source": "量子位",
+      "category": "中文",
+      "feedId": "qbit",
+      "titleZh": ""
+    },
+    {
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "link": "https://www.qbitai.com/2026/12/520348.html",
+      "date": "2026-12-31T07:40:32.000Z",
+      "source": "量子位",
+      "category": "中文",
+      "feedId": "qbit",
+      "titleZh": ""
+    },
+    {
       "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
       "link": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
       "date": "2026-12-31T06:33:49.000Z",
@@ -907,220 +979,31 @@
       "titleZh": "[AI新闻] 阿里巴巴发布Qwen Image 3.5和Qwen Audio 4模型，分别位列图像和TTS模型榜单前三，但不再开源"
     },
     {
-      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-      "link": "https://arxiv.org/abs/2612.47202",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.AI",
-      "category": "周报/研究",
-      "feedId": "arxiv-ai",
-      "titleZh": "基准、技能与工作流：用于材料模拟的代理AI"
+      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+      "link": "https://www.qbitai.com/2026/12/520322.html",
+      "date": "2026-12-31T06:30:02.000Z",
+      "source": "量子位",
+      "category": "中文",
+      "feedId": "qbit",
+      "titleZh": ""
     },
     {
-      "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-      "link": "https://arxiv.org/abs/2612.47203",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.AI",
-      "category": "周报/研究",
-      "feedId": "arxiv-ai",
-      "titleZh": "语义最小化的语境概率：决策中的精确信息成本"
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "link": "https://www.qbitai.com/2026/12/520317.html",
+      "date": "2026-12-31T05:28:39.000Z",
+      "source": "量子位",
+      "category": "中文",
+      "feedId": "qbit",
+      "titleZh": ""
     },
     {
-      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
-      "link": "https://arxiv.org/abs/2612.47207",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.AI",
-      "category": "周报/研究",
-      "feedId": "arxiv-ai",
-      "titleZh": "可执行指南图提升大语言模型在急性髓系白血病决策中的表现"
-    },
-    {
-      "title": "Machine Studying",
-      "link": "https://arxiv.org/abs/2612.47254",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.AI",
-      "category": "周报/研究",
-      "feedId": "arxiv-ai",
-      "titleZh": "机器学习"
-    },
-    {
-      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
-      "link": "https://arxiv.org/abs/2612.47265",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.AI",
-      "category": "周报/研究",
-      "feedId": "arxiv-ai",
-      "titleZh": "Looped-RSI：当整体大于部分之和时"
-    },
-    {
-      "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-      "link": "https://arxiv.org/abs/2612.47277",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.AI",
-      "category": "周报/研究",
-      "feedId": "arxiv-ai",
-      "titleZh": "Semantic-Agent：基于LLM代理的本体工程框架"
-    },
-    {
-      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
-      "link": "https://arxiv.org/abs/2612.47348",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.AI",
-      "category": "周报/研究",
-      "feedId": "arxiv-ai",
-      "titleZh": "CausalMix：基于语言模型的混合因果发现基准测试"
-    },
-    {
-      "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
-      "link": "https://arxiv.org/abs/2612.47351",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.AI",
-      "category": "周报/研究",
-      "feedId": "arxiv-ai",
-      "titleZh": "QuRepair：针对多框架量子软件的诊断引导式LLM修复"
-    },
-    {
-      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
-      "link": "https://arxiv.org/abs/2612.47240",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.CL",
-      "category": "周报/研究",
-      "feedId": "arxiv-cl",
-      "titleZh": "Dory2.0 4B：一种能够自我学习的循环语言模型"
-    },
-    {
-      "title": "LLM Extractor Errors Are Not Random: Protagonist Bias in Knowledge Graph Extraction",
-      "link": "https://arxiv.org/abs/2612.47326",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.CL",
-      "category": "周报/研究",
-      "feedId": "arxiv-cl",
-      "titleZh": "LLM提取错误并非随机：知识图谱提取中的主角偏见"
-    },
-    {
-      "title": "Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech",
-      "link": "https://arxiv.org/abs/2612.47343",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.CL",
-      "category": "周报/研究",
-      "feedId": "arxiv-cl",
-      "titleZh": "更新的事实回答了错误的问题：跨文本与语音的知识编辑"
-    },
-    {
-      "title": "Less Is More: Grounding Patient Simulators in Real Conversations",
-      "link": "https://arxiv.org/abs/2612.47347",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.CL",
-      "category": "周报/研究",
-      "feedId": "arxiv-cl",
-      "titleZh": "少即是多：将患者模拟器建立在真实对话基础上"
-    },
-    {
-      "title": "ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights",
-      "link": "https://arxiv.org/abs/2612.47363",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.CL",
-      "category": "周报/研究",
-      "feedId": "arxiv-cl",
-      "titleZh": "ATLAS - 大规模可操作主题学习：将LLM专业知识提炼为可操作洞察"
-    },
-    {
-      "title": "Causal Mask in One Neuron",
-      "link": "https://arxiv.org/abs/2612.47381",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.CL",
-      "category": "周报/研究",
-      "feedId": "arxiv-cl",
-      "titleZh": "单神经元中的因果掩码"
-    },
-    {
-      "title": "Neither Prefixes nor Expansions: Learning and Mixing Sparse Representations of Text Embeddings",
-      "link": "https://arxiv.org/abs/2612.47407",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.CL",
-      "category": "周报/研究",
-      "feedId": "arxiv-cl",
-      "titleZh": "既非前缀也非扩展：学习并混合文本嵌入的稀疏表示"
-    },
-    {
-      "title": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?",
-      "link": "https://arxiv.org/abs/2612.47438",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.CL",
-      "category": "周报/研究",
-      "feedId": "arxiv-cl",
-      "titleZh": "SignoffBench：LLM代理在请求批准时会说什么？"
-    },
-    {
-      "title": "Rotary Transformers Recognize No New Regular Languages",
-      "link": "https://arxiv.org/abs/2612.47198",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.LG",
-      "category": "周报/研究",
-      "feedId": "arxiv-lg",
-      "titleZh": "旋转Transformer无法识别新的正则语言"
-    },
-    {
-      "title": "EchoVerse: Learning a Probabilistic Volume-Time Analog for Echocardiographic Ejection Fraction",
-      "link": "https://arxiv.org/abs/2612.47216",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.LG",
-      "category": "周报/研究",
-      "feedId": "arxiv-lg",
-      "titleZh": "EchoVerse：学习超声心动图射血分数的概率体积-时间模拟"
-    },
-    {
-      "title": "CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing",
-      "link": "https://arxiv.org/abs/2612.47239",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.LG",
-      "category": "周报/研究",
-      "feedId": "arxiv-lg",
-      "titleZh": "CrashBoxNet 与 CrashBoxSim：用于渐进式压溃的神经全场代理模型与开源数据集"
-    },
-    {
-      "title": "Lost in Discretization: Which Conservation Laws Survive Gradient Steps?",
-      "link": "https://arxiv.org/abs/2612.47272",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.LG",
-      "category": "周报/研究",
-      "feedId": "arxiv-lg",
-      "titleZh": "离散化迷局：哪些守恒定律能在梯度下降中幸存？"
-    },
-    {
-      "title": "Pedagogical RL: Teaching Models to Teach Themselves with Privileged Information",
-      "link": "https://arxiv.org/abs/2612.47284",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.LG",
-      "category": "周报/研究",
-      "feedId": "arxiv-lg",
-      "titleZh": "教学强化学习：利用特权信息教导模型实现自我教学"
-    },
-    {
-      "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
-      "link": "https://arxiv.org/abs/2612.47304",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.LG",
-      "category": "周报/研究",
-      "feedId": "arxiv-lg",
-      "titleZh": "多智能体系统中的多跳记忆传播攻击"
-    },
-    {
-      "title": "SUTRA: Sound Upstream Trajectories Reinforce Accuracy",
-      "link": "https://arxiv.org/abs/2612.47325",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.LG",
-      "category": "周报/研究",
-      "feedId": "arxiv-lg",
-      "titleZh": "SUTRA：通过声音上游轨迹增强准确性"
-    },
-    {
-      "title": "Sketched Influence Is Damped Influence Plus Sketch Noise: What Averaging Projections Can and Cannot Fix",
-      "link": "https://arxiv.org/abs/2612.47336",
-      "date": "2026-12-31T05:00:00.000Z",
-      "source": "arXiv cs.LG",
-      "category": "周报/研究",
-      "feedId": "arxiv-lg",
-      "titleZh": "草图影响即阻尼影响加草图噪声：平均投影能修复什么，不能修复什么"
+      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+      "link": "https://www.qbitai.com/2026/12/520306.html",
+      "date": "2026-12-31T05:21:39.000Z",
+      "source": "量子位",
+      "category": "中文",
+      "feedId": "qbit",
+      "titleZh": ""
     },
     {
       "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
@@ -1195,15 +1078,6 @@
       "titleZh": "AI全面入侵的一年"
     },
     {
-      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
-      "link": "https://www.qbitai.com/2026/12/520127.html",
-      "date": "2026-12-30T11:51:56.000Z",
-      "source": "量子位",
-      "category": "中文",
-      "feedId": "qbit",
-      "titleZh": ""
-    },
-    {
       "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
       "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
       "date": "2026-12-30T11:00:48.000Z",
@@ -1229,51 +1103,6 @@
       "category": "周报/研究",
       "feedId": "latent",
       "titleZh": "[AI新闻] 欧洲AI工程师：2027年的主要议题"
-    },
-    {
-      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-      "link": "https://www.qbitai.com/2026/12/520116.html",
-      "date": "2026-12-30T10:13:28.000Z",
-      "source": "量子位",
-      "category": "中文",
-      "feedId": "qbit",
-      "titleZh": ""
-    },
-    {
-      "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-      "link": "https://www.qbitai.com/2026/12/520106.html",
-      "date": "2026-12-30T08:09:17.000Z",
-      "source": "量子位",
-      "category": "中文",
-      "feedId": "qbit",
-      "titleZh": ""
-    },
-    {
-      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-      "link": "https://www.qbitai.com/2026/12/520099.html",
-      "date": "2026-12-30T07:52:09.000Z",
-      "source": "量子位",
-      "category": "中文",
-      "feedId": "qbit",
-      "titleZh": ""
-    },
-    {
-      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
-      "link": "https://www.qbitai.com/2026/12/520088.html",
-      "date": "2026-12-30T06:13:28.000Z",
-      "source": "量子位",
-      "category": "中文",
-      "feedId": "qbit",
-      "titleZh": ""
-    },
-    {
-      "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
-      "link": "https://www.qbitai.com/2026/12/520085.html",
-      "date": "2026-12-30T06:06:28.000Z",
-      "source": "量子位",
-      "category": "中文",
-      "feedId": "qbit",
-      "titleZh": ""
     },
     {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -1427,15 +1256,6 @@
       "category": "AI 媒体",
       "feedId": "wired",
       "titleZh": "2026年最严重的黑客攻击"
-    },
-    {
-      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
-      "link": "https://www.qbitai.com/2026/12/520070.html",
-      "date": "2026-12-29T09:43:52.000Z",
-      "source": "量子位",
-      "category": "中文",
-      "feedId": "qbit",
-      "titleZh": ""
     },
     {
       "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
