@@ -5,8 +5,40 @@
     <link>https://XXXCelia.github.io/ai-hot-dashboard/</link>
     <description>AI 官方、媒体、研究与中文资讯</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 22:43:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:51:40 GMT</lastBuildDate>
     <atom:link href="https://XXXCelia.github.io/ai-hot-dashboard/feed-ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research</title>
+      <link>https://latent.space/p/ainews-grok-5/</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-grok-5/</guid>
+      <pubDate>Fri, 01 Jan 2027 02:03:22 GMT</pubDate>
+      <category>Latent Space AI News</category>
+      <description>周报/研究 · Latent Space AI News</description>
+    </item>
+    <item>
+      <title>DNI Jay Clayton says the signatories of the White House&apos;s AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)</title>
+      <link>https://www.techmeme.com/261231/p25#a261231p25</link>
+      <guid isPermaLink="true">https://www.techmeme.com/261231/p25#a261231p25</guid>
+      <pubDate>Fri, 01 Jan 2027 01:35:01 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)</title>
+      <link>https://www.techmeme.com/261231/p24#a261231p24</link>
+      <guid isPermaLink="true">https://www.techmeme.com/261231/p24#a261231p24</guid>
+      <pubDate>Thu, 31 Dec 2026 23:50:01 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)</title>
+      <link>https://www.techmeme.com/261231/p23#a261231p23</link>
+      <guid isPermaLink="true">https://www.techmeme.com/261231/p23#a261231p23</guid>
+      <pubDate>Thu, 31 Dec 2026 23:00:45 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
     <item>
       <title>Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)</title>
       <link>https://www.techmeme.com/261231/p22#a261231p22</link>
@@ -120,14 +152,6 @@
       <description>AI 媒体 · Techmeme</description>
     </item>
     <item>
-      <title>Filing: US utility Xcel Energy signs a 20-year deal to power an unnamed hyperscaler&apos;s data center, with an ~$8B investment and ~4.4GW of new generation planned (Katha Kalia/Reuters)</title>
-      <link>https://www.techmeme.com/261231/p10#a261231p10</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261231/p10#a261231p10</guid>
-      <pubDate>Thu, 31 Dec 2026 15:20:02 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
-    </item>
-    <item>
       <title>Here’s to a Year of Innovating Interestingly</title>
       <link>https://spectrum.ieee.org/weird-times-in-tech</link>
       <guid isPermaLink="true">https://spectrum.ieee.org/weird-times-in-tech</guid>
@@ -136,28 +160,12 @@
       <description>AI 媒体 · IEEE Spectrum AI</description>
     </item>
     <item>
-      <title>Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don&apos;t work on the bots (Christopher Otts/Wall Street Journal)</title>
-      <link>https://www.techmeme.com/261231/p9#a261231p9</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261231/p9#a261231p9</guid>
-      <pubDate>Thu, 31 Dec 2026 12:25:01 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
-    </item>
-    <item>
       <title>2026’s biggest power play</title>
       <link>https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</link>
       <guid isPermaLink="true">https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</guid>
       <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
       <category>The Verge AI</category>
       <description>AI 媒体 · The Verge AI</description>
-    </item>
-    <item>
-      <title>37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products (Marcus Mendes/9to5Mac)</title>
-      <link>https://www.techmeme.com/261231/p8#a261231p8</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261231/p8#a261231p8</guid>
-      <pubDate>Thu, 31 Dec 2026 11:25:00 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
     </item>
     <item>
       <title>WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons</title>
@@ -956,14 +964,6 @@
       <link>https://openai.com/index/voyager</link>
       <guid isPermaLink="true">https://openai.com/index/voyager</guid>
       <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
-      <category>OpenAI News</category>
-      <description>AI 官方 · OpenAI News</description>
-    </item>
-    <item>
-      <title>GPT-Ada helps physicists make progress on decades-old problems</title>
-      <link>https://openai.com/index/gpt-ada-physics</link>
-      <guid isPermaLink="true">https://openai.com/index/gpt-ada-physics</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
       <category>OpenAI News</category>
       <description>AI 官方 · OpenAI News</description>
     </item>
