@@ -5,8 +5,40 @@
     <link>https://XXXCelia.github.io/ai-hot-dashboard/</link>
     <description>AI 官方、媒体、研究与中文资讯</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 20:55:22 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:02:00 GMT</lastBuildDate>
     <atom:link href="https://XXXCelia.github.io/ai-hot-dashboard/feed-ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media (Erika Kinetz/Associated Press)</title>
+      <link>https://www.techmeme.com/270101/p16#a270101p16</link>
+      <guid isPermaLink="true">https://www.techmeme.com/270101/p16#a270101p16</guid>
+      <pubDate>Sat, 02 Jan 2027 01:40:01 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>China&apos;s draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)</title>
+      <link>https://www.techmeme.com/270101/p15#a270101p15</link>
+      <guid isPermaLink="true">https://www.techmeme.com/270101/p15#a270101p15</guid>
+      <pubDate>Fri, 01 Jan 2027 23:50:02 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)</title>
+      <link>https://www.techmeme.com/270101/p14#a270101p14</link>
+      <guid isPermaLink="true">https://www.techmeme.com/270101/p14#a270101p14</guid>
+      <pubDate>Fri, 01 Jan 2027 22:10:01 GMT</pubDate>
+      <category>Techmeme</category>
+      <description>AI 媒体 · Techmeme</description>
+    </item>
+    <item>
+      <title>Plaud says a hacker may have accessed your private recordings and conversations</title>
+      <link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</guid>
+      <pubDate>Fri, 01 Jan 2027 21:08:31 GMT</pubDate>
+      <category>The Verge AI</category>
+      <description>AI 媒体 · The Verge AI</description>
+    </item>
     <item>
       <title>US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)</title>
       <link>https://www.techmeme.com/270101/p13#a270101p13</link>
@@ -124,14 +156,6 @@
       <link>https://www.techmeme.com/270101/p2#a270101p2</link>
       <guid isPermaLink="true">https://www.techmeme.com/270101/p2#a270101p2</guid>
       <pubDate>Fri, 01 Jan 2027 05:50:02 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
-    </item>
-    <item>
-      <title>Meta agrees to pay Texas $150M over eight years to settle claims tied to the Cambridge Analytica privacy scandal, with the first annual payment due in January (Ryan Autullo/Bloomberg Law)</title>
-      <link>https://www.techmeme.com/270101/p1#a270101p1</link>
-      <guid isPermaLink="true">https://www.techmeme.com/270101/p1#a270101p1</guid>
-      <pubDate>Fri, 01 Jan 2027 05:35:05 GMT</pubDate>
       <category>Techmeme</category>
       <description>AI 媒体 · Techmeme</description>
     </item>
@@ -326,22 +350,6 @@
       <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
       <category>arXiv cs.LG</category>
       <description>周报/研究 · arXiv cs.LG</description>
-    </item>
-    <item>
-      <title>Anthropic&apos;s Rahul Patil apologizes for &quot;two privacy incidents&quot; and lists privacy measures, including audits of vendors and Anthropic&apos;s data collection practices (@anthropicai)</title>
-      <link>https://www.techmeme.com/261231/p27#a261231p27</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261231/p27#a261231p27</guid>
-      <pubDate>Fri, 01 Jan 2027 04:15:02 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
-    </item>
-    <item>
-      <title>Analysis: WhatsApp for Mac can compile a history of a user&apos;s relationships with others without reading messages; one analytics record has 198 fields per chat (Symbolic Software)</title>
-      <link>https://www.techmeme.com/261231/p26#a261231p26</link>
-      <guid isPermaLink="true">https://www.techmeme.com/261231/p26#a261231p26</guid>
-      <pubDate>Fri, 01 Jan 2027 03:55:00 GMT</pubDate>
-      <category>Techmeme</category>
-      <description>AI 媒体 · Techmeme</description>
     </item>
     <item>
       <title>[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research</title>
@@ -644,14 +652,6 @@
       <link>https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</link>
       <guid isPermaLink="true">https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</guid>
       <pubDate>Tue, 29 Dec 2026 13:57:14 GMT</pubDate>
-      <category>The Verge AI</category>
-      <description>AI 媒体 · The Verge AI</description>
-    </item>
-    <item>
-      <title>Claude’s office suite is a logical step toward workplace slopification</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</guid>
-      <pubDate>Tue, 29 Dec 2026 13:00:00 GMT</pubDate>
       <category>The Verge AI</category>
       <description>AI 媒体 · The Verge AI</description>
     </item>
